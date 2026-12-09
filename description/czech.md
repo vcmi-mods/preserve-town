@@ -1,3 +1,17 @@
+# Odkaz Obory
+
+Vyberte jednu generaci mesta:
+
+- **Modern Preserve** - vychozi varianta.
+- **Classic Preserve** - obnovena historicka varianta.
+- **Early Assets** - volitelne historicke graficke prvky a jednotky pro Classic.
+
+K dispozici jsou volitelne doplnky kompatibility s HotA a WoG.
+
+Vyzaduje VCMI 1.8 nebo novejsi.
+
+## Modern Preserve
+
 Vstup do hlubokých lesů s **Oborou**, lesním městem inspirovaným legendou *Pán
 prstenů*. Její obyvatelé žijí po boku elfů a lesních tvorů a svou říši brání
 trpělivostí, magií a silou divočiny.
