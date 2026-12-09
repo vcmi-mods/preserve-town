@@ -1,138 +1,214 @@
 {
-    "treant":
-    {
-        "description": "Treants are living ramparts of the ancient woods. Their binding attacks pin enemies in place, helping protect the forest's ranged ranks.",
-        "name" :
-        {
-            "plural" : "Treants",
-            "singular" : "Treant"
-        },
-        "advMapAmount" :
-        {
-             "max" : 10,
-             "min" : 4
-        },
-        "faction" : "preserve",
-        "aiValue" : 3950,
-        "attack" : 19,
-        "cost" :
-        {
-      "gold": 2400,
-      "gems": 1
-        },
-        "damage" :
-        {
-             "max" : 40,
-             "min" : 30
-        },
-        "defense" : 21,
-        "fightValue" : 3034,
-    "graphics": {
-      "animation": "preserve/battle/creatures/C7Trea.def",
-      "map": "preserve/map/creatures/AVWC175.def",
-      "iconSmall": "preserve/iconsSmall/creatures/CPRS175P.png",
-      "iconLarge": "preserve/iconsBig/creatures/CPrL175P.png",
-      "timeBetweenFidgets": 1,
-      "animationTime": {
-        "walk": 1.5,
-        "attack": 1,
-        "idle": 10.5
-      }
-    },
-    "doubleWide" : true,
-        "growth" : 1,
-        "hitPoints" : 200,
-    "level": 7,
-    "upgrades":
-        [
-            "ancienttreant"
-        ],
-        "sound" :
-        {
-            "attack" : "preserve/S175ATTK.wav",
-            "defend" : "preserve/S175DFND.wav",
-            "killed" : "preserve/S175KILL.wav",
-            "move" : "preserve/S175MOVE.wav",
-            "wince" : "preserve/S175WNCE.wav"
-        },
-        "speed" : 7,
-        "abilities":
-        {
-            "advancedSlayer" : { "type" : "KING", "val" : 2, "valueType" : "ADDITIVE_VALUE" },
-            "binds" :
-            {
-                "type" : "SPELL_AFTER_ATTACK",
-                "subtype" : "spell.bind",
-                "addInfo" : [0,2],
-                "val" : 100
-            }
-        },
-        "stackExperience" :
-        [
-            {
-                "bonus" :
-                {
-                    "type" : "PRIMARY_SKILL",
-                    "subtype" : "primarySkill.attack"
-                },
-                "values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
-            },
-            {
-                "bonus" :
-                {
-                    "type" : "PRIMARY_SKILL",
-                    "subtype" : "primarySkill.defence"
-                },
-                "values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
-            },
-            {
-                "bonus" :
-                {
-                    "type" : "CREATURE_DAMAGE",
-                    "subtype" : "creatureDamageMax"
-                },
-                "values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
-            },
-            {
-                "bonus" :
-                {
-                    "type" : "CREATURE_DAMAGE",
-                    "subtype" : "creatureDamageMin"
-                },
-                "values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
-            },
-            {
-                "bonus" :
-                {
-                    "valueType" : "PERCENT_TO_BASE",
-                    "type" : "STACK_HEALTH"
-                },
-                "values" : [ 5, 10, 15, 20, 25, 30, 35, 40, 45, 50 ]
-            },
-            {
-                "bonus" :
-                {
-                    "type" : "HP_REGENERATION"
-                },
-                "values" : [ 5,10, 15, 20, 25, 30, 35, 40, 45, 50 ]
-
-            },
-            {
-                "bonus" :
-                {
-                    "subtype" : "earth",
-                    "type" : "SPELL_DAMAGE_REDUCTION",
-                    "val" : 100
-                },
-                "values" : [ false, false, false, false, false, false, false, false, false, true ]
-            },
-            {
-                "bonus" :
-                {
-                    "type" : "STACKS_SPEED"
-                },
-                "values" : [ 0, 0, 0, 0, 1, 1, 1, 1, 1, 2 ]
-            }
-        ]
-    }
+	"treant" : {
+		"description" : "Treants are living ramparts of the ancient woods. Their binding attacks pin enemies in place, helping protect the forest's ranged ranks.",
+		"name" : {
+			"plural" : "Treants",
+			"singular" : "Treant"
+		},
+		"advMapAmount" : {
+			"max" : 10,
+			"min" : 4
+		},
+		"faction" : "preserve",
+		"aiValue" : 3950,
+		"attack" : 19,
+		"cost" : {
+			"gold" : 2400,
+			"gems" : 1
+		},
+		"damage" : {
+			"max" : 40,
+			"min" : 30
+		},
+		"defense" : 21,
+		"fightValue" : 3034,
+		"graphics" : {
+			"animation" : "preserve/battle/creatures/C7Trea.def",
+			"map" : "preserve/map/creatures/AVWC175.def",
+			"iconSmall" : "preserve/iconsSmall/creatures/CPRS175P.png",
+			"iconLarge" : "preserve/iconsBig/creatures/CPrL175P.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1.5,
+				"attack" : 1,
+				"idle" : 10.5
+			}
+		},
+		"doubleWide" : true,
+		"growth" : 1,
+		"hitPoints" : 200,
+		"level" : 7,
+		"upgrades" : [
+			"ancienttreant"
+		],
+		"sound" : {
+			"attack" : "preserve/S175ATTK.wav",
+			"defend" : "preserve/S175DFND.wav",
+			"killed" : "preserve/S175KILL.wav",
+			"move" : "preserve/S175MOVE.wav",
+			"wince" : "preserve/S175WNCE.wav"
+		},
+		"speed" : 7,
+		"abilities" : {
+			"advancedSlayer" : {
+				"type" : "KING",
+				"val" : 2,
+				"valueType" : "ADDITIVE_VALUE"
+			},
+			"binds" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "spell.bind",
+				"addInfo" : [
+					0,
+					2
+				],
+				"val" : 100
+			}
+		},
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "primarySkill.attack"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "primarySkill.defence"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMax"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMin"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
+				},
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "HP_REGENERATION"
+				},
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "earth",
+					"type" : "SPELL_DAMAGE_REDUCTION",
+					"val" : 100
+				},
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACKS_SPEED"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			}
+		]
+	}
 }

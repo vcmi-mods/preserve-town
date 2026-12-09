@@ -1,167 +1,167 @@
 {
-  "grimhippo": {
-    "description": "Grim Hippogryphs bond with their allies. Besides flight and regeneration, their once-per-stack Symbiosis restores 50 HP per Hippogryph and can permanently resurrect fallen allies.",
-    "name": {
-      "plural": "Grim Hippogryphs",
-      "singular": "Grim Hippogryph"
-    },
-    "advMapAmount": {
-      "max": 12,
-      "min": 8
-    },
-    "faction": "preserve",
-    "aiValue": 1440,
-    "attack": 15,
-    "cost": {
-      "gold": 700
-    },
-    "damage": {
-      "max": 14,
-      "min": 12
-    },
-    "defense": 12,
-    "fightValue": 1234,
-    "graphics": {
-      "animation": "preserve/battle/creatures/C5MHip.def",
-      "map": "preserve/map/creatures/AVWC172.def",
-      "iconSmall": "preserve/iconsSmall/creatures/CPRS172P.png",
-      "iconLarge": "preserve/iconsBig/creatures/CPrL172P.png",
-      "timeBetweenFidgets": 1,
-      "animationTime": {
-        "walk": 1.25,
-        "attack": 1,
-        "idle": 10
-      }
-    },
-    "doubleWide": true,
-    "growth": 3,
-    "hitPoints": 55,
-    "level": 5,
-    "sound": {
-      "attack": "preserve/S172ATTK.wav",
-      "defend": "preserve/S172DFND.wav",
-      "killed": "preserve/S172KILL.wav",
-      "move": "preserve/S172MOVE.wav",
-      "wince": "preserve/S172WNCE.wav"
-    },
-    "speed": 11,
-    "abilities": {
-      "canFly": {
-        "type": "FLYING",
-        "subtype": "movementFlying"
-      },
-      "regenerates": {
-        "type": "HP_REGENERATION",
-        "val": 100000,
-        "valueType": "ADDITIVE_VALUE"
-      },
-      "symbiosis": {
-        "type": "SPELLCASTER",
-        "subtype": "spell.symbiosis",
-        "val": 2,
-        "description": "Each Grim Hippogryph stack can cast once per battle and restore 50 HP per caster to eligible allied Treants, Ancient Treants or Grim Hippogryphs, permanently resurrecting fallen creatures. Removes negative spell effects."
-      },
-      "castLength": {
-        "type": "SPECIFIC_SPELL_POWER",
-        "subtype": "spell.symbiosis",
-        "val": 50
-      },
-      "castsCount": {
-        "type": "CASTS",
-        "val": 1
-      }
-    },
-    "stackExperience": [
-      {
-        "bonus": {
-          "type": "PRIMARY_SKILL",
-          "subtype": "primarySkill.attack"
-        },
-        "values": [
-          1,
-          1,
-          2,
-          3,
-          4,
-          5,
-          5,
-          6,
-          7,
-          8
-        ]
-      },
-      {
-        "bonus": {
-          "type": "PRIMARY_SKILL",
-          "subtype": "primarySkill.defence"
-        },
-        "values": [
-          1,
-          2,
-          3,
-          3,
-          4,
-          4,
-          6,
-          6,
-          7,
-          8
-        ]
-      },
-      {
-        "bonus": {
-          "type": "CREATURE_DAMAGE",
-          "subtype": "creatureDamageMax"
-        },
-        "values": [
-          1,
-          2,
-          2,
-          3,
-          4,
-          4,
-          5,
-          6,
-          7,
-          7
-        ]
-      },
-      {
-        "bonus": {
-          "type": "CREATURE_DAMAGE",
-          "subtype": "creatureDamageMin"
-        },
-        "values": [
-          0,
-          1,
-          2,
-          3,
-          3,
-          4,
-          5,
-          6,
-          6,
-          7
-        ]
-      },
-      {
-        "bonus": {
-          "valueType": "PERCENT_TO_BASE",
-          "type": "STACK_HEALTH"
-        },
-        "values": [
-          5,
-          10,
-          15,
-          20,
-          25,
-          30,
-          35,
-          40,
-          45,
-          50
-        ]
-      }
-    ]
-  }
+	"grimhippo" : {
+		"description" : "Grim Hippogryphs bond with their allies. Besides flight and regeneration, their once-per-stack Symbiosis restores 50 HP per Hippogryph and can permanently resurrect fallen allies.",
+		"name" : {
+			"plural" : "Grim Hippogryphs",
+			"singular" : "Grim Hippogryph"
+		},
+		"advMapAmount" : {
+			"max" : 12,
+			"min" : 8
+		},
+		"faction" : "preserve",
+		"aiValue" : 1440,
+		"attack" : 15,
+		"cost" : {
+			"gold" : 700
+		},
+		"damage" : {
+			"max" : 14,
+			"min" : 12
+		},
+		"defense" : 12,
+		"fightValue" : 1234,
+		"graphics" : {
+			"animation" : "preserve/battle/creatures/C5MHip.def",
+			"map" : "preserve/map/creatures/AVWC172.def",
+			"iconSmall" : "preserve/iconsSmall/creatures/CPRS172P.png",
+			"iconLarge" : "preserve/iconsBig/creatures/CPrL172P.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1.25,
+				"attack" : 1,
+				"idle" : 10
+			}
+		},
+		"doubleWide" : true,
+		"growth" : 3,
+		"hitPoints" : 55,
+		"level" : 5,
+		"sound" : {
+			"attack" : "preserve/S172ATTK.wav",
+			"defend" : "preserve/S172DFND.wav",
+			"killed" : "preserve/S172KILL.wav",
+			"move" : "preserve/S172MOVE.wav",
+			"wince" : "preserve/S172WNCE.wav"
+		},
+		"speed" : 11,
+		"abilities" : {
+			"canFly" : {
+				"type" : "FLYING",
+				"subtype" : "movementFlying"
+			},
+			"regenerates" : {
+				"type" : "HP_REGENERATION",
+				"val" : 100000,
+				"valueType" : "ADDITIVE_VALUE"
+			},
+			"symbiosis" : {
+				"type" : "SPELLCASTER",
+				"subtype" : "spell.symbiosis",
+				"val" : 2,
+				"description" : "Each Grim Hippogryph stack can cast once per battle and restore 50 HP per caster to eligible allied Treants, Ancient Treants or Grim Hippogryphs, permanently resurrecting fallen creatures. Removes negative spell effects."
+			},
+			"castLength" : {
+				"type" : "SPECIFIC_SPELL_POWER",
+				"subtype" : "spell.symbiosis",
+				"val" : 50
+			},
+			"castsCount" : {
+				"type" : "CASTS",
+				"val" : 1
+			}
+		},
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "primarySkill.attack"
+				},
+				"values" : [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "primarySkill.defence"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMax"
+				},
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMin"
+				},
+				"values" : [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
+				},
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			}
+		]
+	}
 }

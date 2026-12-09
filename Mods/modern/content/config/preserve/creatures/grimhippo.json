@@ -1,137 +1,137 @@
 {
-    "grimhippo" : {
-        "description": "Golden Mantises hunt from the air and ignore 20% of enemy Defense. Their attacks have a 20% chance to trigger Armor Break, opening the way for allied strikes.",
-        "name" : {
-            "plural" : "Golden Mantises",
-            "singular" : "Golden Mantis"
-        },
-        "advMapAmount" : {
-            "max" : 12,
-            "min" : 8
-        },
-        "faction" : "preserve",
-        "aiValue" : 1150,
-        "attack" : 13,
-        "cost" : {
-            "gold" : 700
-        },
-        "damage" : {
-            "max" : 14,
-            "min" : 12
-        },
-        "defense" : 12,
-        "fightValue" : 1234,
-        "graphics" : {
-            "animation" : "preserve/battle/creatures/C5MHip.def",
-            "map" : "preserve/map/creatures/AVWC172.def",
-            "iconSmall" : "preserve/iconsSmall/creatures/CPRS172P.png",
-            "iconLarge" : "preserve/iconsBig/creatures/CPrL172P.png",
-            "timeBetweenFidgets" : 1,
-            "animationTime" : {
-                "walk" : 1.25,
-                "attack" : 1,
-                "idle" : 10
-            }
-        },
-        "doubleWide" : true,
-        "growth" : 3,
-        "hitPoints" : 55,
-        "level" : 5,
-        "sound" : {
-            "attack" : "preserve/S171ATTK.wav",
-            "defend" : "preserve/S171DFND.wav",
-            "killed" : "preserve/S171KILL.wav",
-            "move" : "preserve/S171MOVE.wav",
-            "wince" : "preserve/S171WNCE.wav"
-        },
-        "speed" : 12,
-        "abilities" : {
-            "canFly" : {
-                "type" : "FLYING"
-            },
-            "reduceDefence" : {
-                "type" : "ENEMY_DEFENCE_REDUCTION",
-                "val" : 20
-            },
-            "castMisfortune" : {
-                "type" : "SPELL_AFTER_ATTACK",
-                "subtype" : "mantisReduce",
-                "val" : 20
-            }
-        },
-        "stackExperience" : [
-            {
-                "bonus" : {
-                    "subtype" : "attack",
-                    "type" : "PRIMARY_SKILL"
-                },
-                "values" : [
-                    1,
-                    1,
-                    2,
-                    3,
-                    4,
-                    5,
-                    5,
-                    6,
-                    7,
-                    8
-                ]
-            },
-            {
-                "bonus" : {
-                    "subtype" : "defence",
-                    "type" : "PRIMARY_SKILL"
-                },
-                "values" : [
-                    1,
-                    2,
-                    3,
-                    3,
-                    4,
-                    4,
-                    6,
-                    6,
-                    7,
-                    8
-                ]
-            },
-            {
-                "bonus" : {
-                    "subtype" : "creatureDamageMax",
-                    "type" : "CREATURE_DAMAGE"
-                },
-                "values" : [
-                    1,
-                    2,
-                    2,
-                    3,
-                    4,
-                    4,
-                    5,
-                    6,
-                    7,
-                    7
-                ]
-            },
-            {
-                "bonus" : {
-                    "subtype" : "creatureDamageMin",
-                    "type" : "CREATURE_DAMAGE"
-                },
-                "values" : [
-                    0,
-                    1,
-                    2,
-                    3,
-                    3,
-                    4,
-                    5,
-                    6,
-                    6,
-                    7
-                ]
-            }
-        ]
-    }
+	"grimhippo" : {
+		"description" : "Golden Mantises hunt from the air and ignore 20% of enemy Defense. Their attacks have a 20% chance to trigger Armor Break, opening the way for allied strikes.",
+		"name" : {
+			"plural" : "Golden Mantises",
+			"singular" : "Golden Mantis"
+		},
+		"advMapAmount" : {
+			"max" : 12,
+			"min" : 8
+		},
+		"faction" : "preserve",
+		"aiValue" : 1150,
+		"attack" : 13,
+		"cost" : {
+			"gold" : 700
+		},
+		"damage" : {
+			"max" : 14,
+			"min" : 12
+		},
+		"defense" : 12,
+		"fightValue" : 1234,
+		"graphics" : {
+			"animation" : "preserve/battle/creatures/C5MHip.def",
+			"map" : "preserve/map/creatures/AVWC172.def",
+			"iconSmall" : "preserve/iconsSmall/creatures/CPRS172P.png",
+			"iconLarge" : "preserve/iconsBig/creatures/CPrL172P.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1.25,
+				"attack" : 1,
+				"idle" : 10
+			}
+		},
+		"doubleWide" : true,
+		"growth" : 3,
+		"hitPoints" : 55,
+		"level" : 5,
+		"sound" : {
+			"attack" : "preserve/S171ATTK.wav",
+			"defend" : "preserve/S171DFND.wav",
+			"killed" : "preserve/S171KILL.wav",
+			"move" : "preserve/S171MOVE.wav",
+			"wince" : "preserve/S171WNCE.wav"
+		},
+		"speed" : 12,
+		"abilities" : {
+			"canFly" : {
+				"type" : "FLYING"
+			},
+			"reduceDefence" : {
+				"type" : "ENEMY_DEFENCE_REDUCTION",
+				"val" : 20
+			},
+			"castMisfortune" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "mantisReduce",
+				"val" : 20
+			}
+		},
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMax",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMin",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			}
+		]
+	}
 }

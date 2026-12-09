@@ -1,75 +1,75 @@
 {
-    "mantisReduce": {
-        "type": "ability",
-        "name": "Armor Break",
-        "school": {
-            "air": false,
-            "earth": false,
-            "fire": false,
-            "water": false
-        },
-        "level": 1,
-        "power": 10,
-        "defaultGainChance": 0,
-        "gainChance": {
-            "castle": 0,
-            "rampart": 0,
-            "conflux": 0
-        },
-        "animation": {
-            "affect": [
-                {
-                    "defName": "NewOldSpells/mantisReduce.def"
-                }
-            ]
-        },
-        "flags": {
-            "negative": true,
-            "nonMagical": true
-        },
-        "graphics": {
-            "iconBook": "NewOldSpells/USELESS.png",
-            "iconScroll": "NewOldSpells/USELESS2.png",
-            "iconScenarioBonus": "NewOldSpells/USELESS3.png",
-            "iconEffect": "NewOldSpells/IN6.png"
-        },
-        "sounds": {
-            "cast": "SLAYER"
-        },
-        "targetType": "CREATURE",
-        "targetCondition": {
-            "noneOf": {
-                "bonus.SIEGE_WEAPON": "absolute"
-            }
-        },
-        "levels": {
-            "base": {
-                "power": 10,
-                "range": "0",
-                "description": "{Armor Break}\r\n\r\nReduces the selected creature's damage resistance by 20% for 3 turns.",
-                "cost": 0,
-                "targetModifier": {
-                    "smart": true
-                },
-                "battleEffects": {
-                    "legacyTimed": {
-                        "type": "core:timed",
-                        "bonus": {
-                            "mantisEffect": {
-                                "type": "GENERAL_DAMAGE_REDUCTION",
-                                "val": -20,
-                                "duration": "N_TURNS",
-                                "turns": 3,
-                                "subtype": "damageTypeAll"
-                            }
-                        }
-                    }
-                }
-            },
-            "none": {},
-            "basic": {},
-            "advanced": {},
-            "expert": {}
-        }
-    }
+	"mantisReduce" : {
+		"type" : "ability",
+		"name" : "Armor Break",
+		"school" : {
+			"air" : false,
+			"earth" : false,
+			"fire" : false,
+			"water" : false
+		},
+		"level" : 1,
+		"power" : 10,
+		"defaultGainChance" : 0,
+		"gainChance" : {
+			"castle" : 0,
+			"rampart" : 0,
+			"conflux" : 0
+		},
+		"animation" : {
+			"affect" : [
+				{
+					"defName" : "NewOldSpells/mantisReduce.def"
+				}
+			]
+		},
+		"flags" : {
+			"negative" : true,
+			"nonMagical" : true
+		},
+		"graphics" : {
+			"iconBook" : "NewOldSpells/USELESS.png",
+			"iconScroll" : "NewOldSpells/USELESS2.png",
+			"iconScenarioBonus" : "NewOldSpells/USELESS3.png",
+			"iconEffect" : "NewOldSpells/IN6.png"
+		},
+		"sounds" : {
+			"cast" : "SLAYER"
+		},
+		"targetType" : "CREATURE",
+		"targetCondition" : {
+			"noneOf" : {
+				"bonus.SIEGE_WEAPON" : "absolute"
+			}
+		},
+		"levels" : {
+			"base" : {
+				"power" : 10,
+				"range" : "0",
+				"description" : "{Armor Break}\r\n\r\nReduces the selected creature's damage resistance by 20% for 3 turns.",
+				"cost" : 0,
+				"targetModifier" : {
+					"smart" : true
+				},
+				"battleEffects" : {
+					"legacyTimed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"mantisEffect" : {
+								"type" : "GENERAL_DAMAGE_REDUCTION",
+								"val" : -20,
+								"duration" : "N_TURNS",
+								"turns" : 3,
+								"subtype" : "damageTypeAll"
+							}
+						}
+					}
+				}
+			},
+			"none" : {},
+			"basic" : {},
+			"advanced" : {},
+			"expert" : {}
+		}
+	}
 }

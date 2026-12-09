@@ -1,43 +1,43 @@
 {
-  "name": "Early Preserve Assets (1.1.6)",
-  "description": "Historical portraits, town background, music and Halfling/Hobbit visuals for Classic. Classic balance and Stack Experience are retained; Halflings occupy one hex.",
-  "author": "FF Team, mod : Turbanellos",
-  "version": "1.0.0",
-  "modType": "Town",
-  "compatibility": {
-    "min": "1.8.0"
-  },
-  "keepDisabled": true,
-  "depends": [
-    "preserve-town.classic"
-  ],
-  "conflicts": [
-    "preserve-town.modern"
-  ],
-  "creatures": [
-    "config/creatures.json"
-  ],
-  "heroes": [
-    "config/heroes.json"
-  ],
-  "factions": [
-    "config/factions.json"
-  ],
-  "polish": {
-    "translations": [
-      "translation/polish.json"
-    ],
-    "name": "Rezerwat – zasoby Early (1.1.6)",
-    "description": "Historyczne portrety, tło miasta, muzyka oraz grafiki Niziołków i Hobbitów dla Classic. Zachowuje balans i doświadczenie oddziałów Classic; jednostki T1 zajmują jeden heks."
-  },
-  "german": {
-    "translations": [
-      "translation/german.json"
-    ]
-  },
-  "chinese": {
-    "translations": [
-      "translation/chinese.json"
-    ]
-  }
+	"name" : "Early Preserve Assets (1.1.6)",
+	"description" : "Historical portraits, town background, music and Halfling/Hobbit visuals for Classic. Classic balance and Stack Experience are retained; Halflings occupy one hex.",
+	"author" : "FF Team, mod : Turbanellos",
+	"version" : "1.0.0",
+	"modType" : "Town",
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"keepDisabled" : true,
+	"depends" : [
+		"preserve-town.classic"
+	],
+	"conflicts" : [
+		"preserve-town.modern"
+	],
+	"creatures" : [
+		"config/creatures.json"
+	],
+	"heroes" : [
+		"config/heroes.json"
+	],
+	"factions" : [
+		"config/factions.json"
+	],
+	"polish" : {
+		"translations" : [
+			"translation/polish.json"
+		],
+		"name" : "Rezerwat – zasoby Early (1.1.6)",
+		"description" : "Historyczne portrety, tło miasta, muzyka oraz grafiki Niziołków i Hobbitów dla Classic. Zachowuje balans i doświadczenie oddziałów Classic; jednostki T1 zajmują jeden heks."
+	},
+	"german" : {
+		"translations" : [
+			"translation/german.json"
+		]
+	},
+	"chinese" : {
+		"translations" : [
+			"translation/chinese.json"
+		]
+	}
 }

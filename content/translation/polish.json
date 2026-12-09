@@ -1,0 +1,10 @@
+{
+	"mod.name": "Rezerwat – Dziedzictwo",
+	"mod.classic.name": "Rezerwat – klasyczny",
+	"mod.classic.description": "Nowe miasto inspirowane leśnym środowiskiem autorstwa Ben Yana",
+	"mod.earlyassets.name": "Rezerwat – zasoby Early (1.1.6)",
+	"mod.earlyassets.description": "Historyczne portrety, tło miasta, muzyka oraz grafiki Niziołków i Hobbitów dla Classic. Zachowuje balans i doświadczenie oddziałów Classic; jednostki T1 zajmują jeden heks.",
+	"mod.modern.name": "Rezerwat – współczesny",
+	"mod.wogfountains.name": "Kompatybilność Modern – Fontanny mikstur WoG",
+	"mod.wogfountains.description": "Łączy nagrody leśnych druidów z miksturą Hydromel przy Fontannie Szczęścia. Włącz, gdy oba wymagane submody są aktywne."
+}

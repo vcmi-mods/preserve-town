@@ -1,117 +1,160 @@
 {
-    "extra2raven":
-    {
-        "description": "Ravens answer the High Druids' summons. They fly, retaliate repeatedly and may blind their targets; summoned flocks disappear after the battle.",
-        "name" :
-        {
-            "plural" : "Ravens",
-            "singular" : "Raven"
-        },
-        "advMapAmount" :
-        {
-             "max" : 25,
-             "min" : 16
-        },
-        "faction" : "preserve",
-        "special" : true,
-        "aiValue" : 228,
-        "attack" : 7,
-        "cost" :
-        {
-            "gold" : 150
-        },
-        "damage" :
-        {
-             "max" : 4,
-             "min" : 3
-        },
-        "defense" : 4,
-        "fightValue" : 233,
-    "graphics": {
-      "animation": "preserve/battle/creatures/Z2Raven.def",
-      "map": "preserve/map/creatures/AVWC166.def",
-      "iconSmall": "preserve/iconsSmall/creatures/CPRSEX2P.png",
-      "iconLarge": "preserve/iconsBig/creatures/CPRLEX2P.png",
-      "timeBetweenFidgets": 1,
-      "animationTime": {
-        "walk": 1.50,
-        "attack": 1,
-        "idle": 10
-      }
-    },
-        "growth" : 8,
-        "hitPoints" : 13,
-        "level" : 2,
-        "sound" :
-        {
-            "attack": "ROCCATTK.wav",
-            "defend": "ROCCDFND.wav",
-            "killed": "ROCCKILL.wav",
-            "move": "ROCCMOVE.wav",
-            "wince": "ROCCWNCE.wav"
-        },
-        "speed" : 8,
-    "abilities":
-        {
-        "canFly" :
-        {
-            "type" : "FLYING", "subtype" : "movementFlying"
-        },
-            "extraRetaliation" :
-            {
-                "type" : "ADDITIONAL_RETALIATION",
-                "val" : 5
-            },
-            "blinds" :
-            {
-                "type" : "SPELL_AFTER_ATTACK",
-                "subtype" : "spell.blind",
-                "val" : 30,
-                "addInfo" : [1, 2]
-            }
-        },
-        "stackExperience" :
-        [
-            {
-                "bonus" :
-                {
-                    "type" : "PRIMARY_SKILL",
-                    "subtype" : "primarySkill.attack"
-                },
-                "values" : [ 0, 1, 1, 2, 2, 2, 3, 3, 3, 4 ]
-            },
-            {
-                "bonus" :
-                {
-                    "type" : "PRIMARY_SKILL",
-                    "subtype" : "primarySkill.defence"
-                },
-                "values" : [ 1, 1, 1, 2, 2, 3, 3, 3, 4, 4 ]
-            },
-            {
-                "bonus" :
-                {
-                    "type" : "CREATURE_DAMAGE",
-                    "subtype" : "creatureDamageMax"
-                },
-                "values" : [ 0, 1, 1, 1, 2, 2, 2, 3, 3, 4 ]
-            },
-            {
-                "bonus" :
-                {
-                    "type" : "CREATURE_DAMAGE",
-                    "subtype" : "creatureDamageMin"
-                },
-                "values" : [ 0, 0, 1, 1, 1, 2, 2, 3, 3, 3 ]
-            },
-            {
-                "bonus" :
-                {
-                    "valueType" : "PERCENT_TO_BASE",
-                    "type" : "STACK_HEALTH"
-                },
-                "values" : [ 5, 10, 15, 20, 25, 30, 35, 40, 45, 50 ]
-            }
-        ]
-    }
+	"extra2raven" : {
+		"description" : "Ravens answer the High Druids' summons. They fly, retaliate repeatedly and may blind their targets; summoned flocks disappear after the battle.",
+		"name" : {
+			"plural" : "Ravens",
+			"singular" : "Raven"
+		},
+		"advMapAmount" : {
+			"max" : 25,
+			"min" : 16
+		},
+		"faction" : "preserve",
+		"special" : true,
+		"aiValue" : 228,
+		"attack" : 7,
+		"cost" : {
+			"gold" : 150
+		},
+		"damage" : {
+			"max" : 4,
+			"min" : 3
+		},
+		"defense" : 4,
+		"fightValue" : 233,
+		"graphics" : {
+			"animation" : "preserve/battle/creatures/Z2Raven.def",
+			"map" : "preserve/map/creatures/AVWC166.def",
+			"iconSmall" : "preserve/iconsSmall/creatures/CPRSEX2P.png",
+			"iconLarge" : "preserve/iconsBig/creatures/CPRLEX2P.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1.5,
+				"attack" : 1,
+				"idle" : 10
+			}
+		},
+		"growth" : 8,
+		"hitPoints" : 13,
+		"level" : 2,
+		"sound" : {
+			"attack" : "ROCCATTK.wav",
+			"defend" : "ROCCDFND.wav",
+			"killed" : "ROCCKILL.wav",
+			"move" : "ROCCMOVE.wav",
+			"wince" : "ROCCWNCE.wav"
+		},
+		"speed" : 8,
+		"abilities" : {
+			"canFly" : {
+				"type" : "FLYING",
+				"subtype" : "movementFlying"
+			},
+			"extraRetaliation" : {
+				"type" : "ADDITIONAL_RETALIATION",
+				"val" : 5
+			},
+			"blinds" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "spell.blind",
+				"val" : 30,
+				"addInfo" : [
+					1,
+					2
+				]
+			}
+		},
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "primarySkill.attack"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "primarySkill.defence"
+				},
+				"values" : [
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4,
+					4
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMax"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMin"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
+				},
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			}
+		]
+	}
 }

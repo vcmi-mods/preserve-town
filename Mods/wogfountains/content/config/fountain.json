@@ -1,431 +1,431 @@
 {
-  "core:fountainOfFortune": {
-    "types": {
-      "fountainOfFortune": {
-        "rewards": [
-          {
-            "message": "{Fountain} {of} {Fortune}\n\nYou fill a flask with water from the fountain.\nNow you have three doses of {Hydromel} {Potion}.\n\nThis potion increases Attack and Defense while equipped.\n\nEquip the flask before a battle to use one dose. Keep it in your backpack to save the potion.\n\nYour Forest Druids gain additional power for the next battle.",
-            "bonuses": [
-              {
-                "type": "LUCK",
-                "val": 3,
-                "duration": "ONE_BATTLE",
-                "description": 69
-              },
-              {
-                "type": "PRIMARY_SKILL",
-                "val": 2,
-                "subtype": "attack",
-                "valueType": "ADDITIVE_VALUE",
-                "duration": "ONE_BATTLE",
-                "limiters": [
-                  {
-                    "type": "CREATURE_TYPE_LIMITER",
-                    "creature": "preserve-town.modern:fairybear",
-                    "includeUpgrades": true
-                  }
-                ]
-              },
-              {
-                "type": "PRIMARY_SKILL",
-                "val": 2,
-                "subtype": "defence",
-                "valueType": "ADDITIVE_VALUE",
-                "duration": "ONE_BATTLE",
-                "limiters": [
-                  {
-                    "type": "CREATURE_TYPE_LIMITER",
-                    "creature": "preserve-town.modern:fairybear",
-                    "includeUpgrades": true
-                  }
-                ]
-              },
-              {
-                "type": "BATTLE_EVENT_TRIGGER",
-                "subtype": "enchanted",
-                "val": 2,
-                "duration": "ONE_BATTLE",
-                "limiters": [
-                  {
-                    "type": "CREATURE_TYPE_LIMITER",
-                    "creature": "preserve-town.modern:fairybear",
-                    "includeUpgrades": true
-                  }
-                ],
-                "addInfo": {
-                  "spell": "bless"
-                }
-              },
-              {
-                "type": "STACKS_SPEED",
-                "val": 1,
-                "valueType": "BASE_NUMBER",
-                "duration": "ONE_BATTLE",
-                "limiters": [
-                  {
-                    "type": "CREATURE_TYPE_LIMITER",
-                    "creature": "preserve-town.modern:fairybear",
-                    "includeUpgrades": true
-                  }
-                ]
-              }
-            ],
-            "artifacts": [
-              "wake-of-gods.mapobjects.potionfountains:hydromelPotion"
-            ],
-            "limiter": {
-              "allOf": [
-                {
-                  "anyOf": [
-                    {
-                      "creatures": [
-                        {
-                          "type": "preserve-town.modern:fairybear",
-                          "amount": 1
-                        }
-                      ]
-                    },
-                    {
-                      "creatures": [
-                        {
-                          "type": "preserve-town.modern:mysticalbear",
-                          "amount": 1
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "noneOf": [
-                    {
-                      "artifacts": [
-                        "wake-of-gods.mapobjects.potionfountains:hydromelPotion"
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            "movePercentage": 0
-          },
-          {
-            "message": "{Fountain} {of} {Fortune}\n\nYou fill a flask with water from the fountain.\nNow you have three doses of {Hydromel} {Potion}.\n\nThis potion increases Attack and Defense while equipped.\n\nEquip the flask before a battle to use one dose. Keep it in your backpack to save the potion.\n\nYour Forest Druids gain additional power for the next battle.",
-            "bonuses": [
-              {
-                "type": "LUCK",
-                "val": 3,
-                "duration": "ONE_BATTLE",
-                "description": 69
-              },
-              {
-                "type": "PRIMARY_SKILL",
-                "val": 2,
-                "subtype": "attack",
-                "valueType": "ADDITIVE_VALUE",
-                "duration": "ONE_BATTLE",
-                "limiters": [
-                  {
-                    "type": "CREATURE_TYPE_LIMITER",
-                    "creature": "preserve-town.modern:fairybear",
-                    "includeUpgrades": true
-                  }
-                ]
-              },
-              {
-                "type": "PRIMARY_SKILL",
-                "val": 2,
-                "subtype": "defence",
-                "valueType": "ADDITIVE_VALUE",
-                "duration": "ONE_BATTLE",
-                "limiters": [
-                  {
-                    "type": "CREATURE_TYPE_LIMITER",
-                    "creature": "preserve-town.modern:fairybear",
-                    "includeUpgrades": true
-                  }
-                ]
-              },
-              {
-                "type": "BATTLE_EVENT_TRIGGER",
-                "subtype": "enchanted",
-                "val": 2,
-                "duration": "ONE_BATTLE",
-                "limiters": [
-                  {
-                    "type": "CREATURE_TYPE_LIMITER",
-                    "creature": "preserve-town.modern:fairybear",
-                    "includeUpgrades": true
-                  }
-                ],
-                "addInfo": {
-                  "spell": "bless"
-                }
-              },
-              {
-                "type": "STACKS_SPEED",
-                "val": 1,
-                "valueType": "BASE_NUMBER",
-                "duration": "ONE_BATTLE",
-                "limiters": [
-                  {
-                    "type": "CREATURE_TYPE_LIMITER",
-                    "creature": "preserve-town.modern:fairybear",
-                    "includeUpgrades": true
-                  }
-                ]
-              }
-            ],
-            "artifacts": [
-              "wake-of-gods.mapobjects.potionfountains:hydromelPotion"
-            ],
-            "takenArtifacts": [
-              "wake-of-gods.mapobjects.potionfountains:hydromelPotion"
-            ],
-            "limiter": {
-              "allOf": [
-                {
-                  "anyOf": [
-                    {
-                      "creatures": [
-                        {
-                          "type": "preserve-town.modern:fairybear",
-                          "amount": 1
-                        }
-                      ]
-                    },
-                    {
-                      "creatures": [
-                        {
-                          "type": "preserve-town.modern:mysticalbear",
-                          "amount": 1
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "artifacts": [
-                    "wake-of-gods.mapobjects.potionfountains:hydromelPotion"
-                  ]
-                }
-              ]
-            },
-            "movePercentage": 0
-          },
-          {
-            "message": "{Fountain} {of} {Fortune}\n\nYou fill a flask with water from the fountain.\nNow you have three doses of {Hydromel} {Potion}.\n\nThis potion increases Attack and Defense while equipped.\n\nEquip the flask before a battle to use one dose. Keep it in your backpack to save the potion.",
-            "appearChance": {
-              "min": 0,
-              "max": 25
-            },
-            "bonuses": [
-              {
-                "type": "LUCK",
-                "val": -1,
-                "duration": "ONE_BATTLE",
-                "description": 69
-              }
-            ],
-            "artifacts": [
-              "wake-of-gods.mapobjects.potionfountains:hydromelPotion"
-            ],
-            "limiter": {
-              "noneOf": [
-                {
-                  "artifacts": [
-                    "wake-of-gods.mapobjects.potionfountains:hydromelPotion"
-                  ]
-                }
-              ]
-            }
-          },
-          {
-            "message": "{Fountain} {of} {Fortune}\n\nYou fill a flask with water from the fountain.\nNow you have three doses of {Hydromel} {Potion}.\n\nThis potion increases Attack and Defense while equipped.\n\nEquip the flask before a battle to use one dose. Keep it in your backpack to save the potion.",
-            "appearChance": {
-              "min": 0,
-              "max": 25
-            },
-            "bonuses": [
-              {
-                "type": "LUCK",
-                "val": -1,
-                "duration": "ONE_BATTLE",
-                "description": 69
-              }
-            ],
-            "artifacts": [
-              "wake-of-gods.mapobjects.potionfountains:hydromelPotion"
-            ],
-            "takenArtifacts": [
-              "wake-of-gods.mapobjects.potionfountains:hydromelPotion"
-            ],
-            "limiter": {
-              "artifacts": [
-                "wake-of-gods.mapobjects.potionfountains:hydromelPotion"
-              ]
-            }
-          },
-          {
-            "message": "{Fountain} {of} {Fortune}\n\nYou fill a flask with water from the fountain.\nNow you have three doses of {Hydromel} {Potion}.\n\nThis potion increases Attack and Defense while equipped.\n\nEquip the flask before a battle to use one dose. Keep it in your backpack to save the potion.",
-            "appearChance": {
-              "min": 25,
-              "max": 50
-            },
-            "bonuses": [
-              {
-                "type": "LUCK",
-                "val": 1,
-                "duration": "ONE_BATTLE",
-                "description": 69
-              }
-            ],
-            "artifacts": [
-              "wake-of-gods.mapobjects.potionfountains:hydromelPotion"
-            ],
-            "limiter": {
-              "noneOf": [
-                {
-                  "artifacts": [
-                    "wake-of-gods.mapobjects.potionfountains:hydromelPotion"
-                  ]
-                }
-              ]
-            }
-          },
-          {
-            "message": "{Fountain} {of} {Fortune}\n\nYou fill a flask with water from the fountain.\nNow you have three doses of {Hydromel} {Potion}.\n\nThis potion increases Attack and Defense while equipped.\n\nEquip the flask before a battle to use one dose. Keep it in your backpack to save the potion.",
-            "appearChance": {
-              "min": 25,
-              "max": 50
-            },
-            "bonuses": [
-              {
-                "type": "LUCK",
-                "val": 1,
-                "duration": "ONE_BATTLE",
-                "description": 69
-              }
-            ],
-            "artifacts": [
-              "wake-of-gods.mapobjects.potionfountains:hydromelPotion"
-            ],
-            "takenArtifacts": [
-              "wake-of-gods.mapobjects.potionfountains:hydromelPotion"
-            ],
-            "limiter": {
-              "artifacts": [
-                "wake-of-gods.mapobjects.potionfountains:hydromelPotion"
-              ]
-            }
-          },
-          {
-            "message": "{Fountain} {of} {Fortune}\n\nYou fill a flask with water from the fountain.\nNow you have three doses of {Hydromel} {Potion}.\n\nThis potion increases Attack and Defense while equipped.\n\nEquip the flask before a battle to use one dose. Keep it in your backpack to save the potion.",
-            "appearChance": {
-              "min": 50,
-              "max": 75
-            },
-            "bonuses": [
-              {
-                "type": "LUCK",
-                "val": 2,
-                "duration": "ONE_BATTLE",
-                "description": 69
-              }
-            ],
-            "artifacts": [
-              "wake-of-gods.mapobjects.potionfountains:hydromelPotion"
-            ],
-            "limiter": {
-              "noneOf": [
-                {
-                  "artifacts": [
-                    "wake-of-gods.mapobjects.potionfountains:hydromelPotion"
-                  ]
-                }
-              ]
-            }
-          },
-          {
-            "message": "{Fountain} {of} {Fortune}\n\nYou fill a flask with water from the fountain.\nNow you have three doses of {Hydromel} {Potion}.\n\nThis potion increases Attack and Defense while equipped.\n\nEquip the flask before a battle to use one dose. Keep it in your backpack to save the potion.",
-            "appearChance": {
-              "min": 50,
-              "max": 75
-            },
-            "bonuses": [
-              {
-                "type": "LUCK",
-                "val": 2,
-                "duration": "ONE_BATTLE",
-                "description": 69
-              }
-            ],
-            "artifacts": [
-              "wake-of-gods.mapobjects.potionfountains:hydromelPotion"
-            ],
-            "takenArtifacts": [
-              "wake-of-gods.mapobjects.potionfountains:hydromelPotion"
-            ],
-            "limiter": {
-              "artifacts": [
-                "wake-of-gods.mapobjects.potionfountains:hydromelPotion"
-              ]
-            }
-          },
-          {
-            "message": "{Fountain} {of} {Fortune}\n\nYou fill a flask with water from the fountain.\nNow you have three doses of {Hydromel} {Potion}.\n\nThis potion increases Attack and Defense while equipped.\n\nEquip the flask before a battle to use one dose. Keep it in your backpack to save the potion.",
-            "appearChance": {
-              "min": 75,
-              "max": 100
-            },
-            "bonuses": [
-              {
-                "type": "LUCK",
-                "val": 3,
-                "duration": "ONE_BATTLE",
-                "description": 69
-              }
-            ],
-            "artifacts": [
-              "wake-of-gods.mapobjects.potionfountains:hydromelPotion"
-            ],
-            "limiter": {
-              "noneOf": [
-                {
-                  "artifacts": [
-                    "wake-of-gods.mapobjects.potionfountains:hydromelPotion"
-                  ]
-                }
-              ]
-            }
-          },
-          {
-            "message": "{Fountain} {of} {Fortune}\n\nYou fill a flask with water from the fountain.\nNow you have three doses of {Hydromel} {Potion}.\n\nThis potion increases Attack and Defense while equipped.\n\nEquip the flask before a battle to use one dose. Keep it in your backpack to save the potion.",
-            "appearChance": {
-              "min": 75,
-              "max": 100
-            },
-            "bonuses": [
-              {
-                "type": "LUCK",
-                "val": 3,
-                "duration": "ONE_BATTLE",
-                "description": 69
-              }
-            ],
-            "artifacts": [
-              "wake-of-gods.mapobjects.potionfountains:hydromelPotion"
-            ],
-            "takenArtifacts": [
-              "wake-of-gods.mapobjects.potionfountains:hydromelPotion"
-            ],
-            "limiter": {
-              "artifacts": [
-                "wake-of-gods.mapobjects.potionfountains:hydromelPotion"
-              ]
-            }
-          }
-        ]
-      }
-    }
-  }
+	"core:fountainOfFortune" : {
+		"types" : {
+			"fountainOfFortune" : {
+				"rewards" : [
+					{
+						"message" : "{Fountain} {of} {Fortune}\n\nYou fill a flask with water from the fountain.\nNow you have three doses of {Hydromel} {Potion}.\n\nThis potion increases Attack and Defense while equipped.\n\nEquip the flask before a battle to use one dose. Keep it in your backpack to save the potion.\n\nYour Forest Druids gain additional power for the next battle.",
+						"bonuses" : [
+							{
+								"type" : "LUCK",
+								"val" : 3,
+								"duration" : "ONE_BATTLE",
+								"description" : 69
+							},
+							{
+								"type" : "PRIMARY_SKILL",
+								"val" : 2,
+								"subtype" : "attack",
+								"valueType" : "ADDITIVE_VALUE",
+								"duration" : "ONE_BATTLE",
+								"limiters" : [
+									{
+										"type" : "CREATURE_TYPE_LIMITER",
+										"creature" : "preserve-town.modern:fairybear",
+										"includeUpgrades" : true
+									}
+								]
+							},
+							{
+								"type" : "PRIMARY_SKILL",
+								"val" : 2,
+								"subtype" : "defence",
+								"valueType" : "ADDITIVE_VALUE",
+								"duration" : "ONE_BATTLE",
+								"limiters" : [
+									{
+										"type" : "CREATURE_TYPE_LIMITER",
+										"creature" : "preserve-town.modern:fairybear",
+										"includeUpgrades" : true
+									}
+								]
+							},
+							{
+								"type" : "BATTLE_EVENT_TRIGGER",
+								"subtype" : "enchanted",
+								"val" : 2,
+								"duration" : "ONE_BATTLE",
+								"limiters" : [
+									{
+										"type" : "CREATURE_TYPE_LIMITER",
+										"creature" : "preserve-town.modern:fairybear",
+										"includeUpgrades" : true
+									}
+								],
+								"addInfo" : {
+									"spell" : "bless"
+								}
+							},
+							{
+								"type" : "STACKS_SPEED",
+								"val" : 1,
+								"valueType" : "BASE_NUMBER",
+								"duration" : "ONE_BATTLE",
+								"limiters" : [
+									{
+										"type" : "CREATURE_TYPE_LIMITER",
+										"creature" : "preserve-town.modern:fairybear",
+										"includeUpgrades" : true
+									}
+								]
+							}
+						],
+						"artifacts" : [
+							"wake-of-gods.mapobjects.potionfountains:hydromelPotion"
+						],
+						"limiter" : {
+							"allOf" : [
+								{
+									"anyOf" : [
+										{
+											"creatures" : [
+												{
+													"type" : "preserve-town.modern:fairybear",
+													"amount" : 1
+												}
+											]
+										},
+										{
+											"creatures" : [
+												{
+													"type" : "preserve-town.modern:mysticalbear",
+													"amount" : 1
+												}
+											]
+										}
+									]
+								},
+								{
+									"noneOf" : [
+										{
+											"artifacts" : [
+												"wake-of-gods.mapobjects.potionfountains:hydromelPotion"
+											]
+										}
+									]
+								}
+							]
+						},
+						"movePercentage" : 0
+					},
+					{
+						"message" : "{Fountain} {of} {Fortune}\n\nYou fill a flask with water from the fountain.\nNow you have three doses of {Hydromel} {Potion}.\n\nThis potion increases Attack and Defense while equipped.\n\nEquip the flask before a battle to use one dose. Keep it in your backpack to save the potion.\n\nYour Forest Druids gain additional power for the next battle.",
+						"bonuses" : [
+							{
+								"type" : "LUCK",
+								"val" : 3,
+								"duration" : "ONE_BATTLE",
+								"description" : 69
+							},
+							{
+								"type" : "PRIMARY_SKILL",
+								"val" : 2,
+								"subtype" : "attack",
+								"valueType" : "ADDITIVE_VALUE",
+								"duration" : "ONE_BATTLE",
+								"limiters" : [
+									{
+										"type" : "CREATURE_TYPE_LIMITER",
+										"creature" : "preserve-town.modern:fairybear",
+										"includeUpgrades" : true
+									}
+								]
+							},
+							{
+								"type" : "PRIMARY_SKILL",
+								"val" : 2,
+								"subtype" : "defence",
+								"valueType" : "ADDITIVE_VALUE",
+								"duration" : "ONE_BATTLE",
+								"limiters" : [
+									{
+										"type" : "CREATURE_TYPE_LIMITER",
+										"creature" : "preserve-town.modern:fairybear",
+										"includeUpgrades" : true
+									}
+								]
+							},
+							{
+								"type" : "BATTLE_EVENT_TRIGGER",
+								"subtype" : "enchanted",
+								"val" : 2,
+								"duration" : "ONE_BATTLE",
+								"limiters" : [
+									{
+										"type" : "CREATURE_TYPE_LIMITER",
+										"creature" : "preserve-town.modern:fairybear",
+										"includeUpgrades" : true
+									}
+								],
+								"addInfo" : {
+									"spell" : "bless"
+								}
+							},
+							{
+								"type" : "STACKS_SPEED",
+								"val" : 1,
+								"valueType" : "BASE_NUMBER",
+								"duration" : "ONE_BATTLE",
+								"limiters" : [
+									{
+										"type" : "CREATURE_TYPE_LIMITER",
+										"creature" : "preserve-town.modern:fairybear",
+										"includeUpgrades" : true
+									}
+								]
+							}
+						],
+						"artifacts" : [
+							"wake-of-gods.mapobjects.potionfountains:hydromelPotion"
+						],
+						"takenArtifacts" : [
+							"wake-of-gods.mapobjects.potionfountains:hydromelPotion"
+						],
+						"limiter" : {
+							"allOf" : [
+								{
+									"anyOf" : [
+										{
+											"creatures" : [
+												{
+													"type" : "preserve-town.modern:fairybear",
+													"amount" : 1
+												}
+											]
+										},
+										{
+											"creatures" : [
+												{
+													"type" : "preserve-town.modern:mysticalbear",
+													"amount" : 1
+												}
+											]
+										}
+									]
+								},
+								{
+									"artifacts" : [
+										"wake-of-gods.mapobjects.potionfountains:hydromelPotion"
+									]
+								}
+							]
+						},
+						"movePercentage" : 0
+					},
+					{
+						"message" : "{Fountain} {of} {Fortune}\n\nYou fill a flask with water from the fountain.\nNow you have three doses of {Hydromel} {Potion}.\n\nThis potion increases Attack and Defense while equipped.\n\nEquip the flask before a battle to use one dose. Keep it in your backpack to save the potion.",
+						"appearChance" : {
+							"min" : 0,
+							"max" : 25
+						},
+						"bonuses" : [
+							{
+								"type" : "LUCK",
+								"val" : -1,
+								"duration" : "ONE_BATTLE",
+								"description" : 69
+							}
+						],
+						"artifacts" : [
+							"wake-of-gods.mapobjects.potionfountains:hydromelPotion"
+						],
+						"limiter" : {
+							"noneOf" : [
+								{
+									"artifacts" : [
+										"wake-of-gods.mapobjects.potionfountains:hydromelPotion"
+									]
+								}
+							]
+						}
+					},
+					{
+						"message" : "{Fountain} {of} {Fortune}\n\nYou fill a flask with water from the fountain.\nNow you have three doses of {Hydromel} {Potion}.\n\nThis potion increases Attack and Defense while equipped.\n\nEquip the flask before a battle to use one dose. Keep it in your backpack to save the potion.",
+						"appearChance" : {
+							"min" : 0,
+							"max" : 25
+						},
+						"bonuses" : [
+							{
+								"type" : "LUCK",
+								"val" : -1,
+								"duration" : "ONE_BATTLE",
+								"description" : 69
+							}
+						],
+						"artifacts" : [
+							"wake-of-gods.mapobjects.potionfountains:hydromelPotion"
+						],
+						"takenArtifacts" : [
+							"wake-of-gods.mapobjects.potionfountains:hydromelPotion"
+						],
+						"limiter" : {
+							"artifacts" : [
+								"wake-of-gods.mapobjects.potionfountains:hydromelPotion"
+							]
+						}
+					},
+					{
+						"message" : "{Fountain} {of} {Fortune}\n\nYou fill a flask with water from the fountain.\nNow you have three doses of {Hydromel} {Potion}.\n\nThis potion increases Attack and Defense while equipped.\n\nEquip the flask before a battle to use one dose. Keep it in your backpack to save the potion.",
+						"appearChance" : {
+							"min" : 25,
+							"max" : 50
+						},
+						"bonuses" : [
+							{
+								"type" : "LUCK",
+								"val" : 1,
+								"duration" : "ONE_BATTLE",
+								"description" : 69
+							}
+						],
+						"artifacts" : [
+							"wake-of-gods.mapobjects.potionfountains:hydromelPotion"
+						],
+						"limiter" : {
+							"noneOf" : [
+								{
+									"artifacts" : [
+										"wake-of-gods.mapobjects.potionfountains:hydromelPotion"
+									]
+								}
+							]
+						}
+					},
+					{
+						"message" : "{Fountain} {of} {Fortune}\n\nYou fill a flask with water from the fountain.\nNow you have three doses of {Hydromel} {Potion}.\n\nThis potion increases Attack and Defense while equipped.\n\nEquip the flask before a battle to use one dose. Keep it in your backpack to save the potion.",
+						"appearChance" : {
+							"min" : 25,
+							"max" : 50
+						},
+						"bonuses" : [
+							{
+								"type" : "LUCK",
+								"val" : 1,
+								"duration" : "ONE_BATTLE",
+								"description" : 69
+							}
+						],
+						"artifacts" : [
+							"wake-of-gods.mapobjects.potionfountains:hydromelPotion"
+						],
+						"takenArtifacts" : [
+							"wake-of-gods.mapobjects.potionfountains:hydromelPotion"
+						],
+						"limiter" : {
+							"artifacts" : [
+								"wake-of-gods.mapobjects.potionfountains:hydromelPotion"
+							]
+						}
+					},
+					{
+						"message" : "{Fountain} {of} {Fortune}\n\nYou fill a flask with water from the fountain.\nNow you have three doses of {Hydromel} {Potion}.\n\nThis potion increases Attack and Defense while equipped.\n\nEquip the flask before a battle to use one dose. Keep it in your backpack to save the potion.",
+						"appearChance" : {
+							"min" : 50,
+							"max" : 75
+						},
+						"bonuses" : [
+							{
+								"type" : "LUCK",
+								"val" : 2,
+								"duration" : "ONE_BATTLE",
+								"description" : 69
+							}
+						],
+						"artifacts" : [
+							"wake-of-gods.mapobjects.potionfountains:hydromelPotion"
+						],
+						"limiter" : {
+							"noneOf" : [
+								{
+									"artifacts" : [
+										"wake-of-gods.mapobjects.potionfountains:hydromelPotion"
+									]
+								}
+							]
+						}
+					},
+					{
+						"message" : "{Fountain} {of} {Fortune}\n\nYou fill a flask with water from the fountain.\nNow you have three doses of {Hydromel} {Potion}.\n\nThis potion increases Attack and Defense while equipped.\n\nEquip the flask before a battle to use one dose. Keep it in your backpack to save the potion.",
+						"appearChance" : {
+							"min" : 50,
+							"max" : 75
+						},
+						"bonuses" : [
+							{
+								"type" : "LUCK",
+								"val" : 2,
+								"duration" : "ONE_BATTLE",
+								"description" : 69
+							}
+						],
+						"artifacts" : [
+							"wake-of-gods.mapobjects.potionfountains:hydromelPotion"
+						],
+						"takenArtifacts" : [
+							"wake-of-gods.mapobjects.potionfountains:hydromelPotion"
+						],
+						"limiter" : {
+							"artifacts" : [
+								"wake-of-gods.mapobjects.potionfountains:hydromelPotion"
+							]
+						}
+					},
+					{
+						"message" : "{Fountain} {of} {Fortune}\n\nYou fill a flask with water from the fountain.\nNow you have three doses of {Hydromel} {Potion}.\n\nThis potion increases Attack and Defense while equipped.\n\nEquip the flask before a battle to use one dose. Keep it in your backpack to save the potion.",
+						"appearChance" : {
+							"min" : 75,
+							"max" : 100
+						},
+						"bonuses" : [
+							{
+								"type" : "LUCK",
+								"val" : 3,
+								"duration" : "ONE_BATTLE",
+								"description" : 69
+							}
+						],
+						"artifacts" : [
+							"wake-of-gods.mapobjects.potionfountains:hydromelPotion"
+						],
+						"limiter" : {
+							"noneOf" : [
+								{
+									"artifacts" : [
+										"wake-of-gods.mapobjects.potionfountains:hydromelPotion"
+									]
+								}
+							]
+						}
+					},
+					{
+						"message" : "{Fountain} {of} {Fortune}\n\nYou fill a flask with water from the fountain.\nNow you have three doses of {Hydromel} {Potion}.\n\nThis potion increases Attack and Defense while equipped.\n\nEquip the flask before a battle to use one dose. Keep it in your backpack to save the potion.",
+						"appearChance" : {
+							"min" : 75,
+							"max" : 100
+						},
+						"bonuses" : [
+							{
+								"type" : "LUCK",
+								"val" : 3,
+								"duration" : "ONE_BATTLE",
+								"description" : 69
+							}
+						],
+						"artifacts" : [
+							"wake-of-gods.mapobjects.potionfountains:hydromelPotion"
+						],
+						"takenArtifacts" : [
+							"wake-of-gods.mapobjects.potionfountains:hydromelPotion"
+						],
+						"limiter" : {
+							"artifacts" : [
+								"wake-of-gods.mapobjects.potionfountains:hydromelPotion"
+							]
+						}
+					}
+				]
+			}
+		}
+	}
 }

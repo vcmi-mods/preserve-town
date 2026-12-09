@@ -1,138 +1,138 @@
 {
-    "name": "Preserve Classic",
-    "description": "Historical 1.2.4 generation",
-    "author": "FF Team, mod : Turbanellos",
-    "contact": "http://forum.vcmi.eu/index.php",
-    "version": "1.2.4",
-    "modType": "Town",
-    "compatibility": {
-        "min": "1.8.0"
-    },
-    "chinese": {
-        "name": "禁林",
-        "description": "禁林生物的设计源自魔戒的世界观，是一片被遗忘的领域。作者：FF Team、Turbanellos、By003。",
-        "translations": [
-            "translation/preserve/chinese.json"
-        ]
-    },
-    "german": {
-        "name": "Reservat",
-        "description": "Neue Stadt erstellt von Turbanellos, The Forgotten Fields, avatar, acidchalk",
-        "translations": [
-            "translation/preserve/german.json"
-        ]
-    },
-    "polish": {
-        "name": "Rezerwat – klasyczny",
-        "description": "Nowe miasto inspirowane leśnym środowiskiem autorstwa Ben Yana",
-        "translations": [
-            "translation/preserve/polish.json"
-        ]
-    },
-    "factions": [
-        "config/preserve/town"
-    ],
-    "creatures": [
-        "config/preserve/creatures/halflings.json",
-        "config/preserve/creatures/hobbit.json",
-        "config/preserve/creatures/treelurker.json",
-        "config/preserve/creatures/caveleaper.json",
-        "config/preserve/creatures/magiceye.json",
-        "config/preserve/creatures/misfortuneeye.json",
-        "config/preserve/creatures/foxdruid.json",
-        "config/preserve/creatures/highdruid.json",
-        "config/preserve/creatures/hippogryph.json",
-        "config/preserve/creatures/grimhippo.json",
-        "config/preserve/creatures/fairybear.json",
-        "config/preserve/creatures/mysticalbear.json",
-        "config/preserve/creatures/treant.json",
-        "config/preserve/creatures/ancienttreant.json",
-        "config/preserve/creatures/zext1Raven.json",
-        "config/preserve/creatures/zext2Benu.json",
-        "config/preserve/creatures/fcommander.json"
-    ],
-    "heroClasses": [
-        "config/preserve/classes/guardian.json",
-        "config/preserve/classes/bard.json"
-    ],
-    "heroes": [
-        "config/preserve/heroes/A_kulkin.json",
-        "config/preserve/heroes/B_julian.json",
-        "config/preserve/heroes/C_hanna.json",
-        "config/preserve/heroes/D_terence.json",
-        "config/preserve/heroes/E_niclas.json",
-        "config/preserve/heroes/F_ceretus.json",
-        "config/preserve/heroes/G_agnes.json",
-        "config/preserve/heroes/H_lorenzo.json",
-        "config/preserve/heroes/I_anastasia.json",
-        "config/preserve/heroes/J_pamela.json",
-        "config/preserve/heroes/K_polly.json",
-        "config/preserve/heroes/L_ken.json",
-        "config/preserve/heroes/M_wildhayen.json",
-        "config/preserve/heroes/N_belinda.json",
-        "config/preserve/heroes/O_karen.json",
-        "config/preserve/heroes/P_renata.json",
-        "config/preserve/heroes/S_Aegrenal.json"
-    ],
-    "spells": [
-        "config/preserve/NewOldSpells/wolverineHeart.json",
-        "config/preserve/NewOldSpells/scout.json",
-        "config/preserve/NewOldSpells/symbiosis.json",
-        "config/preserve/NewOldSpells/summonRaven.json",
-        "config/preserve/NewOldSpells/moat.json"
-    ],
-    "objects": [
-        "config/preserve/dwellings.json"
-    ],
-    "changelog": {
-        "1.2.3": [
-            "New town theme by Fabrice-TIERCELIN and AI Udio"
-        ],
-        "1.2.2": [
-            "Added the creatures' stackExp and fixed the commander"
-        ],
-        "1.2.1": [
-            "Improved background"
-        ],
-        "1.2.0": [
-            "Update to vcmi-1.4"
-        ],
-        "1.1.9": [
-            "Update to vcmi-1.3"
-        ],
-        "1.1.8": [
-            "Chinese translation from https://www.h3wog.com/thread-77661-1-1.html"
-        ],
-        "1.1.7": [
-            "Update to vcmi-1.2"
-        ],
-        "1.1.6": [
-            "Partial special building support"
-        ],
-        "1.1.5": [
-            "New abilities and animations"
-        ],
-        "1.1.2": [
-            "Small bug fixes",
-            "New puzzle by acidchalk"
-        ],
-        "1.1.1": [
-            "Upgaded graphic",
-            "Hero males and female sprites on the battlefields",
-            "Bug fixes"
-        ],
-        "1.1.0": [
-            "Bug fixes"
-        ],
-        "1.0.0": [
-            "Initial release"
-        ],
-        "1.2.4": [
-            "Polish translation by FallainBlack"
-        ]
-    },
-    "keepDisabled": true,
-    "conflicts": [
-        "preserve-town.modern"
-    ]
+	"name" : "Preserve Classic",
+	"description" : "Historical 1.2.4 generation",
+	"author" : "FF Team, mod : Turbanellos",
+	"contact" : "http://forum.vcmi.eu/index.php",
+	"version" : "1.2.4",
+	"modType" : "Town",
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"chinese" : {
+		"name" : "禁林",
+		"description" : "禁林生物的设计源自魔戒的世界观，是一片被遗忘的领域。作者：FF Team、Turbanellos、By003。",
+		"translations" : [
+			"translation/preserve/chinese.json"
+		]
+	},
+	"german" : {
+		"name" : "Reservat",
+		"description" : "Neue Stadt erstellt von Turbanellos, The Forgotten Fields, avatar, acidchalk",
+		"translations" : [
+			"translation/preserve/german.json"
+		]
+	},
+	"polish" : {
+		"name" : "Rezerwat – klasyczny",
+		"description" : "Nowe miasto inspirowane leśnym środowiskiem autorstwa Ben Yana",
+		"translations" : [
+			"translation/preserve/polish.json"
+		]
+	},
+	"factions" : [
+		"config/preserve/town"
+	],
+	"creatures" : [
+		"config/preserve/creatures/halflings.json",
+		"config/preserve/creatures/hobbit.json",
+		"config/preserve/creatures/treelurker.json",
+		"config/preserve/creatures/caveleaper.json",
+		"config/preserve/creatures/magiceye.json",
+		"config/preserve/creatures/misfortuneeye.json",
+		"config/preserve/creatures/foxdruid.json",
+		"config/preserve/creatures/highdruid.json",
+		"config/preserve/creatures/hippogryph.json",
+		"config/preserve/creatures/grimhippo.json",
+		"config/preserve/creatures/fairybear.json",
+		"config/preserve/creatures/mysticalbear.json",
+		"config/preserve/creatures/treant.json",
+		"config/preserve/creatures/ancienttreant.json",
+		"config/preserve/creatures/zext1Raven.json",
+		"config/preserve/creatures/zext2Benu.json",
+		"config/preserve/creatures/fcommander.json"
+	],
+	"heroClasses" : [
+		"config/preserve/classes/guardian.json",
+		"config/preserve/classes/bard.json"
+	],
+	"heroes" : [
+		"config/preserve/heroes/A_kulkin.json",
+		"config/preserve/heroes/B_julian.json",
+		"config/preserve/heroes/C_hanna.json",
+		"config/preserve/heroes/D_terence.json",
+		"config/preserve/heroes/E_niclas.json",
+		"config/preserve/heroes/F_ceretus.json",
+		"config/preserve/heroes/G_agnes.json",
+		"config/preserve/heroes/H_lorenzo.json",
+		"config/preserve/heroes/I_anastasia.json",
+		"config/preserve/heroes/J_pamela.json",
+		"config/preserve/heroes/K_polly.json",
+		"config/preserve/heroes/L_ken.json",
+		"config/preserve/heroes/M_wildhayen.json",
+		"config/preserve/heroes/N_belinda.json",
+		"config/preserve/heroes/O_karen.json",
+		"config/preserve/heroes/P_renata.json",
+		"config/preserve/heroes/S_Aegrenal.json"
+	],
+	"spells" : [
+		"config/preserve/NewOldSpells/wolverineHeart.json",
+		"config/preserve/NewOldSpells/scout.json",
+		"config/preserve/NewOldSpells/symbiosis.json",
+		"config/preserve/NewOldSpells/summonRaven.json",
+		"config/preserve/NewOldSpells/moat.json"
+	],
+	"objects" : [
+		"config/preserve/dwellings.json"
+	],
+	"changelog" : {
+		"1.2.3" : [
+			"New town theme by Fabrice-TIERCELIN and AI Udio"
+		],
+		"1.2.2" : [
+			"Added the creatures' stackExp and fixed the commander"
+		],
+		"1.2.1" : [
+			"Improved background"
+		],
+		"1.2.0" : [
+			"Update to vcmi-1.4"
+		],
+		"1.1.9" : [
+			"Update to vcmi-1.3"
+		],
+		"1.1.8" : [
+			"Chinese translation from https://www.h3wog.com/thread-77661-1-1.html"
+		],
+		"1.1.7" : [
+			"Update to vcmi-1.2"
+		],
+		"1.1.6" : [
+			"Partial special building support"
+		],
+		"1.1.5" : [
+			"New abilities and animations"
+		],
+		"1.1.2" : [
+			"Small bug fixes",
+			"New puzzle by acidchalk"
+		],
+		"1.1.1" : [
+			"Upgaded graphic",
+			"Hero males and female sprites on the battlefields",
+			"Bug fixes"
+		],
+		"1.1.0" : [
+			"Bug fixes"
+		],
+		"1.0.0" : [
+			"Initial release"
+		],
+		"1.2.4" : [
+			"Polish translation by FallainBlack"
+		]
+	},
+	"keepDisabled" : true,
+	"conflicts" : [
+		"preserve-town.modern"
+	]
 }

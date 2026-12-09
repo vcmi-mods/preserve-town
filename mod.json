@@ -1,86 +1,114 @@
 {
-  "author": "FF Team, mod : Turbanellos",
-  "contact": "http://forum.vcmi.eu/index.php",
-  "version": "1.6.6",
-  "changelog": {
-    "1.6.6": [
-      "Added Czech translation by George King"
-    ],
-    "1.6.5": [
-      "Another update to vcmi-1.7 format"
-    ],
-    "1.6.4": [
-      "Update to vcmi-1.7 format"
-    ],
-    "1.6.3": [
-      "Bugfix"
-    ],
-    "1.6.2": [
-      "Fixed console warnings and errors"
-    ],
-    "1.6.1": [
-      "Polish translation reworked and updated for new mod version by FallainBlack"
-    ],
-    "1.6.0": [
-      "Remade by original author"
-    ],
-    "1.2.4": [
-      "Polish translation by FallainBlack"
-    ],
-    "1.2.3": [
-      "New town theme by Fabrice-TIERCELIN and AI Udio"
-    ],
-    "1.2.2": [
-      "Added the creatures' stackExp and fixed the commander"
-    ],
-    "1.2.1": [
-      "Improved background"
-    ],
-    "1.2.0": [
-      "Update to vcmi-1.4"
-    ],
-    "1.1.9": [
-      "Update to vcmi-1.3"
-    ],
-    "1.1.8": [
-      "Chinese translation from https://www.h3wog.com/thread-77661-1-1.html"
-    ],
-    "1.1.7": [
-      "Update to vcmi-1.2"
-    ],
-    "1.1.6": [
-      "Partial special building support"
-    ],
-    "1.1.5": [
-      "New abilities and animations"
-    ],
-    "1.1.2": [
-      "Small bug fixes",
-      "New puzzle by acidchalk"
-    ],
-    "1.1.1": [
-      "Upgaded graphic",
-      "Hero males and female sprites on the battlefields",
-      "Bug fixes"
-    ],
-    "1.1.0": [
-      "Bug fixes"
-    ],
-    "1.0.0": [
-      "Initial release"
-    ]
-  },
-  "name": "Preserve Legacies",
-  "description": "Preserve Modern by default; optional historical Classic variant and Early Assets add-on for Classic. Enable only one generation.",
-  "modType": "Town",
-  "compatibility": {
-    "min": "1.8.0"
-  },
-  "conflicts": [
-    "preserve"
-  ],
-  "polish": {
-    "name": "Rezerwat – Dziedzictwo",
-    "description": "Domyślnie współczesny Rezerwat; opcjonalny wariant klasyczny i dodatek Early Assets dla Classic. Wybierz jedną generację."
-  }
+	"author" : "FF Team, mod : Turbanellos",
+	"contact" : "http://forum.vcmi.eu/index.php",
+	"version" : "1.6.6",
+	"changelog" : {
+		"1.6.6" : [
+			"Added Czech translation by George King"
+		],
+		"1.6.5" : [
+			"Another update to vcmi-1.7 format"
+		],
+		"1.6.4" : [
+			"Update to vcmi-1.7 format"
+		],
+		"1.6.3" : [
+			"Bugfix"
+		],
+		"1.6.2" : [
+			"Fixed console warnings and errors"
+		],
+		"1.6.1" : [
+			"Polish translation reworked and updated for new mod version by FallainBlack"
+		],
+		"1.6.0" : [
+			"Remade by original author"
+		],
+		"1.2.4" : [
+			"Polish translation by FallainBlack"
+		],
+		"1.2.3" : [
+			"New town theme by Fabrice-TIERCELIN and AI Udio"
+		],
+		"1.2.2" : [
+			"Added the creatures' stackExp and fixed the commander"
+		],
+		"1.2.1" : [
+			"Improved background"
+		],
+		"1.2.0" : [
+			"Update to vcmi-1.4"
+		],
+		"1.1.9" : [
+			"Update to vcmi-1.3"
+		],
+		"1.1.8" : [
+			"Chinese translation from https://www.h3wog.com/thread-77661-1-1.html"
+		],
+		"1.1.7" : [
+			"Update to vcmi-1.2"
+		],
+		"1.1.6" : [
+			"Partial special building support"
+		],
+		"1.1.5" : [
+			"New abilities and animations"
+		],
+		"1.1.2" : [
+			"Small bug fixes",
+			"New puzzle by acidchalk"
+		],
+		"1.1.1" : [
+			"Upgaded graphic",
+			"Hero males and female sprites on the battlefields",
+			"Bug fixes"
+		],
+		"1.1.0" : [
+			"Bug fixes"
+		],
+		"1.0.0" : [
+			"Initial release"
+		]
+	},
+	"name" : "Preserve Legacies",
+	"description" : "Preserve Modern by default; optional historical Classic variant and Early Assets add-on for Classic. Enable only one generation.",
+	"modType" : "Town",
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"conflicts" : [
+		"preserve"
+	],
+	"polish" : {
+		"name" : "Rezerwat – Dziedzictwo",
+		"description" : "Domyślnie współczesny Rezerwat; opcjonalny wariant klasyczny i dodatek Early Assets dla Classic. Wybierz jedną generację.",
+		"translations" : [
+			"translation/polish.json"
+		]
+	},
+	"chinese" : {
+		"translations" : [
+			"translation/chinese.json"
+		]
+	},
+	"czech" : {
+		"translations" : [
+			"translation/czech.json"
+		]
+	},
+	"french" : {
+		"translations" : [
+			"translation/french.json"
+		]
+	},
+	"german" : {
+		"translations" : [
+			"translation/german.json"
+		]
+	},
+	"russian" : {
+		"translations" : [
+			"translation/russian.json"
+		]
+	}
 }

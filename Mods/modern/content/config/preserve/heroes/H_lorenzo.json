@@ -1,56 +1,56 @@
 {
-    "h_lorenzo" : {
-        "class" : "guardian",
-        "female" : true,
+	"h_lorenzo" : {
+		"class" : "guardian",
+		"female" : true,
 
-        "texts" : {
-            "name" : "Caroline",
-            "biography" : "Flowers would be the total of Caroline's life. She supposes every moment when the flowers bloom in her garden will be her feast. Adventure is not her hobby, she just wants to find increasingly beautiful flowers.",
-            "specialty" : {
-                "description" : "Waspworts and Venom Waspworts: +1 Speed, and +5% to base Attack and Defense for each complete group of 4 hero levels.",
-                "tooltip" : "Bonus: creature",
-                "name" : "Waspworts"
-            }
-        },
+		"texts" : {
+			"name" : "Caroline",
+			"biography" : "Flowers would be the total of Caroline's life. She supposes every moment when the flowers bloom in her garden will be her feast. Adventure is not her hobby, she just wants to find increasingly beautiful flowers.",
+			"specialty" : {
+				"description" : "Waspworts and Venom Waspworts: +1 Speed, and +5% to base Attack and Defense for each complete group of 4 hero levels.",
+				"tooltip" : "Bonus: creature",
+				"name" : "Waspworts"
+			}
+		},
 
-        "images" : {
-            "specialtySmall" : "preserve/heroes/lorenzo/Un32Meye.png",
-            "specialtyLarge" : "preserve/heroes/lorenzo/Un44Meye.png",
-            "large" : "preserve/heroes/lorenzo/HPL007GN.png",
-            "small" : "preserve/heroes/lorenzo/HPS007GN.png"
-        },
+		"images" : {
+			"specialtySmall" : "preserve/heroes/lorenzo/Un32Meye.png",
+			"specialtyLarge" : "preserve/heroes/lorenzo/Un44Meye.png",
+			"large" : "preserve/heroes/lorenzo/HPL007GN.png",
+			"small" : "preserve/heroes/lorenzo/HPS007GN.png"
+		},
 
-        "army" : [
-            {
-                "creature" : "halflings",
-                "max" : 30,
-                "min" : 20
-            },
-            {
-                "creature" : "treelurker",
-                "max" : 8,
-                "min" : 5
-            },
-            {
-                "creature" : "foxdruid",
-                "max" : 4,
-                "min" : 2
-            }
-        ],
+		"army" : [
+			{
+				"creature" : "halflings",
+				"max" : 30,
+				"min" : 20
+			},
+			{
+				"creature" : "treelurker",
+				"max" : 8,
+				"min" : 5
+			},
+			{
+				"creature" : "foxdruid",
+				"max" : 4,
+				"min" : 2
+			}
+		],
 
-        "skills" : [
-            {
-                "level" : "basic",
-                "skill" : "scouting"
-            },
-            {
-                "level" : "basic",
-                "skill" : "logistics"
-            }
-        ],
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "scouting"
+			},
+			{
+				"level" : "basic",
+				"skill" : "logistics"
+			}
+		],
 
-        "specialty" : {
-            "creature" : "foxdruid"
-        }
-    }
+		"specialty" : {
+			"creature" : "foxdruid"
+		}
+	}
 }

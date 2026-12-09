@@ -1,154 +1,159 @@
 {
-    "scout": {
-        "type": "ability",
-        "name": "Shout",
-        "school": {
-            "air": false,
-            "earth": false,
-            "fire": false,
-            "water": true
-        },
-        "level": 5,
-        "power": 0,
-        "defaultGainChance": 0,
-        "gainChance": {
-            "castle": 0,
-            "rampart": 0,
-            "conflux": 0
-        },
-        "animation": {
-            "affect": [
-                {
-                    "defName": "NewOldSpells/scout.def"
-                }
-            ]
-        },
-        "flags": {
-            "negative": true
-        },
-        "targetCondition": {
-            "noneOf": {
-                "bonus.MIND_IMMUNITY": "normal",
-                "bonus.NON_LIVING": "normal",
-                "bonus.SIEGE_WEAPON": "absolute",
-                "fearless": { "type": "bonus", "mode": "absolute", "bonusType": "FEARFUL", "bonusMaxValue": 0 },
-                "bonus.UNDEAD": "absolute"
-            }
-        },
-        "graphics": {
-            "iconBook": "NewOldSpells/USELESS.png",
-            "iconScroll": "NewOldSpells/USELESS2.png",
-            "iconScenarioBonus": "NewOldSpells/USELESS3.png",
-            "iconEffect": "NewOldSpells/IN3.png"
-        },
-        "sounds": {
-            "cast": "CCYCDFND"
-        },
-        "targetType": "CREATURE",
-        "levels": {
-            "base": {
-                "power": 0,
-                "range": "0",
-                "targetModifier": {
-                    "smart": false
-                }
-            },
-            "none": {
-                "description": "{Shout}\r\n\r\nPrevents the affected creature from acting or retaliating for 1 round. Does not affect creatures immune to fear.",
-                "cost": 0,
-                "battleEffects": {
-                    "legacyTimed": {
-                        "type": "core:timed",
-                        "bonus": {
-                            "notActive": {
-                                "type": "NOT_ACTIVE",
-                                "subtype": "spell.blind",
-                                "duration": [
-                                    "N_TURNS"
-                                ]
-                            },
-                            "noRetaliation": {
-                                "type": "NO_RETALIATION",
-                                "duration": [
-                                    "N_TURNS"
-                                ]
-                            }
-                        }
-                    }
-                }
-            },
-            "basic": {
-                "description": "{Shout}\r\n\r\nPrevents the affected creature from acting or retaliating for 1 round. Does not affect creatures immune to fear.",
-                "cost": 0,
-                "battleEffects": {
-                    "legacyTimed": {
-                        "type": "core:timed",
-                        "bonus": {
-                            "notActive": {
-                                "type": "NOT_ACTIVE",
-                                "subtype": "spell.blind",
-                                "duration": [
-                                    "N_TURNS"
-                                ]
-                            },
-                            "noRetaliation": {
-                                "type": "NO_RETALIATION",
-                                "duration": [
-                                    "N_TURNS"
-                                ]
-                            }
-                        }
-                    }
-                }
-            },
-            "advanced": {
-                "description": "{Shout}\r\n\r\nPrevents the affected creature from acting or retaliating for 1 round. Does not affect creatures immune to fear.",
-                "cost": 0,
-                "battleEffects": {
-                    "legacyTimed": {
-                        "type": "core:timed",
-                        "bonus": {
-                            "notActive": {
-                                "type": "NOT_ACTIVE",
-                                "subtype": "spell.blind",
-                                "duration": [
-                                    "N_TURNS"
-                                ]
-                            },
-                            "noRetaliation": {
-                                "type": "NO_RETALIATION",
-                                "duration": [
-                                    "N_TURNS"
-                                ]
-                            }
-                        }
-                    }
-                }
-            },
-            "expert": {
-                "description": "{Shout}\r\n\r\nPrevents the affected creature from acting or retaliating for 1 round. Does not affect creatures immune to fear.",
-                "cost": 0,
-                "battleEffects": {
-                    "legacyTimed": {
-                        "type": "core:timed",
-                        "bonus": {
-                            "notActive": {
-                                "type": "NOT_ACTIVE",
-                                "subtype": "spell.blind",
-                                "duration": [
-                                    "N_TURNS"
-                                ]
-                            },
-                            "noRetaliation": {
-                                "type": "NO_RETALIATION",
-                                "duration": [
-                                    "N_TURNS"
-                                ]
-                            }
-                        }
-                    }
-                }
-            }
-        }
-    }
+	"scout" : {
+		"type" : "ability",
+		"name" : "Shout",
+		"school" : {
+			"air" : false,
+			"earth" : false,
+			"fire" : false,
+			"water" : true
+		},
+		"level" : 5,
+		"power" : 0,
+		"defaultGainChance" : 0,
+		"gainChance" : {
+			"castle" : 0,
+			"rampart" : 0,
+			"conflux" : 0
+		},
+		"animation" : {
+			"affect" : [
+				{
+					"defName" : "NewOldSpells/scout.def"
+				}
+			]
+		},
+		"flags" : {
+			"negative" : true
+		},
+		"targetCondition" : {
+			"noneOf" : {
+				"bonus.MIND_IMMUNITY" : "normal",
+				"bonus.NON_LIVING" : "normal",
+				"bonus.SIEGE_WEAPON" : "absolute",
+				"fearless" : {
+					"type" : "bonus",
+					"mode" : "absolute",
+					"bonusType" : "FEARFUL",
+					"bonusMaxValue" : 0
+				},
+				"bonus.UNDEAD" : "absolute"
+			}
+		},
+		"graphics" : {
+			"iconBook" : "NewOldSpells/USELESS.png",
+			"iconScroll" : "NewOldSpells/USELESS2.png",
+			"iconScenarioBonus" : "NewOldSpells/USELESS3.png",
+			"iconEffect" : "NewOldSpells/IN3.png"
+		},
+		"sounds" : {
+			"cast" : "CCYCDFND"
+		},
+		"targetType" : "CREATURE",
+		"levels" : {
+			"base" : {
+				"power" : 0,
+				"range" : "0",
+				"targetModifier" : {
+					"smart" : false
+				}
+			},
+			"none" : {
+				"description" : "{Shout}\r\n\r\nPrevents the affected creature from acting or retaliating for 1 round. Does not affect creatures immune to fear.",
+				"cost" : 0,
+				"battleEffects" : {
+					"legacyTimed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"notActive" : {
+								"type" : "NOT_ACTIVE",
+								"subtype" : "spell.blind",
+								"duration" : [
+									"N_TURNS"
+								]
+							},
+							"noRetaliation" : {
+								"type" : "NO_RETALIATION",
+								"duration" : [
+									"N_TURNS"
+								]
+							}
+						}
+					}
+				}
+			},
+			"basic" : {
+				"description" : "{Shout}\r\n\r\nPrevents the affected creature from acting or retaliating for 1 round. Does not affect creatures immune to fear.",
+				"cost" : 0,
+				"battleEffects" : {
+					"legacyTimed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"notActive" : {
+								"type" : "NOT_ACTIVE",
+								"subtype" : "spell.blind",
+								"duration" : [
+									"N_TURNS"
+								]
+							},
+							"noRetaliation" : {
+								"type" : "NO_RETALIATION",
+								"duration" : [
+									"N_TURNS"
+								]
+							}
+						}
+					}
+				}
+			},
+			"advanced" : {
+				"description" : "{Shout}\r\n\r\nPrevents the affected creature from acting or retaliating for 1 round. Does not affect creatures immune to fear.",
+				"cost" : 0,
+				"battleEffects" : {
+					"legacyTimed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"notActive" : {
+								"type" : "NOT_ACTIVE",
+								"subtype" : "spell.blind",
+								"duration" : [
+									"N_TURNS"
+								]
+							},
+							"noRetaliation" : {
+								"type" : "NO_RETALIATION",
+								"duration" : [
+									"N_TURNS"
+								]
+							}
+						}
+					}
+				}
+			},
+			"expert" : {
+				"description" : "{Shout}\r\n\r\nPrevents the affected creature from acting or retaliating for 1 round. Does not affect creatures immune to fear.",
+				"cost" : 0,
+				"battleEffects" : {
+					"legacyTimed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"notActive" : {
+								"type" : "NOT_ACTIVE",
+								"subtype" : "spell.blind",
+								"duration" : [
+									"N_TURNS"
+								]
+							},
+							"noRetaliation" : {
+								"type" : "NO_RETALIATION",
+								"duration" : [
+									"N_TURNS"
+								]
+							}
+						}
+					}
+				}
+			}
+		}
+	}
 }

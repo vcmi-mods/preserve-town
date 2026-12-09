@@ -1,121 +1,172 @@
 {
-    "misfortuneeye":
-    {
-        "description": "Hornets bring ill fortune to intruders. Their flying attacks inflict Misfortune, helping the rest of the army fight the afflicted enemy.",
-        "name" :
-        {
-            "plural" : "Hornets",
-            "singular" : "Hornet"
-        },
-        "advMapAmount" :
-        {
-             "max" : 20,
-             "min" : 12
-        },
-        "faction" : "preserve",
-        "aiValue" : 410,
-        "attack" : 10,
-        "cost" :
-        {
-            "gold" : 240
-        },
-        "damage" :
-        {
-             "max" : 5,
-             "min" : 4
-        },
-        "defense" : 5,
-        "fightValue" : 374,
-        "graphics" :
-        {
-            "animation" : "preserve/battle/creatures/C3UEye.def",
-            "map" : "preserve/map/creatures/AVWC168.def",
-            "iconSmall" : "preserve/iconsSmall/creatures/CPrS168P.png",
-            "iconLarge" : "preserve/iconsBig/creatures/CPrL168P.png",
-            "timeBetweenFidgets" : 1,
-            "animationTime" :
-            {
-                "walk" : 1.25,
-                "attack" : 1,
-                "idle" : 10
-            }
-         },
-        "growth" : 7,
-        "hitPoints" : 25,
-        "level" : 3,
-        "sound" :
-        {
-            "attack": "preserve/S168ATTK.wav",
-            "defend": "preserve/S168DFND.wav",
-            "killed": "preserve/S168KILL.wav",
-            "move": "preserve/S168MOVE.wav",
-            "wince": "preserve/S168WNCE.wav"
-        },
-        "speed" : 12,
-        "abilities" :
-        {
-            "canFly" :
-            {
-                "type" : "FLYING", "subtype" : "movementFlying"
-            },
-      "castMisfortune" :
-            {
-                "type" : "SPELL_AFTER_ATTACK",
-                "subtype" : "spell.misfortune",
-                "val" : 100,
-                "addInfo" : [1, 2]
-            }
-        },
-        "stackExperience" :
-
-        [
-            {
-                "bonus" :
-                {
-                    "type" : "PRIMARY_SKILL",
-                    "subtype" : "primarySkill.attack"
-                },
-                "values" : [ 1, 1, 2, 2, 3, 3, 4, 4, 5, 5 ]
-            },
-            {
-                "bonus" :
-                {
-                    "type" : "PRIMARY_SKILL",
-                    "subtype" : "primarySkill.defence"
-                },
-                "values" : [ 1, 1, 2, 2, 3, 3, 4, 4, 5, 5 ]
-            },
-            {
-                "bonus" :
-                {
-                    "type" : "CREATURE_DAMAGE",
-                    "subtype" : "creatureDamageMax"
-                },
-                "values" : [ 0, 1, 1, 2, 2, 3, 3, 4, 4, 5 ]
-            },
-            {
-                "bonus" :
-                {
-                    "type" : "CREATURE_DAMAGE",
-                    "subtype" : "creatureDamageMin"
-                },
-                "values" : [ 0, 1, 1, 2, 2, 3, 3, 4, 4, 5 ]
-            },
-            {
-                "bonus" :
-                {
-                    "valueType" : "PERCENT_TO_BASE",
-                    "type" : "STACK_HEALTH"
-                },
-                "values" : [ 5, 10, 15, 20, 25, 30, 35, 40, 45, 50 ]
-            },
-            {
-                "bonus" :
-                {
-                    "type" : "RETURN_AFTER_STRIKE"
-                },
-                "values" : [ false, false, false, true, true, true, true, true, true, true ]
-            }
-        ]
-    }
+	"misfortuneeye" : {
+		"description" : "Hornets bring ill fortune to intruders. Their flying attacks inflict Misfortune, helping the rest of the army fight the afflicted enemy.",
+		"name" : {
+			"plural" : "Hornets",
+			"singular" : "Hornet"
+		},
+		"advMapAmount" : {
+			"max" : 20,
+			"min" : 12
+		},
+		"faction" : "preserve",
+		"aiValue" : 410,
+		"attack" : 10,
+		"cost" : {
+			"gold" : 240
+		},
+		"damage" : {
+			"max" : 5,
+			"min" : 4
+		},
+		"defense" : 5,
+		"fightValue" : 374,
+		"graphics" : {
+			"animation" : "preserve/battle/creatures/C3UEye.def",
+			"map" : "preserve/map/creatures/AVWC168.def",
+			"iconSmall" : "preserve/iconsSmall/creatures/CPrS168P.png",
+			"iconLarge" : "preserve/iconsBig/creatures/CPrL168P.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1.25,
+				"attack" : 1,
+				"idle" : 10
+			}
+		},
+		"growth" : 7,
+		"hitPoints" : 25,
+		"level" : 3,
+		"sound" : {
+			"attack" : "preserve/S168ATTK.wav",
+			"defend" : "preserve/S168DFND.wav",
+			"killed" : "preserve/S168KILL.wav",
+			"move" : "preserve/S168MOVE.wav",
+			"wince" : "preserve/S168WNCE.wav"
+		},
+		"speed" : 12,
+		"abilities" : {
+			"canFly" : {
+				"type" : "FLYING",
+				"subtype" : "movementFlying"
+			},
+			"castMisfortune" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "spell.misfortune",
+				"val" : 100,
+				"addInfo" : [
+					1,
+					2
+				]
+			}
+		},
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "primarySkill.attack"
+				},
+				"values" : [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "primarySkill.defence"
+				},
+				"values" : [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMax"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMin"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
+				},
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "RETURN_AFTER_STRIKE"
+				},
+				"values" : [
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	}
 }
