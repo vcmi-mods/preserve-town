@@ -1,0 +1,188 @@
+{
+    "wolverineHeart": {
+        "type": "ability",
+        "name": "Rage of Forest",
+        "school": {
+            "air": false,
+            "earth": false,
+            "fire": false,
+            "water": true
+        },
+        "level": 5,
+        "power": 10,
+        "defaultGainChance": 0,
+        "gainChance": {
+            "castle": 0,
+            "rampart": 0,
+            "conflux": 0
+        },
+        "animation": {
+            "affect": [
+                "NewOldSpells/wolverine.def"
+            ]
+        },
+        "flags": {
+            "positive": true
+        },
+        "graphics": {
+            "iconBook": "NewOldSpells/USELESS.png",
+            "iconScroll": "NewOldSpells/USELESS2.png",
+            "iconScenarioBonus": "NewOldSpells/USELESS3.png",
+            "iconEffect": "NewOldSpells/IN4.png"
+        },
+        "sounds": {
+            "cast": "CCYCDFND"
+        },
+        "targetType": "LOCATION",
+        "targetCondition": {
+            "allOf": {
+                "preserve-town.classic:creature.ancienttreant": "absolute"
+            }
+        },
+        "levels": {
+            "base": {
+                "power": 10,
+                "range": "0-16",
+                "targetModifier": {
+                    "smart": true
+                }
+            },
+            "none": {
+                "description": "{Rage of Forest}\r\n\r\nEligible allied Ancient Treants gain +5 Attack and +2 Speed, but lose 5 Defense and deal 50% less ranged damage for the rest of the battle.",
+                "cost": 0,
+                "battleEffects": {
+                    "legacyTimed": {
+                        "type": "core:timed",
+                        "bonus": {
+                            "forgetful": {
+                                "type": "FORGETFULL",
+                                "val": 50,
+                                "duration": "PERMANENT"
+                            },
+                            "attack": {
+                                "val": 5,
+                                "type": "PRIMARY_SKILL",
+                                "subtype": "primarySkill.attack",
+                                "duration": "PERMANENT"
+                            },
+                            "defence": {
+                                "type": "PRIMARY_SKILL",
+                                "subtype": "primarySkill.defence",
+                                "val": -5,
+                                "valueType": "ADDITIVE_VALUE",
+                                "duration": "PERMANENT"
+                            },
+                            "stacksSpeed": {
+                                "type": "STACKS_SPEED",
+                                "val": 2,
+                                "duration": "PERMANENT"
+                            }
+                        }
+                    }
+                }
+            },
+            "basic": {
+                "description": "{Rage of Forest}\r\n\r\nEligible allied Ancient Treants gain +5 Attack and +2 Speed, but lose 5 Defense and deal 50% less ranged damage for the rest of the battle.",
+                "cost": 0,
+                "battleEffects": {
+                    "legacyTimed": {
+                        "type": "core:timed",
+                        "bonus": {
+                            "forgetful": {
+                                "type": "FORGETFULL",
+                                "val": 50,
+                                "duration": "PERMANENT"
+                            },
+                            "attack": {
+                                "val": 5,
+                                "type": "PRIMARY_SKILL",
+                                "subtype": "primarySkill.attack",
+                                "duration": "PERMANENT"
+                            },
+                            "defence": {
+                                "type": "PRIMARY_SKILL",
+                                "subtype": "primarySkill.defence",
+                                "val": -5,
+                                "valueType": "ADDITIVE_VALUE",
+                                "duration": "PERMANENT"
+                            },
+                            "stacksSpeed": {
+                                "type": "STACKS_SPEED",
+                                "val": 2,
+                                "duration": "PERMANENT"
+                            }
+                        }
+                    }
+                }
+            },
+            "advanced": {
+                "description": "{Rage of Forest}\r\n\r\nEligible allied Ancient Treants gain +5 Attack and +2 Speed, but lose 5 Defense and deal 50% less ranged damage for the rest of the battle.",
+                "cost": 0,
+                "battleEffects": {
+                    "legacyTimed": {
+                        "type": "core:timed",
+                        "bonus": {
+                            "forgetful": {
+                                "type": "FORGETFULL",
+                                "val": 50,
+                                "duration": "PERMANENT"
+                            },
+                            "attack": {
+                                "val": 5,
+                                "type": "PRIMARY_SKILL",
+                                "subtype": "primarySkill.attack",
+                                "duration": "PERMANENT"
+                            },
+                            "defence": {
+                                "type": "PRIMARY_SKILL",
+                                "subtype": "primarySkill.defence",
+                                "val": -5,
+                                "valueType": "ADDITIVE_VALUE",
+                                "duration": "PERMANENT"
+                            },
+                            "stacksSpeed": {
+                                "type": "STACKS_SPEED",
+                                "val": 2,
+                                "duration": "PERMANENT"
+                            }
+                        }
+                    }
+                }
+            },
+            "expert": {
+                "description": "{Rage of Forest}\r\n\r\nEligible allied Ancient Treants gain +5 Attack and +2 Speed, but lose 5 Defense and deal 50% less ranged damage for the rest of the battle.",
+                "cost": 0,
+                "battleEffects": {
+                    "legacyTimed": {
+                        "type": "core:timed",
+                        "bonus": {
+                            "forgetful": {
+                                "type": "FORGETFULL",
+                                "val": 50,
+                                "duration": "PERMANENT"
+                            },
+                            "attack": {
+                                "val": 5,
+                                "type": "PRIMARY_SKILL",
+                                "subtype": "primarySkill.attack",
+                                "duration": "PERMANENT"
+                            },
+                            "defence": {
+                                "type": "PRIMARY_SKILL",
+                                "subtype": "primarySkill.defence",
+                                "val": -5,
+                                "valueType": "ADDITIVE_VALUE",
+                                "duration": "PERMANENT"
+                            },
+                            "stacksSpeed": {
+                                "type": "STACKS_SPEED",
+                                "val": 2,
+                                "duration": "PERMANENT"
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

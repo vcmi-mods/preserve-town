@@ -1,0 +1,270 @@
+{
+    "hobbit": {
+        "description": "Experienced Centamonth throwers guard the deeper groves. Keep their ranged fire protected while their luck helps turn the tide.",
+        "name": {
+            "plural": "Centamonth Throwers",
+            "singular": "Centamonth Thrower"
+        },
+        "advMapAmount": {
+            "max": 30,
+            "min": 20
+        },
+        "faction": "preserve",
+        "aiValue": 90,
+        "attack": 5,
+        "cost": {
+            "gold": 65
+        },
+        "damage": {
+            "max": 3,
+            "min": 1
+        },
+        "defense": 2,
+        "fightValue": 97,
+        "graphics": {
+            "animation": "preserve/battle/creatures/C1Hobb.def",
+            "map": "preserve/map/creatures/AVWC164.def",
+            "iconSmall": "preserve/iconsSmall/creatures/CPRS164P.png",
+            "iconLarge": "preserve/iconsBig/creatures/CPrL164P.png",
+            "timeBetweenFidgets": 1,
+            "animationTime": {
+                "attack": 1,
+                "idle": 4,
+                "walk": 1.3
+            },
+            "missile": {
+                "attackClimaxFrame": 10,
+                "frameAngles": [
+                    90,
+                    72,
+                    45,
+                    27,
+                    0,
+                    -27,
+                    -45,
+                    -72,
+                    -90
+                ],
+                "offset": {
+                    "lowerX": 21,
+                    "lowerY": -50,
+                    "middleX": 36,
+                    "middleY": -59,
+                    "upperX": 38,
+                    "upperY": -65
+                },
+                "projectile": "preserve/battle/creatures/projectile/centamonthStone.def"
+            }
+        },
+        "growth": 15,
+        "hitPoints": 5,
+        "horde": 8,
+        "doubleWide": true,
+        "level": 1,
+        "shots": 24,
+        "sound": {
+            "attack": "preserve/CNTHATTK.wav",
+            "defend": "preserve/CNTHDFND.wav",
+            "killed": "preserve/CNTHKILL.wav",
+            "move": "preserve/CNTHMOVE.wav",
+            "shoot": "preserve/CNTTSHOT.wav",
+            "wince": "preserve/CNTHWNCE.wav"
+        },
+        "speed": 6,
+        "abilities": {
+            "canShoot": {
+                "type": "SHOOTER"
+            },
+            "lucky": {
+                "type": "LUCK",
+                "val": 1,
+                "valueType": "AT_LEAST"
+            }
+        },
+        "stackExperience": [
+            {
+                "bonus": {
+                    "type": "PRIMARY_SKILL",
+                    "subtype": "primarySkill.attack"
+                },
+                "values": [
+                    0,
+                    1,
+                    1,
+                    1,
+                    1,
+                    2,
+                    2,
+                    2,
+                    2,
+                    3
+                ]
+            },
+            {
+                "bonus": {
+                    "type": "PRIMARY_SKILL",
+                    "subtype": "primarySkill.defence"
+                },
+                "values": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    2,
+                    2,
+                    2,
+                    2,
+                    3,
+                    3
+                ]
+            },
+            {
+                "bonus": {
+                    "type": "CREATURE_DAMAGE",
+                    "subtype": "creatureDamageMin"
+                },
+                "values": [
+                    0,
+                    0,
+                    0,
+                    1,
+                    1,
+                    1,
+                    1,
+                    2,
+                    2,
+                    2
+                ]
+            },
+            {
+                "bonus": {
+                    "type": "CREATURE_DAMAGE",
+                    "subtype": "creatureDamageMax"
+                },
+                "values": [
+                    0,
+                    0,
+                    1,
+                    1,
+                    1,
+                    1,
+                    2,
+                    2,
+                    2,
+                    2
+                ]
+            },
+            {
+                "bonus": {
+                    "valueType": "PERCENT_TO_BASE",
+                    "type": "STACK_HEALTH"
+                },
+                "values": [
+                    5,
+                    10,
+                    15,
+                    20,
+                    25,
+                    30,
+                    35,
+                    40,
+                    45,
+                    50
+                ]
+            },
+            {
+                "bonus": {
+                    "type": "STACKS_SPEED"
+                },
+                "values": [
+                    0,
+                    0,
+                    0,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            {
+                "bonus": {
+                    "type": "HATE",
+                    "subtype": "creature.goblin"
+                },
+                "values": [
+                    10,
+                    20,
+                    30,
+                    40,
+                    50,
+                    60,
+                    70,
+                    80,
+                    90,
+                    100
+                ]
+            },
+            {
+                "bonus": {
+                    "type": "HATE",
+                    "subtype": "creature.hobgoblin"
+                },
+                "values": [
+                    10,
+                    20,
+                    30,
+                    40,
+                    50,
+                    60,
+                    70,
+                    80,
+                    90,
+                    100
+                ]
+            },
+            {
+                "bonus": {
+                    "type": "BATTLE_EVENT_TRIGGER",
+                    "subtype": "enchanted",
+                    "addInfo": {
+                        "spell": "slayer"
+                    }
+                },
+                "values": [
+                    0,
+                    0,
+                    1,
+                    1,
+                    1,
+                    2,
+                    2,
+                    2,
+                    3,
+                    3
+                ]
+            },
+            {
+                "bonus": {
+                    "type": "FEARFUL",
+                    "valueType": "AT_MOST",
+                    "val": 0
+                },
+                "values": [
+                    false,
+                    false,
+                    false,
+                    false,
+                    false,
+                    false,
+                    true,
+                    true,
+                    true,
+                    true
+                ]
+            }
+        ]
+    }
+}

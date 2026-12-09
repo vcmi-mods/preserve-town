@@ -1,0 +1,71 @@
+{
+    "p_renata" :
+    {
+        "class" : "bard",
+        "female" : true,
+
+        "texts" :
+        {
+            "name" : "Renata",
+            "biography" : "As a bard, Renata loves music and she supposes music is life. Due to her lonely life, she decides to find a new lifestyle. However, no one knows she still worries about her little sister, Lynn, who disappeared when she was a child.",
+            "specialty" :
+            {
+                "description" : "{Mirth}\r\n\r\nCast Mirth at the beginning of battle.",
+                "tooltip" : "Bonus: spell",
+                "name" : "Mirth"
+            }
+        },
+
+    "images": {
+      "specialtySmall": "preserve/heroes/renata/UN32T195.png",
+      "specialtyLarge": "preserve/heroes/renata/UN44T195.png",
+      "large": "preserve/heroes/renata/HPL007BR.png",
+      "small": "preserve/heroes/renata/HPS007BR.png"
+    },
+
+    "spellbook" :
+        [
+            "mirth"
+        ],
+
+        "army" :
+        [
+            {
+                "creature" : "halflings",
+                "max" : 30,
+                "min" : 20
+            },
+            {
+                "creature" : "treelurker",
+                "max" : 7,
+                "min" : 6
+            },
+            {
+                "creature" : "magiceye",
+                "max" : 5,
+                "min" : 3
+            }
+        ],
+        "skills" :
+        [
+            {
+                "level" : "basic",
+                "skill" : "wisdom"
+            },
+            {
+                "level" : "basic",
+                "skill" : "airMagic"
+            }
+        ],
+        "specialty": {
+            "bonuses": {
+                "mirth" : {
+                    "type": "OPENING_BATTLE_SPELL",
+                    "subtype": "spell.mirth",
+                    "val" : 3,
+                    "valueType" : "BASE_NUMBER"
+                }
+            }
+        }
+    }
+}

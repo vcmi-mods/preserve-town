@@ -1,0 +1,55 @@
+{
+    "a_kulkin" : {
+        "class" : "guardian",
+        "female" : false,
+
+        "texts" : {
+            "name" : "Kulkin",
+            "biography" : "Kulkin leaved Eeofol since the Night of Shooting Stars, he did not look for other halfling companions, and did not know where his companions finally went. Perhaps he did not believe that the so-called airship could take him out of danger. Finally he wandered to Welnin and made friends with Gnomes.",
+            "specialty" : {
+                "description" : "Gnomes and Elder Gnomes: +1 Speed, and +5% to base Attack and Defense for each complete group of 1 hero level.",
+                "tooltip" : "Bonus: creature",
+                "name" : "Gnomes"
+            }
+        },
+
+        "images" : {
+            "specialtySmall" : "preserve/heroes/kulkin/UN32HALF.png",
+            "specialtyLarge" : "preserve/heroes/kulkin/UN44HALF.png",
+            "large" : "preserve/heroes/kulkin/HPL000GN_legacy_bmp.png",
+            "small" : "preserve/heroes/kulkin/HPS000GN_legacy_bmp.png"
+        },
+
+        "army" : [
+            {
+                "creature" : "halflings",
+                "max" : 20,
+                "min" : 15
+            },
+            {
+                "creature" : "halflings",
+                "max" : 20,
+                "min" : 10
+            },
+            {
+                "creature" : "halflings",
+                "max" : 20,
+                "min" : 10
+            }
+        ],
+        "skills" : [
+            {
+                "level" : "basic",
+                "skill" : "archery"
+            },
+            {
+                "level" : "basic",
+                "skill" : "luck"
+            }
+        ],
+
+        "specialty" : {
+            "creature" : "halflings"
+        }
+    }
+}

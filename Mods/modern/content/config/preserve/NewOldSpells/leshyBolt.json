@@ -1,0 +1,67 @@
+{
+    "leshyBolt" : {
+        "type" : "ability",
+        "name" : "Light Globe",
+        "school" : {
+            "air" : false,
+            "earth" : false,
+            "fire" : false,
+            "water" : false
+        },
+        "level" : 5,
+        "power" : 10,
+        "defaultGainChance" : 0,
+        "gainChance" : {
+            "castle" : 0,
+            "rampart" : 0,
+            "conflux" : 0
+        },
+
+        //forgetfulness animation
+        "animation" : {
+            "affect" : [
+                "NewOldSpells/leshyStorm.def"
+            ]
+        },
+
+        "flags" : {
+            "damage" : true,
+            "negative" : true
+        },
+
+        "graphics" : {
+            "iconBook" : "NewOldSpells/choir1.png",
+            "iconScroll" : "NewOldSpells/choir2.png",
+            "iconScenarioBonus" : "NewOldSpells/choir4.png",
+            "iconEffect" : "NewOldSpells/IN5.png"
+        },
+
+        "sounds" : {
+            "cast" : "CHYDDFND"
+        },
+        "targetType" : "CREATURE",
+
+        "levels" : {
+            "base" : {
+                "range" : "0",
+                "description" : "{Light Globe}\r\n\r\nCauses a globe of magical light to strike the selected creature.",
+                "cost" : 0,
+                "power" : 10,
+                //				"aiValue": 12,
+                "battleEffects" : {
+                    "directDamage" : {
+                        "type" : "core:damage",
+                        "ignoreImmunity" : true
+                    }
+                },
+                "targetModifier" : {
+                    "smart" : true
+                }
+            },
+            "none" : {},
+            "basic" : {},
+            "advanced" : {},
+            "expert" : {}
+        }
+    }
+}

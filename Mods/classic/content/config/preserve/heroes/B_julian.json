@@ -1,0 +1,62 @@
+{
+    "b_julian" :
+    {
+    "class": "guardian",
+    "female" : false,
+
+        "texts" :
+        {
+            "name" : "Julian",
+            "biography" : "Julian expected to tame the hippogryphs to be the powerful troops for Avlee, but Gelu, the king of elves, disagreed. He felt no longer be trusted by elves and he sweared to leave Avlee and return as conqueror. His hippogryphs prepare for revenge anytime.",
+            "specialty" :
+            {
+                "description" : "{Hippogryphs}\r\n\r\nHippogryphs and Grim Hippogryphs: +1 Speed, and +5% to base Attack and Defense for each complete group of 5 hero levels.",
+                "tooltip" : "Bonus: creature",
+                "name" : "Hippogryphs"
+            }
+        },
+
+        "images" :
+        {
+            "specialtySmall" : "preserve/heroes/julian/UN32hipp.png",
+            "specialtyLarge" : "preserve/heroes/julian/UN44hipp.png",
+            "large" : "preserve/heroes/julian/HPL001GN.png",
+            "small" : "preserve/heroes/julian/HPS001GN.png"
+        },
+
+
+        "army" :
+        [
+            {
+                "creature" : "halflings",
+                "max" : 30,
+                "min" : 20
+            },
+            {
+                "creature" : "treelurker",
+                "max" : 8,
+                "min" : 5
+            },
+            {
+                "creature" : "hippogryph",
+                "max" : 1,
+                "min" : 1
+            }
+        ],
+        "skills" :
+        [
+            {
+                "level" : "basic",
+                "skill" : "pathfinding"
+            },
+            {
+                "level" : "basic",
+                "skill" : "offence"
+            }
+        ],
+
+        "specialty" : {
+            "creature" : "hippogryph"
+        }
+    }
+}

@@ -1,0 +1,73 @@
+{
+    "e_niclas" :
+    {
+    "class": "guardian",
+    "female" : false,
+
+        "texts" :
+        {
+            "name" : "Niclas",
+            "biography" : "Niclas had to leave the hometown due to the war in his young age. He was close to death many times during his vagabondage, but he never quit his life. One day, in a valley, he found a mystical box with a piece of gem. He decided to sell the gem for maintaining his life. However, another gem emerged in the box after the day he had took it off. Now, the box becomes his secret.",
+            "specialty" :
+            {
+                "description" : "{Gems}\r\n\r\nIncreases kingdom's gems production by 1 per day.",
+                "tooltip" : "Bonus: resource",
+                "name" : "+1 Gem"
+            }
+        },
+        "spellbook" :
+        [
+            "cure"
+        ],
+
+        "images" :
+        {
+            "specialtySmall" : "preserve/heroes/niclas/UN32T184.png",
+            "specialtyLarge" : "preserve/heroes/niclas/UN44T184.png",
+            "large" : "preserve/heroes/niclas/HPL004GN.png",
+            "small" : "preserve/heroes/niclas/HPS004GN.png"
+        },
+
+
+        "army" :
+        [
+            {
+                "creature" : "halflings",
+                "max" : 30,
+                "min" : 20
+            },
+            {
+                "creature" : "treelurker",
+                "max" : 8,
+                "min" : 5
+            },
+            {
+                "creature" : "magiceye",
+                "max" : 5,
+                "min" : 3
+            }
+        ],
+        "skills" :
+        [
+            {
+                "level" : "basic",
+                "skill" : "logistics"
+            },
+            {
+                "level" : "basic",
+                "skill" : "leadership"
+            }
+        ],
+
+        "specialty": {
+            "bonuses": {
+                "gems" :
+                {
+                    "type": "GENERATE_RESOURCE",
+                    "subtype": "resource.gems",
+                    "val": 1
+                }
+            }
+        }
+    }
+}

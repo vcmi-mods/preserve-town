@@ -1,0 +1,76 @@
+{
+    "wolverineHeart": {
+        "type": "ability",
+        "name": "Magic Barrier",
+        "school": {
+            "air": false,
+            "earth": false,
+            "fire": false,
+            "water": false
+        },
+        "level": 5,
+        "power": 10,
+        "defaultGainChance": 0,
+        "gainChance": {
+            "castle": 0,
+            "rampart": 0,
+            "conflux": 0
+        },
+        "animation": {
+            "affect": [
+                "NewOldSpells/wolverine.def"
+            ]
+        },
+        "flags": {
+            "positive": true,
+            "nonMagical": true
+        },
+        "graphics": {
+            "iconBook": "NewOldSpells/USELESS.png",
+            "iconScroll": "NewOldSpells/USELESS2.png",
+            "iconScenarioBonus": "NewOldSpells/USELESS3.png",
+            "iconEffect": "NewOldSpells/IN4.png"
+        },
+        "sounds": {
+            "cast": "CCYCDFND"
+        },
+        "targetType": "LOCATION",
+        "targetCondition": {
+            "allOf": {
+                "preserve-town.modern:creature.ancienttreant": "absolute"
+            }
+        },
+        "levels": {
+            "base": {
+                "power": 10,
+                "range": "0",
+                "targetModifier": {
+                    "smart": true
+                },
+                "description": "{Magic Barrier}\r\n\r\nSprite Dragons cast Power Barrier on their target after attacking.",
+                "cost": 0,
+                "battleEffects": {
+                    "legacyTimed": {
+                        "type": "core:timed",
+                        "bonus": {
+                            "castMisfortune": {
+                                "type": "SPELL_AFTER_ATTACK",
+                                "subtype": "symbActive",
+                                "val": 100
+                            },
+                            "blindImmunity": {
+                                "type": "SPELL_IMMUNITY",
+                                "subtype": "symbActive",
+                                "addInfo": 1
+                            }
+                        }
+                    }
+                }
+            },
+            "none": {},
+            "basic": {},
+            "advanced": {},
+            "expert": {}
+        }
+    }
+}

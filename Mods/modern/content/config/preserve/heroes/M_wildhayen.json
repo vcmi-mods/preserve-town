@@ -1,0 +1,60 @@
+{
+    "m_wildhayen" : {
+        "class" : "bard",
+        "female" : false,
+
+        "texts" : {
+            "name" : "Wildhayen",
+            "biography" : "Wildhayen has studied in Bracada for many years. As a great mage, he has often be praised by his apprentices. However, he run into a escaped librarian who had stolen the books from his library, and then he fell asleep while talking with the librarian. After he has waked up, Wildhayen found he lost all the memory with magic. He has to learn it again as a beginner.",
+            "specialty" : {
+                "description" : "Receives a 5% per level bonus to Mysticism skill percentage.",
+                "tooltip" : "Bonus: secondary skill",
+                "name" : "Mysticism"
+            }
+        },
+
+        "images" : {
+            "specialtySmall" : "preserve/heroes/wildhayen/UN32T192.png",
+            "specialtyLarge" : "preserve/heroes/wildhayen/UN44T192.png",
+            "large" : "preserve/heroes/wildhayen/HPL004BR.png",
+            "small" : "preserve/heroes/wildhayen/HPS004BR.png"
+        },
+
+        "spellbook" : [
+            "dispel"
+        ],
+
+        "army" : [
+            {
+                "creature" : "halflings",
+                "max" : 30,
+                "min" : 20
+            },
+            {
+                "creature" : "treelurker",
+                "max" : 8,
+                "min" : 5
+            },
+            {
+                "creature" : "magiceye",
+                "max" : 5,
+                "min" : 3
+            }
+        ],
+
+        "skills" : [
+            {
+                "level" : "basic",
+                "skill" : "wisdom"
+            },
+            {
+                "level" : "basic",
+                "skill" : "mysticism"
+            }
+        ],
+
+        "specialty" : {
+            "secondary" : "mysticism"
+        }
+    }
+}

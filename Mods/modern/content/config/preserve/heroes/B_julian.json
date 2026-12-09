@@ -1,0 +1,55 @@
+{
+    "b_julian" : {
+        "class" : "guardian", //Solendore
+        "female" : false,
+
+        "texts" : {
+            "name" : "Solendore",
+            "biography" : "Solendore used to become a bandit and smuggler in Ravenshore, he joined the pirates for making a living. He eventually betrayed them after the pirates were defeated by local resistance forces and Burton trailblazers. Now he stole a ship to get Harmondale and settle down here. He tamed these giant mantises, just as he had tamed stormbirds before.",
+            "specialty" : {
+                "description" : "Mantises and Golden Mantises: +1 Speed, and +5% to base Attack and Defense for each complete group of 5 hero levels.",
+                "tooltip" : "Bonus: creature",
+                "name" : "Mantises"
+            }
+        },
+
+        "images" : {
+            "specialtySmall" : "preserve/heroes/julian/UN32hipp.png",
+            "specialtyLarge" : "preserve/heroes/julian/UN44hipp.png",
+            "large" : "preserve/heroes/julian/HPL001GN_legacy_bmp.png",
+            "small" : "preserve/heroes/julian/HPS001GN_legacy_bmp.png"
+        },
+
+        "army" : [
+            {
+                "creature" : "halflings",
+                "max" : 30,
+                "min" : 20
+            },
+            {
+                "creature" : "treelurker",
+                "max" : 8,
+                "min" : 5
+            },
+            {
+                "creature" : "hippogryph",
+                "max" : 1,
+                "min" : 1
+            }
+        ],
+        "skills" : [
+            {
+                "level" : "basic",
+                "skill" : "pathfinding"
+            },
+            {
+                "level" : "basic",
+                "skill" : "offence"
+            }
+        ],
+
+        "specialty" : {
+            "creature" : "hippogryph"
+        }
+    }
+}

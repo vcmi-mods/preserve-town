@@ -1,0 +1,108 @@
+{
+    "fcommander" : {
+        "description": "Preserve Fairies lead the army as commanders. They fly, reduce incoming spell damage and can cast Air Shield; their growth follows commander experience.",
+        "name" : {
+            "plural" : "Preserve Fairies",
+            "singular" : "Preserve Fairy"
+        },
+        "advMapAmount" : {
+            "min" : 16,
+            "max" : 25
+        },
+        "faction" : "neutral",
+        "aiValue" : 1000,
+        "special" : true,
+        "attack" : 5,
+        "damage" : {
+            "max" : 10,
+            "min" : 10
+        },
+        "defense" : 5,
+        "fightValue" : 1000,
+        "cost" : {
+            "gold" : 140
+        },
+        "graphics" : {
+            "animation" : "preserve/battle/creatures/fcommander.def",
+            //			"map" : "preserve/map/creatures/mapfcommander.def",
+            "iconSmall" : "preserve/iconsSmall/creatures/fcommander.png",
+            "iconLarge" : "preserve/iconsBig/creatures/fcommander.png",
+            "timeBetweenFidgets" : 1,
+            "animationTime" : {
+                "walk" : 1.3,
+                "attack" : 1,
+                "idle" : 10
+            },
+            "missile" : {
+                "projectile" : "CPRZEAX.DEF",
+                "attackClimaxFrame" : 6,
+                "offset" : {
+                    "lowerX" : 62,
+                    "lowerY" : -93,
+                    "middleX" : 62,
+                    "middleY" : -93,
+                    "upperX" : 62,
+                    "upperY" : -93
+                },
+                "frameAngles" : [
+                    90,
+                    72,
+                    45,
+                    27,
+                    0,
+                    -27,
+                    -45,
+                    -72,
+                    -90,
+                    0,
+                    0,
+                    0
+                ]
+            }
+        },
+
+        "growth" : 9,
+        "hasDoubleWeek" : false,
+        "hitPoints" : 50,
+        "shots" : 24,
+        "level" : 0,
+        "sound" : {
+            "attack" : "PIXIATTK.wav",
+            "defend" : "PIXIDFND.wav",
+            "killed" : "PIXIKILL.wav",
+            "move" : "PIXIMOVE.wav",
+            "wince" : "PIXIWNCE.wav"
+        },
+        "speed" : 5,
+        "abilities" : {
+            "canFly" : {
+                "type" : "FLYING"
+            },
+            "magicResistance" : {
+                "type" : "SPELL_DAMAGE_REDUCTION",
+                "subtype" : "any",
+                "val" : 5
+            },
+            "castsAmount" : {
+                "type" : "CASTS",
+                "val" : 1
+            },
+            "enchant" : {
+                "type" : "CREATURE_ENCHANT_POWER",
+                "val" : 1
+            },
+            "spellpower" : {
+                "type" : "CREATURE_SPELL_POWER",
+                "val" : 100
+            },
+            "canCast" : {
+                "type" : "SPELLCASTER",
+                "subtype" : "airShield",
+                "val" : 1
+            },
+            "noMeleePenalty" : {
+                "type" : "NO_MELEE_PENALTY"
+            }
+        }
+    }
+}

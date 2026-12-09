@@ -1,0 +1,72 @@
+{
+    "summonRaven": {
+        "type": "ability",
+        "name": "Summon Ravens",
+        "school": {
+            "air": false,
+            "earth": false,
+            "fire": false,
+            "water": true
+        },
+        "level": 5,
+        "power": 10,
+        "defaultGainChance": 0,
+        "gainChance": {
+            "castle": 0,
+            "rampart": 0,
+            "conflux": 0
+        },
+        "animation": {
+            "affect": [
+                "C05SPF0"
+            ]
+        },
+        "flags": {
+            "indifferent": true
+        },
+        "graphics": {
+            "iconBook": "NewOldSpells/USELESS.png",
+            "iconScroll": "NewOldSpells/USELESS2.png",
+            "iconScenarioBonus": "NewOldSpells/USELESS3.png",
+            "iconEffect": "NewOldSpells/USELESS4.png"
+        },
+        "sounds": {
+            "cast": "SUMNELM"
+        },
+        "targetType": "NO_TARGET",
+        "levels": {
+            "base": {
+                "range": "X",
+                "battleEffects": {
+                    "summon": {
+                        "exclusive": true,
+                        "id": "preserve-town.classic:extra2raven",
+                        "permanent": false,
+                        "type": "core:summon"
+                    }
+                }
+            },
+            "none": {
+                "description": "{Summon Ravens}\r\n\r\nHigh Druids have a 20% chance before a melee attack to summon 3 Ravens per High Druid. Ravens disappear after battle.",
+                "cost": 0,
+                "power": 1
+            },
+            "basic": {
+                "description": "{Summon Ravens}\r\n\r\nHigh Druids have a 20% chance before a melee attack to summon 3 Ravens per High Druid. Ravens disappear after battle.",
+                "cost": 0,
+                "power": 1
+            },
+            "advanced": {
+                "description": "{Summon Ravens}\r\n\r\nHigh Druids have a 20% chance before a melee attack to summon 3 Ravens per High Druid. Ravens disappear after battle.",
+                "cost": 0,
+                "power": 1
+            },
+            "expert": {
+                "description": "{Summon Ravens}\r\n\r\nHigh Druids have a 20% chance before a melee attack to summon 3 Ravens per High Druid. Ravens disappear after battle.",
+                "cost": 0,
+                "power": 1,
+                "range": "X"
+            }
+        }
+    }
+}

@@ -1,0 +1,104 @@
+{
+  "preserve-town.classic:halflings": {
+    "description": "Halflings defend their woodland homes with slings and good fortune. This historical one-hex form retains Classic's combat balance and stack experience.",
+    "name": {
+      "plural": "Halflings",
+      "singular": "Halfling"
+    },
+    "graphics": {
+      "animation": "earlyAssets/preserve/battle/creatures/C1Half.def",
+      "map": "earlyAssets/preserve/map/creatures/AVWC138.def",
+      "iconSmall": "earlyAssets/preserve/iconsSmall/creatures/CPRS138P.png",
+      "iconLarge": "earlyAssets/preserve/iconsBig/creatures/CPRL138N.png",
+      "timeBetweenFidgets": 1,
+      "animationTime": {
+        "walk": 1,
+        "attack": 1,
+        "idle": 10
+      },
+      "missile": {
+        "projectile": "PHALF.DEF",
+        "attackClimaxFrame": 7,
+        "offset": {
+          "upperX": 38,
+          "upperY": -65,
+          "middleX": 36,
+          "middleY": -59,
+          "lowerX": 21,
+          "lowerY": -50
+        },
+        "frameAngles": [
+          90,
+          72,
+          45,
+          27,
+          0,
+          -27,
+          -45,
+          -72,
+          -90
+        ]
+      }
+    },
+    "sound": {
+      "attack": "earlyAssets/preserve/S164ATTK.wav",
+      "defend": "earlyAssets/preserve/S164DFND.wav",
+      "killed": "earlyAssets/preserve/S164KILL.wav",
+      "move": "earlyAssets/preserve/S164MOVE.wav",
+      "shoot": "earlyAssets/preserve/CPR1SHOT.wav",
+      "wince": "earlyAssets/preserve/S164WNCE.wav"
+    },
+    "doubleWide": false
+  },
+  "preserve-town.classic:hobbit": {
+    "description": "Hobbits are veteran defenders of the early Preserve. Their ranged attacks and natural luck follow Classic's rules, in their original one-hex form.",
+    "name": {
+      "plural": "Hobbits",
+      "singular": "Hobbit"
+    },
+    "graphics": {
+      "animation": "earlyAssets/preserve/battle/creatures/C1Hobb.def",
+      "map": "earlyAssets/preserve/map/creatures/AVWC164.def",
+      "iconSmall": "earlyAssets/preserve/iconsSmall/creatures/CPrS164P.png",
+      "iconLarge": "earlyAssets/preserve/iconsBig/creatures/CPrL164P.png",
+      "timeBetweenFidgets": 1,
+      "animationTime": {
+        "walk": 1,
+        "attack": 1,
+        "idle": 10
+      },
+      "missile": {
+        "projectile": "PICEE.DEF",
+        "attackClimaxFrame": 7,
+        "offset": {
+          "upperX": 38,
+          "upperY": -65,
+          "middleX": 36,
+          "middleY": -59,
+          "lowerX": 21,
+          "lowerY": -50
+        },
+        "frameAngles": [
+          90,
+          72,
+          45,
+          27,
+          0,
+          -27,
+          -45,
+          -72,
+          -90
+        ]
+      }
+    },
+    "sound": {
+      "attack": "earlyAssets/preserve/S164ATTK.wav",
+      "defend": "earlyAssets/preserve/S164DFND.wav",
+      "killed": "earlyAssets/preserve/S164KILL.wav",
+      "move": "earlyAssets/preserve/S164MOVE.wav",
+      "shoot": "earlyAssets/preserve/S164SHOT.wav",
+      "wince": "earlyAssets/preserve/S164WNCE.wav"
+    },
+    "doubleWide": false
+  }
+}

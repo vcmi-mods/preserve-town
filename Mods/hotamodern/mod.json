@@ -1,0 +1,53 @@
+{
+  "name": "HotA Game Balance - Modern",
+  "description": "Optional HotA creature specialty scaling (T1: 10%; T2-T6: 20% per creature-level step).",
+  "author": "Preserve Legacies QA",
+  "version": "1.0.0",
+  "modType": "Compatibility",
+  "keepDisabled": true,
+  "compatibility": {
+    "min": "1.8.0"
+  },
+  "depends": [
+    "preserve-town.modern",
+    "hota.gamebalance.heroes"
+  ],
+  "heroes": [
+    "config/heroes.json"
+  ],
+  "english": {
+    "translations": [
+      "translation/english.json"
+    ]
+  },
+  "polish": {
+    "translations": [
+      "translation/polish.json"
+    ]
+  },
+  "german": {
+    "translations": [
+      "translation/german.json"
+    ]
+  },
+  "chinese": {
+    "translations": [
+      "translation/chinese.json"
+    ]
+  },
+  "czech": {
+    "translations": [
+      "translation/czech.json"
+    ]
+  },
+  "french": {
+    "translations": [
+      "translation/french.json"
+    ]
+  },
+  "russian": {
+    "translations": [
+      "translation/russian.json"
+    ]
+  }
+}

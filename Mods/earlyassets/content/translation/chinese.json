@@ -1,0 +1,16 @@
+{
+  "building.preserve-town.classic.preserve.dwellingLvl1.description": "草屋允许你招募半身人。",
+  "building.preserve-town.classic.preserve.dwellingUpLvl1.description": "高级草屋允许你招募霍比特人。",
+  "building.preserve-town.classic.preserve.horde1.description": "幸运之环使半身人和霍比特人的周产量+8。",
+  "building.preserve-town.classic.preserve.horde1Upgr.description": "幸运之环使半身人和霍比特人的周产量+8。",
+  "creatures.preserve-town.classic.halflings.name.plural": "半身人",
+  "creatures.preserve-town.classic.halflings.name.singular": "半身人",
+  "creatures.preserve-town.classic.hobbit.name.plural": "霍比特人",
+  "creatures.preserve-town.classic.hobbit.name.singular": "霍比特人",
+  "hero.preserve-town.classic.a_kulkin.biography": "尽管作为半身人，卡尔金却是高山矮人首领夏拉纳的养子。年老的高山矮人族长没有继承者，希望卡尔金能够继承他的位子。可是卡尔金没有等到他继任族长的那天，高山矮人族就被外来的敌人消灭。他只得带领半身人们去新的领地，开始新的生活。",
+  "hero.preserve-town.classic.a_kulkin.specialty.description": "半身人和霍比特人的速度+1。英雄每达到1个完整等级，基础攻击力和防御力提高5%。",
+  "hero.preserve-town.classic.a_kulkin.specialty.name": "半身人",
+  "hero.preserve-town.classic.a_kulkin.specialty.tooltip": "生物强化：半身人",
+  "creatures.preserve-town.classic.halflings.description": "半身人用投石索和幸运守护林中家园。这个历史单格形态保留Classic的战斗平衡与部队经验。",
+  "creatures.preserve-town.classic.hobbit.description": "霍比特人是早期禁林的资深守卫。远程攻击和天生幸运遵循Classic规则，保留原本的单格形态。"
+}
