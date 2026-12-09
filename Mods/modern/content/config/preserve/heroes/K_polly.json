@@ -1,0 +1,60 @@
+{
+    "k_polly" : {
+        "class" : "bard",
+        "female" : true,
+
+        "texts" : {
+            "name" : "Polly",
+            "biography" : "Halflings found Polly in the forest and they provide life for her. However, no one knows the origin of the girl, because she never tell her story to anyone.",
+            "specialty" : {
+                "description" : "Receives a 5% per level bonus to Sorcery skill percentage.",
+                "tooltip" : "Bonus: secondary skill",
+                "name" : "Sorcery"
+            }
+        },
+
+        "images" : {
+            "specialtySmall" : "preserve/heroes/polly/Un32Sorc.png",
+            "specialtyLarge" : "preserve/heroes/polly/Un44Sorc.png",
+            "large" : "preserve/heroes/polly/HPL002BR.png",
+            "small" : "preserve/heroes/polly/HPS002BR.png"
+        },
+
+        "spellbook" : [
+            "summonBoat"
+        ],
+
+        "army" : [
+            {
+                "creature" : "halflings",
+                "max" : 30,
+                "min" : 20
+            },
+            {
+                "creature" : "treelurker",
+                "max" : 8,
+                "min" : 5
+            },
+            {
+                "creature" : "magiceye",
+                "max" : 5,
+                "min" : 3
+            }
+        ],
+
+        "skills" : [
+            {
+                "level" : "basic",
+                "skill" : "wisdom"
+            },
+            {
+                "level" : "basic",
+                "skill" : "sorcery"
+            }
+        ],
+
+        "specialty" : {
+            "secondary" : "sorcery"
+        }
+    }
+}

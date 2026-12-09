@@ -1,0 +1,112 @@
+{
+  "extra1benu": {
+    "description": "Benu is a fiery bird of the forest's legends. Its breath strikes two hexes, Magic Mirror may reflect hostile magic, and regeneration restores its health. It is not part of the ordinary town recruitment roster.",
+    "name": {
+      "plural": "Benus",
+      "singular": "Benu"
+    },
+    "advMapAmount": {
+ "max" : 10,
+ "min" : 4
+    },
+    "faction": "preserve",
+    "aiValue": 1360,
+    "special" : true,
+    "attack": 15,
+    "cost": {
+      "gold": 700
+    },
+    "damage": {
+ "max" : 40,
+ "min" : 27
+    },
+    "defense": 15,
+    "fightValue": 1234,
+    "graphics": {
+      "animation": "preserve/battle/creatures/Z1Benu.def",
+      "map": "preserve/map/creatures/AVWC172.def",
+      "iconSmall": "preserve/iconsSmall/creatures/CPRSEX1P.png",
+      "iconLarge": "preserve/iconsBig/creatures/CPRLEX1P.png",
+      "timeBetweenFidgets": 1,
+      "animationTime": {
+        "walk": 1.25,
+        "attack": 1,
+        "idle": 10
+      }
+    },
+    "doubleWide": true,
+    "growth": 1,
+    "hitPoints": 140,
+    "level": 7,
+    "sound": {
+      "attack": "preserve/S172ATTK.wav",
+      "defend": "preserve/S172DFND.wav",
+      "killed": "preserve/S172KILL.wav",
+      "move": "preserve/S172MOVE.wav",
+      "wince": "preserve/S172WNCE.wav"
+    },
+    "speed": 16,
+    "abilities": {
+      "canFly": {
+        "type": "FLYING", "subtype" : "movementFlying"
+      },
+      "advancedSlayer" : { "type" : "KING", "val" : 2, "valueType" : "ADDITIVE_VALUE"},
+      "fireBreath" :
+            {
+                "type" : "TWO_HEX_ATTACK_BREATH"
+            },
+            "mirror" :
+            {
+                "type" : "MAGIC_MIRROR",
+                "val" : 15
+            },
+      "regenerates" :
+      {
+            "type" : "HP_REGENERATION", "val" : 100000, "valueType" : "ADDITIVE_VALUE"
+      }
+    },
+        "stackExperience" :
+        [
+            {
+                "bonus" :
+                {
+                    "type" : "PRIMARY_SKILL",
+                    "subtype" : "primarySkill.attack"
+                },
+                "values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+            },
+            {
+                "bonus" :
+                {
+                    "type" : "PRIMARY_SKILL",
+                    "subtype" : "primarySkill.defence"
+                },
+                "values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+            },
+            {
+                "bonus" :
+                {
+                    "type" : "CREATURE_DAMAGE",
+                    "subtype" : "creatureDamageMax"
+                },
+                "values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+            },
+            {
+                "bonus" :
+                {
+                    "type" : "CREATURE_DAMAGE",
+                    "subtype" : "creatureDamageMin"
+                },
+                "values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+            },
+            {
+                "bonus" :
+                {
+                    "valueType" : "PERCENT_TO_BASE",
+                    "type" : "STACK_HEALTH"
+                },
+                "values" : [ 5, 10, 15, 20, 25, 30, 35, 40, 45, 50 ]
+            }
+        ]
+  }
+}

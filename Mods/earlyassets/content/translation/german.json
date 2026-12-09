@@ -1,0 +1,16 @@
+{
+  "building.preserve-town.classic.preserve.dwellingLvl1.description": "Die Strohhütte dient zur Rekrutierung von Halblingen.",
+  "building.preserve-town.classic.preserve.dwellingUpLvl1.description": "Die Strohhütte dient zur Rekrutierung von Hobbits.",
+  "building.preserve-town.classic.preserve.horde1.description": "Der Glückskreis erhöht die Produktion von Halblingen um 8 pro Woche.",
+  "building.preserve-town.classic.preserve.horde1Upgr.description": "Der Glückskreis erhöht die Produktion von Hobbits um 8 pro Woche.",
+  "creatures.preserve-town.classic.halflings.name.plural": "Halblinge",
+  "creatures.preserve-town.classic.halflings.name.singular": "Halbling",
+  "creatures.preserve-town.classic.hobbit.name.plural": "Hobbits",
+  "creatures.preserve-town.classic.hobbit.name.singular": "Hobbit",
+  "hero.preserve-town.classic.a_kulkin.specialty.description": "Halblinge und Hobbits: +1 Geschwindigkeit sowie +5% auf Basisangriff und Basisverteidigung je Heldenstufe.",
+  "hero.preserve-town.classic.a_kulkin.specialty.name": "Halblinge",
+  "hero.preserve-town.classic.k_polly.biography": "Halblinge haben Polly im Wald gefunden und ihr das Leben geschenkt. Doch niemand kennt die Herkunft des Mädchens, denn sie hat nie jemandem ihre Geschichte erzählt.",
+  "hero.preserve-town.classic.a_kulkin.specialty.tooltip": "Kreaturenbonus: Halblinge",
+  "creatures.preserve-town.classic.halflings.description": "Halblinge verteidigen ihre Waldheime mit Schleudern und Glück. Diese historische Ein-Feld-Form behält Balance und Truppenerfahrung von Classic bei.",
+  "creatures.preserve-town.classic.hobbit.description": "Hobbits sind erfahrene Verteidiger des frühen Reservats. Fernangriffe und natürliches Glück folgen den Classic-Regeln in ihrer ursprünglichen Ein-Feld-Form."
+}

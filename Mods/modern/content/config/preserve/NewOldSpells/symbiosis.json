@@ -1,0 +1,97 @@
+{
+    "symbiosisPr": {
+        "type": "ability",
+        "name": "Symbiosis",
+        "school": {
+            "air": false,
+            "earth": false,
+            "fire": false,
+            "water": true
+        },
+        "level": 5,
+        "power": 10,
+        "defaultGainChance": 0,
+        "gainChance": {
+            "castle": 0,
+            "rampart": 0,
+            "conflux": 0
+        },
+        "animation": {
+            "affect": [
+                {
+                    "defName": "NewOldSpells/symbiosis.def",
+                    "verticalPosition": "bottom"
+                }
+            ]
+        },
+        "flags": {
+            "positive": true,
+            "nonMagical": true
+        },
+        "graphics": {
+            "iconBook": "NewOldSpells/USELESS.png",
+            "iconScroll": "NewOldSpells/USELESS2.png",
+            "iconScenarioBonus": "NewOldSpells/USELESS3.png",
+            "iconEffect": "NewOldSpells/IN7.png"
+        },
+        "sounds": {
+            "cast": "SACRIF2"
+        },
+        "targetType": "LOCATION",
+        "targetCondition": {
+            "anyOf": {
+                "preserve-town.modern:creature.caveleaper": "absolute",
+                "preserve-town.modern:creature.misfortuneeye": "absolute",
+                "preserve-town.modern:creature.fairybear": "absolute",
+                "preserve-town.modern:creature.mysticalbear": "absolute"
+            }
+        },
+        "levels": {
+            "base": {
+                "power": 10,
+                "range": "0",
+                "description": "{Symbiosis}\r\n\r\nWith Greater Druids in the starting army, Dire Wolves gain 1 additional attack and White Tigers have a 20% chance to cast Scout after attacking. These bonuses do not stack and persist until the end of battle, even if the Druids perish.",
+                "cost": 0,
+                "targetModifier": {
+                    "smart": true
+                },
+                "battleEffects": {
+                    "legacyTimed": {
+                        "type": "core:timed",
+                        "bonus": {
+                            "wolfBonus": {
+                                "propagator": "HERO",
+                                "type": "ADDITIONAL_ATTACK",
+                                "val": 1,
+                                "limiters": [
+                                    {
+                                        "type": "CREATURE_TYPE_LIMITER",
+                                        "creature": "caveleaper",
+                                        "includeUpgrades": false
+                                    }
+                                ]
+                            },
+                            "tigerBonus": {
+                                "propagator": "HERO",
+                                "type": "SPELL_AFTER_ATTACK",
+                                "subtype": "scout",
+                                "val": 20,
+                                "limiters": [
+                                    {
+                                        "type": "CREATURE_TYPE_LIMITER",
+                                        "creature": "misfortuneeye",
+                                        "includeUpgrades": false
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                }
+            },
+            "none": {},
+            "basic": {},
+            "advanced": {},
+            "expert": {}
+        }
+    }
+}

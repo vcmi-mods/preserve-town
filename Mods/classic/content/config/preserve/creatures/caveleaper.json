@@ -1,0 +1,108 @@
+{
+    "caveleaper":
+    {
+        "description": "Cave Leapers defend the hidden shelters of the forest. Their additional retaliations punish enemies that attack the same stack repeatedly.",
+        "name" :
+        {
+            "plural" : "Cave Leapers",
+            "singular" : "Cave Leaper"
+        },
+        "advMapAmount" :
+        {
+             "max" : 25,
+             "min" : 16
+        },
+        "faction" : "preserve",
+        "aiValue" : 230,
+
+        "attack" : 8,
+        "cost" :
+        {
+            "gold" : 150
+        },
+        "damage" :
+        {
+             "max" : 4,
+             "min" : 3
+        },
+        "defense" : 5,
+        "fightValue" : 233,
+    "graphics": {
+      "animation": "preserve/battle/creatures/C2Jump.def",
+      "map": "preserve/map/creatures/AVWC166.def",
+      "iconSmall": "preserve/iconsSmall/creatures/CPRS166P.png",
+      "iconLarge": "preserve/iconsBig/creatures/CPrL166P.png",
+      "timeBetweenFidgets": 1,
+      "animationTime": {
+        "walk": 1.25,
+        "attack": 1,
+        "idle": 10
+      }
+    },
+    "doubleWide" : true,
+        "growth" : 8,
+        "hitPoints" : 16,
+        "level" : 2,
+        "sound" :
+        {
+            "attack": "preserve/S166ATTK.wav",
+            "defend": "preserve/S166DFND.wav",
+            "killed": "preserve/S166KILL.wav",
+            "move": "preserve/S166MOVE.wav",
+            "wince": "preserve/S166WNCE.wav"
+        },
+        "speed" : 8,
+    "abilities":
+        {
+            "extraRetaliation" :
+            {
+                "type" : "ADDITIONAL_RETALIATION",
+                "val" : 2
+            }
+        },
+        "stackExperience" :
+
+        [
+            {
+                "bonus" :
+                {
+                    "type" : "PRIMARY_SKILL",
+                    "subtype" : "primarySkill.attack"
+                },
+                "values" : [ 0, 1, 1, 2, 2, 2, 3, 3, 3, 4 ]
+            },
+            {
+                "bonus" :
+                {
+                    "type" : "PRIMARY_SKILL",
+                    "subtype" : "primarySkill.defence"
+                },
+                "values" : [ 1, 1, 1, 2, 2, 3, 3, 3, 4, 4 ]
+            },
+            {
+                "bonus" :
+                {
+                    "type" : "CREATURE_DAMAGE",
+                    "subtype" : "creatureDamageMax"
+                },
+                "values" : [ 0, 1, 1, 1, 2, 2, 2, 3, 3, 4 ]
+            },
+            {
+                "bonus" :
+                {
+                    "type" : "CREATURE_DAMAGE",
+                    "subtype" : "creatureDamageMin"
+                },
+                "values" : [ 0, 0, 1, 1, 1, 2, 2, 3, 3, 3 ]
+            },
+            {
+                "bonus" :
+                {
+                    "valueType" : "PERCENT_TO_BASE",
+                    "type" : "STACK_HEALTH"
+                },
+                "values" : [ 5, 10, 15, 20, 25, 30, 35, 40, 45, 50 ]
+            }
+        ]
+        }
+    }

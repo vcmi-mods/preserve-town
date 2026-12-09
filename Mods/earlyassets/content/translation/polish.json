@@ -1,0 +1,15 @@
+{
+  "building.preserve-town.classic.preserve.dwellingLvl1.description": "Strzecha pozwala na rekrutację Niziołków.",
+  "building.preserve-town.classic.preserve.dwellingUpLvl1.description": "Ulepszona Strzecha pozwala na rekrutację Hobbitów.",
+  "building.preserve-town.classic.preserve.horde1.description": "Krąg Fortuny zwiększa przyrost Niziołków o 8 na tydzień.",
+  "building.preserve-town.classic.preserve.horde1Upgr.description": "Krąg Fortuny zwiększa przyrost Hobbitów o 8 na tydzień.",
+  "creatures.preserve-town.classic.halflings.name.plural": "Niziołki ",
+  "creatures.preserve-town.classic.halflings.name.singular": "Niziołek ",
+  "creatures.preserve-town.classic.hobbit.name.plural": "Hobbici",
+  "creatures.preserve-town.classic.hobbit.name.singular": "Hobbit ",
+  "hero.preserve-town.classic.a_kulkin.specialty.description": "Niziołki i Hobbici: +1 do szybkości oraz +5% bazowego ataku i obrony za każdy poziom bohatera.",
+  "hero.preserve-town.classic.a_kulkin.specialty.name": "Niziołki",
+  "hero.preserve-town.classic.a_kulkin.specialty.tooltip": "Bonus: Niziołki",
+  "creatures.preserve-town.classic.halflings.description": "Niziołki bronią leśnych domostw procami i wrodzonym szczęściem. Historyczna, jednoheksowa forma zachowuje balans i doświadczenie oddziałów Classic.",
+  "creatures.preserve-town.classic.hobbit.description": "Hobbici to doświadczeni obrońcy dawnego Rezerwatu. Ich ostrzał i wrodzone szczęście podlegają zasadom Classic, w oryginalnej jednoheksowej formie."
+}

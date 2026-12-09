@@ -1,0 +1,111 @@
+{
+    "fairybear":
+    {
+        "description": "Furbolgs are mighty woodland guardians. Their blows ignore 20% of enemy Defense, making them useful against heavily protected opponents.",
+        "name" :
+        {
+            "plural" : "Furbolgs",
+            "singular" : "Furbolg"
+        },
+        "advMapAmount" :
+        {
+             "max" : 12,
+             "min" : 5
+        },
+        "faction" : "preserve",
+        "aiValue" : 1520,
+        "attack" : 16,
+        "cost" :
+        {
+            "gold" : 1100
+        },
+        "damage" :
+        {
+             "max" : 20,
+             "min" : 16
+        },
+        "defense" : 16,
+        "fightValue" : 1341,
+    "graphics": {
+      "animation": "preserve/battle/creatures/C6Bear.def",
+      "map": "preserve/map/creatures/AVWC173.def",
+      "iconSmall": "preserve/iconsSmall/creatures/CPRS173P.png",
+      "iconLarge": "preserve/iconsBig/creatures/CPrL173P.png",
+      "timeBetweenFidgets": 1,
+      "animationTime": {
+        "walk": 1,
+        "attack": 1,
+        "idle": 10.5
+      }
+    },
+    "doubleWide" : true,
+        "growth" : 2,
+        "hitPoints" : 90,
+        "level" : 6,
+        "upgrades":
+        [
+            "mysticalbear"
+        ],
+        "sound" :
+        {
+            "attack" : "preserve/S173ATTK.wav",
+            "defend" : "preserve/S173DFND.wav",
+            "killed" : "preserve/S173KILL.wav",
+            "move" : "preserve/S173MOVE.wav",
+            "wince" : "preserve/S173WNCE.wav"
+        },
+        "speed" : 6,
+    "abilities":
+      {
+        "reduceDefence" :
+            {
+                "type" : "ENEMY_DEFENCE_REDUCTION",
+                "val" : 20
+            }
+        },
+        "stackExperience" :
+
+        [
+            {
+                "bonus" :
+                {
+                    "type" : "PRIMARY_SKILL",
+                    "subtype" : "primarySkill.attack"
+                },
+                "values" : [ 1, 2, 3, 4, 4, 5, 6, 7, 8, 9 ]
+            },
+            {
+                "bonus" :
+                {
+                    "type" : "PRIMARY_SKILL",
+                    "subtype" : "primarySkill.defence"
+                },
+                "values" : [ 1, 2, 2, 3, 4, 5, 6, 7, 8, 9 ]
+            },
+            {
+                "bonus" :
+                {
+                    "type" : "CREATURE_DAMAGE",
+                    "subtype" : "creatureDamageMax"
+                },
+                "values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 8, 9 ]
+            },
+            {
+                "bonus" :
+                {
+                    "type" : "CREATURE_DAMAGE",
+                    "subtype" : "creatureDamageMin"
+                },
+                "values" : [ 0, 1, 2, 3, 4, 5, 5, 6, 7, 8 ]
+            },
+            {
+                "bonus" :
+                {
+                    "valueType" : "PERCENT_TO_BASE",
+                    "type" : "STACK_HEALTH"
+                },
+                "values" : [ 5, 10, 15, 20, 25, 30, 35, 40, 45, 50 ]
+            }
+        ]
+    }
+}

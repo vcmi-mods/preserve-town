@@ -1,0 +1,62 @@
+{
+    "f_ceretus" :
+    {
+        "class" : "guardian",
+        "female" : false,
+
+        "texts" :
+        {
+            "name" : "Theoretus",
+            "biography" : "Due to his good unicorn companion was recruited by the army, Theoretus decided to leave Avlee. The unreasonable elves soldiers made him angry, but he did not have the ability to resist them. After he had left Avlee, he found a new creature in the jungle. Now he becomes the friend of the faerie bear, and he also believes he can meet the old friend again.",
+            "specialty" :
+            {
+                "description" : "{Furbolgs}\r\n\r\nFurbolgs and Mystical Furbolgs: +1 Speed, and +5% to base Attack and Defense for each complete group of 6 hero levels.",
+                "tooltip" : "Bonus: creature",
+                "name" : "Furbolgs"
+            }
+        },
+
+        "images" :
+        {
+            "specialtySmall" : "preserve/heroes/ceretus/Un32Bear.png",
+            "specialtyLarge" : "preserve/heroes/ceretus/Un44Bear.png",
+            "large" : "preserve/heroes/ceretus/HPL005GN.png",
+            "small" : "preserve/heroes/ceretus/HPS005GN.png"
+        },
+
+        "army" :
+        [
+            {
+                "creature" : "halflings",
+                "max" : 30,
+                "min" : 20
+            },
+            {
+                "creature" : "treelurker",
+                "max" : 8,
+                "min" : 5
+            },
+            {
+                "creature" : "magiceye",
+                "max" : 5,
+                "min" : 3
+            }
+        ],
+
+        "skills" :
+        [
+            {
+                "level" : "basic",
+                "skill" : "resistance"
+            },
+            {
+                "level" : "basic",
+                "skill" : "diplomacy"
+            }
+        ],
+
+        "specialty" : {
+            "creature" : "fairybear"
+        }
+    }
+}

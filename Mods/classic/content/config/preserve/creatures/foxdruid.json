@@ -1,0 +1,160 @@
+{
+    "foxdruid":
+    {
+        "description": "Fox Druids wield the forest's magic from afar. Unlike ordinary shooters, they fight in melee without a damage penalty.",
+        "name" :
+        {
+            "plural" : "Fox Druids",
+            "singular" : "Fox Druid"
+        },
+        "advMapAmount" :
+        {
+             "max" : 20,
+             "min" : 10
+        },
+        "faction" : "preserve",
+        "aiValue" : 550,
+        "attack" : 8,
+        "cost" :
+        {
+            "gold" : 370
+        },
+        "damage" :
+        {
+             "max" : 10,
+             "min" : 6
+        },
+        "defense" : 10,
+        "fightValue" : 553,
+        "graphics" :
+        {
+            "animation" : "preserve/battle/creatures/C4Fdru.def",
+            "map" : "preserve/map/creatures/AVWC169.def",
+            "iconSmall" : "preserve/iconsSmall/creatures/CPRS169P.png",
+            "iconLarge" : "preserve/iconsBig/creatures/CPrL169P.png",
+            "timeBetweenFidgets" : 1,
+            "animationTime" :
+            {
+                "walk" : 1,
+                "attack" : 1,
+                "idle" : 10
+            },
+            "missile" :
+            {
+                "projectile" : "preserve/battle/creatures/projectile/zap1.DEF",
+                "attackClimaxFrame" : 7,
+                "offset" :
+                {
+                    "upperX" : 38,
+                    "upperY" : -65,
+                    "middleX" : 36,
+                    "middleY" : -59,
+                    "lowerX" : 21,
+                    "lowerY" : -50
+                },
+                "frameAngles" : [90, 72, 45, 27, 0, -27, -45, -72, -90, 0, 0, 0]
+            }
+        },
+        "growth" : 4,
+        "hitPoints" : 30,
+        "level" : 4,
+        "upgrades": [ "highdruid" ],
+        "shots" : 8,
+        "sound" :
+        {
+            "attack": "preserve/S169ATTK.wav",
+            "defend": "preserve/S169DFND.wav",
+            "killed": "preserve/S169KILL.wav",
+            "move": "preserve/S169MOVE.wav",
+            "wince": "preserve/S169WNCE.wav",
+            "shoot" : "preserve/S169SHOT.wav"
+        },
+        "speed" : 6,
+        "abilities" :
+        {
+            "canShoot" :
+            {
+                "type" : "SHOOTER"
+            },
+            "noMeleePenalty" :
+            {
+                "type" : "NO_MELEE_PENALTY"
+            }
+        },
+        "stackExperience" :
+
+        [
+            {
+                "bonus" :
+                {
+                    "type" : "PRIMARY_SKILL",
+                    "subtype" : "primarySkill.attack"
+                },
+                "values" : [ 1, 2, 2, 3, 4, 5, 6, 6, 7, 8 ]
+            },
+            {
+                "bonus" :
+                {
+                    "type" : "PRIMARY_SKILL",
+                    "subtype" : "primarySkill.defence"
+                },
+                "values" : [ 1, 2, 2, 3, 4, 4, 5, 6, 7, 8 ]
+            },
+            {
+                "bonus" :
+                {
+                    "type" : "CREATURE_DAMAGE",
+                    "subtype" : "creatureDamageMax"
+                },
+                "values" : [ 0, 1, 1, 2, 2, 3, 3, 4, 4, 5 ]
+            },
+            {
+                "bonus" :
+                {
+                    "type" : "CREATURE_DAMAGE",
+                    "subtype" : "creatureDamageMin"
+                },
+                "values" : [ 0, 1, 1, 2, 2, 3, 3, 4, 4, 4 ]
+            },
+            {
+                "bonus" :
+                {
+                    "valueType" : "PERCENT_TO_BASE",
+                    "type" : "STACK_HEALTH"
+                },
+                "values" : [ 5, 10, 15, 20, 25, 30, 35, 40, 45, 50 ]
+            },
+            {
+                "bonus" :
+                {
+                    "type" : "ADDITIONAL_ATTACK"
+                },
+                "values" : [ 0, 0, 0, 0, 1, 1, 1, 1, 1, 1 ]
+            },
+            {
+                "bonus" :
+                {
+                    "type" : "SPELL_IMMUNITY",
+                    "subtype" : "spell.dispelHelpful"
+                },
+                "values" : [ 0, 0, 0, 0, 1, 1, 1, 1, 1, 1 ]
+            },
+            {
+                "bonus" :
+                {
+                    "type" : "SPELL_AFTER_ATTACK",
+                    "subtype" : "spell.stoneGaze",
+                    "addInfo" : [ 3, 0 ]
+                },
+                "values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+            },
+            {
+                "bonus" :
+                {
+                    "type" : "STACKS_SPEED"
+                },
+                "values" : [ 0, 0, 0, 1, 1, 1, 2, 2, 2, 2 ]
+            }
+        ]
+    }
+}

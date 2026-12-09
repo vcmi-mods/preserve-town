@@ -1,0 +1,257 @@
+{
+  "ancienttreant": {
+    "description": "Ancient Treants defend the forest with binding blows, ranged attacks and siege fire. Rage of Forest grants +5 Attack and +2 Speed, at the cost of 5 Defense and 50% ranged damage, for the rest of the battle.",
+    "name": {
+      "plural": "Ancient Treants",
+      "singular": "Ancient Treant"
+    },
+    "advMapAmount": {
+      "max": 8,
+      "min": 3
+    },
+    "faction": "preserve",
+    "aiValue": 9580,
+    "attack": 23,
+    "cost": {
+      "gold": 5000,
+      "gems": 2
+    },
+    "damage": {
+      "max": 50,
+      "min": 35
+    },
+    "defense": 28,
+    "fightValue": 7569,
+    "graphics": {
+      "animation": "preserve/battle/creatures/C7UTre.def",
+      "map": "preserve/map/creatures/AVWC176.def",
+      "iconSmall": "preserve/iconsSmall/creatures/CPRS176P.png",
+      "iconLarge": "preserve/iconsBig/creatures/CPrL176P.png",
+      "timeBetweenFidgets": 1,
+      "animationTime": {
+        "walk": 1.5,
+        "attack": 1,
+        "idle": 10.5
+      },
+      "missile": {
+        "projectile": "PCYCLBX.DEF",
+        "attackClimaxFrame": 7,
+        "offset": {
+          "upperX": 38,
+          "upperY": -65,
+          "middleX": 36,
+          "middleY": -59,
+          "lowerX": 21,
+          "lowerY": -50
+        },
+        "frameAngles": [
+          90,
+          72,
+          45,
+          27,
+          0,
+          -27,
+          -45,
+          -72,
+          -90,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "doubleWide": true,
+    "growth": 1,
+    "hitPoints": 300,
+    "level": 7,
+    "shots": 12,
+    "sound": {
+      "attack": "preserve/S176ATTK.wav",
+      "defend": "preserve/S176DFND.wav",
+      "killed": "preserve/S176KILL.wav",
+      "move": "preserve/S176MOVE.wav",
+      "wince": "preserve/S176WNCE.wav"
+    },
+    "speed": 10,
+    "abilities": {
+      "binds": {
+        "type": "SPELL_AFTER_ATTACK",
+        "subtype": "spell.bind",
+        "val": 100,
+        "addInfo": [
+          1,
+          1
+        ]
+      },
+      "canShoot": {
+        "type": "SHOOTER"
+      },
+      "advancedSlayer": {
+        "type": "KING",
+        "val": 2,
+        "valueType": "ADDITIVE_VALUE"
+      },
+      "noMeleePenalty": {
+        "type": "NO_MELEE_PENALTY"
+      },
+      "rageOfFrorest": {
+        "type": "SPELLCASTER",
+        "subtype": "spell.wolverineHeart",
+        "val": 2,
+        "description": "Eligible allied Ancient Treants gain +5 Attack and +2 Speed, but lose 5 Defense and deal 50% less ranged damage for the rest of the battle."
+      },
+      "castsCount": {
+        "type": "CASTS",
+        "val": 1
+      },
+      "catapult": {
+        "type": "CATAPULT"
+      }
+    },
+    "stackExperience": [
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "primarySkill.attack"
+        },
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "primarySkill.defence"
+        },
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMax"
+        },
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMin"
+        },
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "bonus": {
+          "valueType": "PERCENT_TO_BASE",
+          "type": "STACK_HEALTH"
+        },
+        "values": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35,
+          40,
+          45,
+          50
+        ]
+      },
+      {
+        "bonus": {
+          "type": "HP_REGENERATION"
+        },
+        "values": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35,
+          40,
+          45,
+          50
+        ]
+      },
+      {
+        "bonus": {
+          "subtype": "earth",
+          "type": "SPELL_DAMAGE_REDUCTION",
+          "val": 100
+        },
+        "values": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ]
+      }
+    ]
+  }
+}

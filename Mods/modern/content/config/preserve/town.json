@@ -1,0 +1,1446 @@
+{
+    "preserve": {
+        "alignment": "good",
+        "boat": "boatFortress",
+        "creatureBackground": {
+            "120px": "preserve/creature-bg-120px.png",
+            "130px": "preserve/creature-bg-130px.png"
+        },
+        "name": "Preserve",
+        "description": "Preserve is a town inspired by the legend of The Lord of the Rings. Its inhabitants live alongside elves and forest animals.",
+        "nativeTerrain": [
+            "grass"
+        ],
+        "puzzleMap": {
+            "prefix": "preserve/puzzle-map/PUZ",
+            "pieces": [
+                {
+                    "index": 48,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 47,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 46,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 45,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 44,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 43,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 42,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 41,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 40,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 39,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 38,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 37,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 36,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 35,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 34,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 33,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 32,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 31,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 30,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 29,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 28,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 27,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 26,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 25,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 24,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 23,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 22,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 21,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 20,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 19,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 18,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 17,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 16,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 15,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 14,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 13,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 12,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 11,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 10,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 9,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 8,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 7,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 6,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 5,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 4,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 3,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 2,
+                    "x": 6,
+                    "y": 7
+                },
+                {
+                    "index": 1,
+                    "x": 6,
+                    "y": 7
+                }
+            ]
+        },
+        "town": {
+            "defaultTavern": 5,
+            "buildings": {
+                "mageGuild1": {
+                    "description": "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
+                    "name": "Mage Guild Level 1",
+                    "cost": {
+                        "wood": 5,
+                        "ore": 5,
+                        "gold": 2000
+                    }
+                },
+                "mageGuild2": {
+                    "description": "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
+                    "name": "Mage Guild Level 2",
+                    "cost": {
+                        "wood": 5,
+                        "mercury": 4,
+                        "ore": 5,
+                        "sulfur": 4,
+                        "crystal": 4,
+                        "gems": 4,
+                        "gold": 1000
+                    }
+                },
+                "mageGuild3": {
+                    "description": "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
+                    "name": "Mage Guild Level 3",
+                    "cost": {
+                        "wood": 5,
+                        "mercury": 6,
+                        "ore": 5,
+                        "sulfur": 6,
+                        "crystal": 6,
+                        "gems": 6,
+                        "gold": 1000
+                    }
+                },
+                "mageGuild4": {
+                    "description": "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
+                    "name": "Mage Guild Level 4",
+                    "cost": {
+                        "wood": 5,
+                        "mercury": 8,
+                        "ore": 5,
+                        "sulfur": 8,
+                        "crystal": 8,
+                        "gems": 8,
+                        "gold": 1000
+                    }
+                },
+                "mageGuild5": {
+                    "description": "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
+                    "name": "Mage Guild Level 5",
+                    "cost": {
+                        "wood": 5,
+                        "mercury": 10,
+                        "ore": 5,
+                        "sulfur": 10,
+                        "crystal": 10,
+                        "gems": 10,
+                        "gold": 1000
+                    }
+                },
+                "tavern": {
+                    "name": "Tavern",
+                    "description": "The Tavern increases morale for troops defending the city.",
+                    "cost": {
+                        "wood": 5,
+                        "gold": 500
+                    }
+                },
+                "dock": {
+                    "name": "Shipyard",
+                    "description": "The Shipyard allows you to purchase ships.",
+                    "cost": {
+                        "wood": 20,
+                        "gold": 2000
+                    },
+                    "id": 6
+                },
+                "fort": {
+                    "name": "Fort",
+                    "description": "The Fort provides your town with defensive walls.",
+                    "cost": {
+                        "wood": 20,
+                        "ore": 20,
+                        "gold": 5000
+                    }
+                },
+                "citadel": {
+                    "name": "Citadel",
+                    "description": "Including a 50% increase to base creature growth, the Citadel adds a keep, and other terrain obstacles, to a town's defenses.",
+                    "cost": {
+                        "ore": 5,
+                        "gold": 2500
+                    }
+                },
+                "castle": {
+                    "name": "Castle",
+                    "description": "The Castle adds two arrow towers, fortifies your town's defenses, and doubles base creature growth.",
+                    "cost": {
+                        "wood": 10,
+                        "ore": 10,
+                        "gold": 5000
+                    }
+                },
+                "villageHall": {
+                    "name": "Village Hall",
+                    "description": "The Village Hall allows you to purchase town structures and earns your kingdom 500 gold per day."
+                },
+                "townHall": {
+                    "name": "Town Hall",
+                    "description": "The Town Hall allows you to purchase town structures and earns your kingdom 1000 gold per day.",
+                    "cost": {
+                        "gold": 2500
+                    }
+                },
+                "cityHall": {
+                    "name": "City Hall",
+                    "description": "The City Hall allows you to purchase town structures and earns your kingdom 2000 gold per day.",
+                    "cost": {
+                        "gold": 5000
+                    },
+                    "requires": [
+                        "allOf",
+                        [
+                            "mageGuild1"
+                        ],
+                        [
+                            "marketplace"
+                        ],
+                        [
+                            "blacksmith"
+                        ]
+                    ]
+                },
+                "capitol": {
+                    "name": "Capitol",
+                    "description": "The Capitol earns your kingdom 4000 gold per day.",
+                    "cost": {
+                        "gold": 10000
+                    }
+                },
+                "marketplace": {
+                    "name": "Marketplace",
+                    "description": "With the Marketplace, you can buy and sell resources (exchange rates increase with each Marketplace you own).",
+                    "cost": {
+                        "wood": 5,
+                        "gold": 500
+                    }
+                },
+                "resourceSilo": {
+                    "description": "The Resource Silo provides you with an additional +1 gem each day.",
+                    "name": "Resource Silo",
+                    "produce": {
+                        "gems": 1
+                    },
+                    "cost": {
+                        "ore": 5,
+                        "gold": 5000
+                    }
+                },
+                "blacksmith": {
+                    "description": "The Blacksmith provides your armies with First Aid Tents.",
+                    "name": "Blacksmith",
+                    "warMachine": "firstAidTent",
+                    "cost": {
+                        "wood": 5,
+                        "gold": 1000
+                    }
+                },
+                "horde1": {
+                    "description": "The Stone Arches will increase Gnome production by 6 per week.",
+                    "name": "Stone Arches",
+                    "cost": {
+                        "gold": 1000
+                    },
+                    "upgrades": "dwellingLvl1",
+                    "requires": [
+                        "allOf",
+                        [
+                            "fort"
+                        ],
+                        [
+                            "dwellingLvl1"
+                        ]
+                    ]
+                },
+                "horde1Upgr": {
+                    "description": "The Stone Arches will increase Elder Gnome production by 6 per week.",
+                    "name": "Stone Arches",
+                    "cost": {
+                        "gold": 1000
+                    },
+                    "requires": [
+                        "allOf",
+                        [
+                            "horde1"
+                        ],
+                        [
+                            "dwellingUpLvl1"
+                        ]
+                    ],
+                    "upgrades": "dwellingUpLvl1"
+                },
+                "boat": {
+                    "description": "Shipyard allows ships to be built.",
+                    "name": "Shipyard",
+                    "id": 20
+                },
+                "special1": {
+                    "description": "Druid's Academy allows you to learn different nine skills randomly for a small cost.",
+                    "name": "Druid's Academy",
+                    "manualHeroVisit": true,
+                    "configuration": {
+                        "visitMode": "hero",
+                        "variables": {
+                            "secondarySkill": {
+                                "gainedSkill": {
+                                    "anyOf": [
+                                        "airMagic",
+                                        "waterMagic",
+                                        "earthMagic",
+                                        "pathfinding",
+                                        "luck",
+                                        "sorcery",
+                                        "intelligence",
+                                        "scholar",
+                                        "mysticism"
+                                    ]
+                                }
+                            }
+                        },
+                        "visitLimiter": {
+                            "secondary": {
+                                "@gainedSkill": 1
+                            }
+                        },
+                        "rewards": [
+                            {
+                                "secondary": {
+                                    "@gainedSkill": 1
+                                },
+                                "resources": {
+                                    "gold": -1000
+                                },
+                                "limiter": {
+                                    "canLearnSkills": true,
+                                    "noneOf": [
+                                        {
+                                            "secondary": {
+                                                "@gainedSkill": 1
+                                            }
+                                        }
+                                    ],
+                                    "resources": {
+                                        "gold": 1000
+                                    }
+                                },
+                                "message": "{Druid's Academy}\r\n\r\nYou walk into the academy and communicate with a group of scholars. After talking to you, one of the scholars learns that you need help. If you donate 1,000 gold to the academy, he will teach you a skill."
+                            }
+                        ],
+                        "onSelectMessage": "{Druid's Academy}\r\n\r\nYou walk into the academy and communicate with a group of scholars. After talking to you, one of the scholars learns that you need help. If you donate 1,000 gold to the academy, he will teach you a skill.",
+                        "onVisitedMessage": "{Druid's Academy}\r\n\r\nYou walk into the academy and communicate with a group of scholars. After one of the scholars talked to you, he found that you had long surpassed him in the field he was good at. In order to ease his embarrassment, you decided to leave.",
+                        "onEmptyMessage": "{Druid's Academy}\r\n\r\nYou walk into the academy and communicate with a group of scholars. They invited you to attend the next academic seminar, but you declined their offer.",
+                        "canRefuse": true,
+                        "selectMode": "selectPlayer"
+                    },
+                    "requires": [
+                        "mageGuild1"
+                    ],
+                    "cost": {
+                        "gems": 5,
+                        "crystal": 5,
+                        "gold": 2000
+                    }
+                },
+                "special2": {
+                    "description": "The Rainbow can give +1 luck for visiting heroes once a week. ",
+                    "name": "Rainbow",
+                    "configuration": {
+                        "visitMode": "bonus",
+                        "rewards": [
+                            {
+                                "message": "The air in the dense forest is extra fresh after a heavy rain, and you also see a beautiful rainbow in the swaying shadows of the trees, which is a sign of good luck.",
+                                "bonuses": [
+                                    {
+                                        "type": "LUCK",
+                                        "val": 1,
+                                        "duration": "ONE_WEEK"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    "cost": {
+                        "gold": 1000,
+                        "gems": 2
+                    }
+                },
+                "grail": {
+                    "description": "The presence of the Spirit of Life increases weekly creature generation by 50%, provides your empire with an additional 5000 gold each day, and increases four rare resouces production by 3. It also gives your heroes +2 luck.",
+                    "name": "Spirit of Life",
+                    "produce": {
+                        "gold": 5000,
+                        "gems": 3,
+                        "crystal": 3,
+                        "sulfur": 3,
+                        "mercury": 3
+                    },
+                    "bonuses": [
+                        {
+                            "type": "LUCK",
+                            "val": 2,
+                            "propagator": "PLAYER"
+                        }
+                    ]
+                },
+                "dwellingLvl1": {
+                    "description": "The Gnome Village allows you to recruit Gnomes.",
+                    "name": "Gnome Village",
+                    "cost": {
+                        "gold": 500,
+                        "wood": 10
+                    },
+                    "requires": [
+                        "fort"
+                    ]
+                },
+                "dwellingLvl2": {
+                    "description": "The Wolf Den allows you to recruit Wolves.",
+                    "name": "Wolf Den",
+                    "cost": {
+                        "gold": 1000,
+                        "ore": 5
+                    },
+                    "requires": [
+                        "dwellingLvl1"
+                    ]
+                },
+                "dwellingLvl3": {
+                    "description": "The Tiger Den allows you to recruit Tigers.",
+                    "name": "Tiger Den",
+                    "cost": {
+                        "gold": 1500,
+                        "wood": 10,
+                        "ore": 5
+                    },
+                    "requires": [
+                        "allOf",
+                        [
+                            "mageGuild1"
+                        ],
+                        [
+                            "dwellingLvl2"
+                        ]
+                    ]
+                },
+                "dwellingLvl4": {
+                    "description": "The Conservatory allows you to recruit Waspworts.",
+                    "name": "Conservatory",
+                    "cost": {
+                        "gold": 2000,
+                        "ore": 15
+                    },
+                    "requires": [
+                        "allOf",
+                        [
+                            "mageGuild1"
+                        ],
+                        [
+                            "dwellingLvl2"
+                        ]
+                    ]
+                },
+                "dwellingLvl5": {
+                    "description": "The Mantis Nest allows you to recruit Mantises.",
+                    "name": "Mantis Nest",
+                    "cost": {
+                        "gold": 3000,
+                        "wood": 15
+                    },
+                    "requires": [
+                        "allOf",
+                        [
+                            "dwellingLvl2"
+                        ],
+                        [
+                            "dwellingLvl3"
+                        ]
+                    ]
+                },
+                "dwellingLvl6": {
+                    "description": "The Altar of Forest allows you to recruit Forest Druids.",
+                    "name": "Altar of Forest",
+                    "cost": {
+                        "gold": 4000,
+                        "ore": 10,
+                        "sulfur": 5,
+                        "crystal": 5,
+                        "gems": 5
+                    },
+                    "requires": [
+                        "dwellingLvl4"
+                    ]
+                },
+                "dwellingLvl7": {
+                    "description": "The Golden Loft allows you to recruit Forest Dragons.",
+                    "name": "Golden Loft",
+                    "cost": {
+                        "gold": 15000,
+                        "wood": 20,
+                        "ore": 5,
+                        "gems": 10
+                    },
+                    "requires": [
+                        "dwellingLvl6"
+                    ]
+                },
+                "dwellingUpLvl1": {
+                    "description": "The Upg. Gnome Village allows you to recruit Elder Gnomes.",
+                    "name": "Upg. Gnome Village",
+                    "cost": {
+                        "gold": 1000
+                    },
+                    "requires": [
+                        "tavern"
+                    ],
+                    "upgrades": "dwellingLvl1"
+                },
+                "dwellingUpLvl2": {
+                    "description": "The Upg. Wolf Den allows you to recruit Dire Wolves.",
+                    "name": "Upg. Wolf Den",
+                    "cost": {
+                        "gold": 1500,
+                        "wood": 2,
+                        "ore": 2
+                    },
+                    "upgrades": "dwellingLvl2"
+                },
+                "dwellingUpLvl3": {
+                    "description": "The Upg. Tiger Den allows you to recruit White Tigers.",
+                    "name": "Upg. Tiger Den",
+                    "cost": {
+                        "gold": 1000,
+                        "ore": 5,
+                        "wood": 5
+                    },
+                    "requires": [
+                        "dwellingUpLvl2"
+                    ],
+                    "upgrades": "dwellingLvl3"
+                },
+                "dwellingUpLvl4": {
+                    "description": "The Upg. Conservatory allows you to recruit Venom Waspworts.",
+                    "name": "Upg. Conservatory",
+                    "cost": {
+                        "gold": 2000,
+                        "ore": 5,
+                        "crystal": 5,
+                        "mercury": 5
+                    },
+                    "upgrades": "dwellingLvl4"
+                },
+                "dwellingUpLvl5": {
+                    "description": "The Upg. Mantis Nest allows you to recruit Golden Mantises.",
+                    "name": "Upg. Mantis Nest",
+                    "cost": {
+                        "gold": 2500,
+                        "wood": 15,
+                        "gems": 5
+                    },
+                    "upgrades": "dwellingLvl5"
+                },
+                "dwellingUpLvl6": {
+                    "description": "The Upg. Altar of Forest allows you to recruit Greater Druids.",
+                    "name": "Upg. Altar of Forest",
+                    "cost": {
+                        "gold": 3000,
+                        "ore": 5,
+                        "sulfur": 3,
+                        "crystal": 3,
+                        "gems": 3
+                    },
+                    "upgrades": "dwellingLvl6"
+                },
+                "dwellingUpLvl7": {
+                    "description": "The Upg. Golden Loft allows you to recruit Sprite Dragons.",
+                    "name": "Upg. Golden Loft",
+                    "cost": {
+                        "gold": 15000,
+                        "wood": 5,
+                        "ore": 5,
+                        "gems": 20
+                    },
+                    "requires": [
+                        "mageGuild2"
+                    ],
+                    "upgrades": "dwellingLvl7"
+                }
+            },
+            "buildingsIcons": "preserve/town-hall.def",
+            "creatures": [
+                [
+                    "halflings",
+                    "hobbit"
+                ],
+                [
+                    "treelurker",
+                    "caveleaper"
+                ],
+                [
+                    "magiceye",
+                    "misfortuneeye"
+                ],
+                [
+                    "foxdruid",
+                    "highdruid"
+                ],
+                [
+                    "hippogryph",
+                    "grimhippo"
+                ],
+                [
+                    "fairybear",
+                    "mysticalbear"
+                ],
+                [
+                    "treant",
+                    "ancienttreant"
+                ]
+            ],
+            "guildBackground": "TPMAGE.bmp",
+            "guildSpells": {
+                "bless": 2,
+                "bloodlust": 5,
+                "cure": 4,
+                "curse": 3,
+                "dispel": 10,
+                "haste": 10,
+                "magicArrow": 25,
+                "protectAir": 5,
+                "protectFire": 3,
+                "shield": 5,
+                "slow": 15,
+                "stoneSkin": 2,
+                "summonBoat": 5,
+                "viewAir": 3,
+                "viewEarth": 3,
+                "disguise": 2,
+                "disruptingRay": 8,
+                "fireWall": 3,
+                "fortune": 10,
+                "iceBolt": 10,
+                "lightningBolt": 35,
+                "precision": 6,
+                "quicksand": 4,
+                "removeObstacle": 6,
+                "scuttleBoat": 4,
+                "visions": 2,
+                "weakness": 10,
+                "airShield": 2,
+                "antiMagic": 20,
+                "earthquake": 30,
+                "fireball": 2,
+                "forceField": 4,
+                "forgetfulness": 8,
+                "frostRing": 10,
+                "hypnotize": 2,
+                "landMine": 4,
+                "mirth": 2,
+                "misfortune": 4,
+                "protectEarth": 8,
+                "protectWater": 2,
+                "teleport": 2,
+                "berserk": 5,
+                "chainLightning": 10,
+                "clone": 5,
+                "counterstrike": 5,
+                "fireShield": 5,
+                "frenzy": 5,
+                "inferno": 5,
+                "meteorShower": 5,
+                "prayer": 5,
+                "resurrection": 5,
+                "slayer": 5,
+                "sorrow": 5,
+                "townPortal": 15,
+                "waterWalk": 5,
+                "airElemental": 4,
+                "dimensionDoor": 15,
+                "earthElemental": 10,
+                "fireElemental": 10,
+                "fly": 15,
+                "implosion": 15,
+                "magicMirror": 15,
+                "sacrifice": 11,
+                "waterElemental": 5
+            },
+            "guildWindow": "preserve/town-screen/mage-guild.png",
+            "hallBackground": "TPTHBKFR",
+            "horde": [
+                0,
+                -1
+            ],
+            "moatAbility": "preserveMoat",
+            "icons": {
+                "village": {
+                    "normal": {
+                        "small": "preserve/icons/hall-small.png",
+                        "large": "preserve/icons/hall-big.png"
+                    },
+                    "built": {
+                        "small": "preserve/icons/hall-builded-small.png",
+                        "large": "preserve/icons/hall-builded-big.png"
+                    }
+                },
+                "fort": {
+                    "normal": {
+                        "small": "preserve/icons/fort-small.png",
+                        "large": "preserve/icons/fort-big.png"
+                    },
+                    "built": {
+                        "small": "preserve/icons/fort-builded-small.png",
+                        "large": "preserve/icons/fort-builded-big.png"
+                    }
+                }
+            },
+            "mapObject": {
+                "filters": {
+                    "castle": [
+                        "allOf",
+                        [
+                            "castle"
+                        ],
+                        [
+                            "noneOf",
+                            [
+                                "capitol"
+                            ]
+                        ]
+                    ],
+                    "citadel": [
+                        "allOf",
+                        [
+                            "citadel"
+                        ],
+                        [
+                            "noneOf",
+                            [
+                                "castle"
+                            ]
+                        ]
+                    ],
+                    "fort": [
+                        "allOf",
+                        [
+                            "fort"
+                        ],
+                        [
+                            "noneOf",
+                            [
+                                "citadel"
+                            ]
+                        ]
+                    ]
+                },
+                "templates": {
+                    "capitol": {
+                        "animation": "preserve/map/capitol.def"
+                    },
+                    "castle": {
+                        "animation": "preserve/map/castle.def"
+                    },
+                    "citadel": {
+                        "animation": "preserve/map/citadel.def"
+                    },
+                    "fort": {
+                        "animation": "preserve/map/fort.def"
+                    },
+                    "village": {
+                        "animation": "preserve/map/village.def"
+                    }
+                }
+            },
+            "mageGuild": 5,
+            "musicTheme": [
+                "music/factions/PreserveTown"
+            ],
+            "names": [
+                "Forbes",
+                "Braddon",
+                "Waratarra",
+                "Limpid Springs",
+                "Lyneham",
+                "Northholden",
+                "Albion",
+                "Haig Hills",
+                "Thousand Oaks",
+                "Alice Creek",
+                "Northfields",
+                "Scarfields",
+                "Ellen Park",
+                "Glenhaven",
+                "Astrondale",
+                "Crystal Cliff"
+            ],
+            "primaryResource": "gems",
+            "siege": {
+                "shooter": "fairybear",
+                "imagePrefix": "preserve/siege/SGPR",
+                "towerIconSmall": "preserve/icons/towerSmall",
+                "towerIconLarge": "preserve/icons/towerLarge",
+                "gate": {
+                    "arch": {
+                        "x": 460,
+                        "y": 220
+                    },
+                    "gate": {
+                        "x": 403,
+                        "y": 271
+                    }
+                },
+                "moat": {
+                    "bank": {
+                        "x": 410,
+                        "y": 77
+                    },
+                    "moat": {
+                        "x": 410,
+                        "y": 77
+                    }
+                },
+                "static": {
+                    "background": {
+                        "x": 608,
+                        "y": 46
+                    },
+                    "bottom": {
+                        "x": 510,
+                        "y": 334
+                    },
+                    "top": {
+                        "x": 492,
+                        "y": 83
+                    }
+                },
+                "towers": {
+                    "bottom": {
+                        "battlement": {
+                            "x": 594,
+                            "y": 511
+                        },
+                        "creature": {
+                            "x": 371,
+                            "y": 297
+                        },
+                        "tower": {
+                            "x": 594,
+                            "y": 511
+                        }
+                    },
+                    "keep": {
+                        "battlement": {
+                            "x": 736,
+                            "y": 159
+                        },
+                        "creature": {
+                            "x": 539,
+                            "y": -10
+                        },
+                        "tower": {
+                            "x": 736,
+                            "y": 159
+                        }
+                    },
+                    "top": {
+                        "battlement": {
+                            "x": 566,
+                            "y": 31
+                        },
+                        "creature": {
+                            "x": 341,
+                            "y": -181
+                        },
+                        "tower": {
+                            "x": 565,
+                            "y": 31
+                        }
+                    }
+                },
+                "walls": {
+                    "bottom": {
+                        "x": 549,
+                        "y": 451
+                    },
+                    "bottomMid": {
+                        "x": 469,
+                        "y": 309
+                    },
+                    "upper": {
+                        "x": 530,
+                        "y": 57
+                    },
+                    "upperMid": {
+                        "x": 469,
+                        "y": 186
+                    }
+                }
+            },
+            "structures": {
+                "animatedWater": {
+                    "animation": "preserve/town-screen/buildings/TBPREXT6",
+                    "x": 0,
+                    "y": 0,
+                    "z": 1
+                },
+                "animatedWater2": {
+                    "animation": "preserve/town-screen/buildings/TBPREXT5",
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "mageGuild1": {
+                    "animation": "preserve/town-screen/buildings/TBPRmage",
+                    "area": "preserve/town-screen/buildings-area/TZPRmage",
+                    "border": "preserve/town-screen/buildings-border/TOPRmage",
+                    "x": 0,
+                    "y": 0,
+                    "z": -1
+                },
+                "mageGuild2": {
+                    "animation": "preserve/town-screen/buildings/TBPRmag2",
+                    "area": "preserve/town-screen/buildings-area/TZPRmag2",
+                    "border": "preserve/town-screen/buildings-border/TOPRmag2",
+                    "x": 0,
+                    "y": 0,
+                    "z": -1
+                },
+                "mageGuild3": {
+                    "animation": "preserve/town-screen/buildings/TBPRmag3",
+                    "area": "preserve/town-screen/buildings-area/TZPRmag3",
+                    "border": "preserve/town-screen/buildings-border/TOPRmag3",
+                    "x": 0,
+                    "y": 0,
+                    "z": -1
+                },
+                "mageGuild4": {
+                    "animation": "preserve/town-screen/buildings/TBPRmag4",
+                    "area": "preserve/town-screen/buildings-area/TZPRmag4",
+                    "border": "preserve/town-screen/buildings-border/TOPRmag4",
+                    "x": 0,
+                    "y": 0,
+                    "z": -1
+                },
+                "mageGuild5": {
+                    "animation": "preserve/town-screen/buildings/TBPRmag5",
+                    "area": "preserve/town-screen/buildings-area/TZPRmag5",
+                    "border": "preserve/town-screen/buildings-border/TOPRmag5",
+                    "x": 0,
+                    "y": 0,
+                    "z": -1
+                },
+                "tavern": {
+                    "animation": "preserve/town-screen/buildings/TBPRTVRN",
+                    "area": "preserve/town-screen/buildings-area/TZPRTVRN",
+                    "border": "preserve/town-screen/buildings-border/TOPRTVRN",
+                    "x": 0,
+                    "y": 0,
+                    "z": 2
+                },
+                "dock": {
+                    "animation": "preserve/town-screen/buildings/TBPRdock",
+                    "area": "preserve/town-screen/buildings-area/TZPRdock",
+                    "border": "preserve/town-screen/buildings-border/TOPRdock",
+                    "x": 0,
+                    "y": 0,
+                    "z": 3
+                },
+                "fort": {
+                    "animation": "preserve/town-screen/buildings/TBPRCSTL",
+                    "area": "preserve/town-screen/buildings-area/TZPRCSTL",
+                    "border": "preserve/town-screen/buildings-border/TOPRCSTL",
+                    "x": 0,
+                    "y": 0
+                },
+                "citadel": {
+                    "animation": "preserve/town-screen/buildings/TBPRCAS2",
+                    "area": "preserve/town-screen/buildings-area/TZPRCAS2",
+                    "border": "preserve/town-screen/buildings-border/TOPRCAS2",
+                    "x": 0,
+                    "y": 0
+                },
+                "castle": {
+                    "animation": "preserve/town-screen/buildings/TBPRCAS3",
+                    "area": "preserve/town-screen/buildings-area/TZPRCAS3",
+                    "border": "preserve/town-screen/buildings-border/TOPRCAS3",
+                    "x": 0,
+                    "y": 0
+                },
+                "villageHall": {
+                    "animation": "preserve/town-screen/buildings/TBPRhall",
+                    "area": "preserve/town-screen/buildings-area/TZPRhall",
+                    "border": "preserve/town-screen/buildings-border/TOPRhall",
+                    "x": 0,
+                    "y": 0
+                },
+                "townHall": {
+                    "animation": "preserve/town-screen/buildings/TBPRhal2",
+                    "area": "preserve/town-screen/buildings-area/TZPRhal2",
+                    "border": "preserve/town-screen/buildings-border/TOPRhal2",
+                    "x": 0,
+                    "y": 0
+                },
+                "cityHall": {
+                    "animation": "preserve/town-screen/buildings/TBPRhal3",
+                    "area": "preserve/town-screen/buildings-area/TZPRhal3",
+                    "border": "preserve/town-screen/buildings-border/TOPRhal3",
+                    "x": 0,
+                    "y": 0
+                },
+                "capitol": {
+                    "animation": "preserve/town-screen/buildings/TBPRhal4",
+                    "area": "preserve/town-screen/buildings-area/TZPRhal4",
+                    "border": "preserve/town-screen/buildings-border/TOPRhal4",
+                    "x": 0,
+                    "y": 0
+                },
+                "marketplace": {
+                    "animation": "preserve/town-screen/buildings/TBPRmark",
+                    "area": "preserve/town-screen/buildings-area/TZPRmark",
+                    "border": "preserve/town-screen/buildings-border/TOPRmark",
+                    "x": 0,
+                    "y": 0,
+                    "z": 2
+                },
+                "resourceSilo": {
+                    "animation": "preserve/town-screen/buildings/TBPRsilo",
+                    "area": "preserve/town-screen/buildings-area/TZPRsilo",
+                    "border": "preserve/town-screen/buildings-border/TOPRsilo",
+                    "x": 0,
+                    "y": 0,
+                    "z": 3
+                },
+                "blacksmith": {
+                    "animation": "preserve/town-screen/buildings/TBPRBLAK",
+                    "area": "preserve/town-screen/buildings-area/TZPRBLAK",
+                    "border": "preserve/town-screen/buildings-border/TOPRBLAK",
+                    "x": 0,
+                    "y": 0
+                },
+                "horde1": {
+                    "animation": "preserve/town-screen/buildings/TBPRHRD1",
+                    "area": "preserve/town-screen/buildings-area/TZPRHRD1",
+                    "border": "preserve/town-screen/buildings-border/TOPRHRD1",
+                    "x": 0,
+                    "y": 0,
+                    "z": 2,
+                    "hidden": true
+                },
+                "horde1Upgr": {
+                    "animation": "preserve/town-screen/buildings/TBPRHRD2",
+                    "area": "preserve/town-screen/buildings-area/TZPRHRD2",
+                    "border": "preserve/town-screen/buildings-border/TOPRHRD2",
+                    "x": 0,
+                    "y": 0,
+                    "z": 2,
+                    "hidden": true
+                },
+                "boat": {
+                    "animation": "preserve/town-screen/buildings/TBPRship",
+                    "area": "preserve/town-screen/buildings-area/TZPRship",
+                    "border": "preserve/town-screen/buildings-border/TOPRship",
+                    "x": 0,
+                    "y": 0,
+                    "z": 4
+                },
+                "special1": {
+                    "animation": "preserve/town-screen/buildings/TBPRSPEC",
+                    "area": "preserve/town-screen/buildings-area/TZPRSPEC",
+                    "border": "preserve/town-screen/buildings-border/TOPRSPEC",
+                    "x": 0,
+                    "y": 0,
+                    "z": -1
+                },
+                "special2": {
+                    "animation": "preserve/town-screen/buildings/TBPRSpe2",
+                    "area": "preserve/town-screen/buildings-area/TZPRSpe2",
+                    "border": "preserve/town-screen/buildings-border/TOPRSpe2",
+                    "x": 0,
+                    "y": 0,
+                    "z": -1
+                },
+                "grail": {
+                    "animation": "preserve/town-screen/buildings/TBPRHoly",
+                    "area": "preserve/town-screen/buildings-area/TZPRHoly",
+                    "border": "preserve/town-screen/buildings-border/TOPRHoly",
+                    "x": 0,
+                    "y": 0
+                },
+                "dwellingLvl1": {
+                    "animation": "preserve/town-screen/buildings/TBPRdw_0",
+                    "area": "preserve/town-screen/buildings-area/TZPRdw_0",
+                    "border": "preserve/town-screen/buildings-border/TOPRdw_0",
+                    "x": 0,
+                    "y": 0
+                },
+                "dwellingLvl2": {
+                    "animation": "preserve/town-screen/buildings/TBPRdw_1",
+                    "area": "preserve/town-screen/buildings-area/TZPRdw_1",
+                    "border": "preserve/town-screen/buildings-border/TOPRdw_1",
+                    "x": 0,
+                    "y": 0
+                },
+                "dwellingLvl3": {
+                    "animation": "preserve/town-screen/buildings/TBPRdw_2",
+                    "area": "preserve/town-screen/buildings-area/TZPRdw_2",
+                    "border": "preserve/town-screen/buildings-border/TOPRdw_2",
+                    "x": 0,
+                    "y": 0
+                },
+                "dwellingLvl4": {
+                    "animation": "preserve/town-screen/buildings/TBPRdw_3",
+                    "area": "preserve/town-screen/buildings-area/TZPRdw_3",
+                    "border": "preserve/town-screen/buildings-border/TOPRdw_3",
+                    "x": 0,
+                    "y": 0,
+                    "z": 4
+                },
+                "dwellingLvl5": {
+                    "animation": "preserve/town-screen/buildings/TBPRdw_4",
+                    "area": "preserve/town-screen/buildings-area/TZPRdw_4",
+                    "border": "preserve/town-screen/buildings-border/TOPRdw_4",
+                    "x": 0,
+                    "y": 0
+                },
+                "dwellingLvl6": {
+                    "animation": "preserve/town-screen/buildings/TBPRdw_5",
+                    "area": "preserve/town-screen/buildings-area/TZPRdw_5",
+                    "border": "preserve/town-screen/buildings-border/TOPRdw_5",
+                    "x": 0,
+                    "y": 0
+                },
+                "dwellingLvl7": {
+                    "animation": "preserve/town-screen/buildings/TBPRdw_6",
+                    "area": "preserve/town-screen/buildings-area/TZPRdw_6",
+                    "border": "preserve/town-screen/buildings-border/TOPRdw_6",
+                    "x": 0,
+                    "y": 0
+                },
+                "dwellingUpLvl1": {
+                    "animation": "preserve/town-screen/buildings/TBPRup_0",
+                    "area": "preserve/town-screen/buildings-area/TZPRup_0",
+                    "border": "preserve/town-screen/buildings-border/TOPRup_0",
+                    "x": 0,
+                    "y": 0
+                },
+                "dwellingUpLvl2": {
+                    "animation": "preserve/town-screen/buildings/TBPRup_1",
+                    "area": "preserve/town-screen/buildings-area/TZPRup_1",
+                    "border": "preserve/town-screen/buildings-border/TOPRup_1",
+                    "x": 86,
+                    "y": 116
+                },
+                "dwellingUpLvl3": {
+                    "animation": "preserve/town-screen/buildings/TBPRup_2",
+                    "area": "preserve/town-screen/buildings-area/TZPRup_2",
+                    "border": "preserve/town-screen/buildings-border/TOPRup_2",
+                    "x": 0,
+                    "y": 0
+                },
+                "dwellingUpLvl4": {
+                    "animation": "preserve/town-screen/buildings/TBPRup_3",
+                    "area": "preserve/town-screen/buildings-area/TZPRup_3",
+                    "border": "preserve/town-screen/buildings-border/TOPRup_3",
+                    "x": 0,
+                    "y": 0,
+                    "z": 4
+                },
+                "dwellingUpLvl5": {
+                    "animation": "preserve/town-screen/buildings/TBPRup_4",
+                    "area": "preserve/town-screen/buildings-area/TZPRup_4",
+                    "border": "preserve/town-screen/buildings-border/TOPRup_4",
+                    "x": 0,
+                    "y": 0
+                },
+                "dwellingUpLvl6": {
+                    "animation": "preserve/town-screen/buildings/TBPRup_5",
+                    "area": "preserve/town-screen/buildings-area/TZPRup_5",
+                    "border": "preserve/town-screen/buildings-border/TOPRup_5",
+                    "x": 0,
+                    "y": 0
+                },
+                "dwellingUpLvl7": {
+                    "animation": "preserve/town-screen/buildings/TBPRup_6",
+                    "area": "preserve/town-screen/buildings-area/TZPRup_6",
+                    "border": "preserve/town-screen/buildings-border/TOPRup_6",
+                    "x": 0,
+                    "y": 0
+                }
+            },
+            "tavernVideo": "TAVERN.BIK",
+            "townBackground": "preserve/town-screen/background.png",
+            "hallSlots": [
+                [
+                    [
+                        "villageHall",
+                        "townHall",
+                        "cityHall",
+                        "capitol"
+                    ],
+                    [
+                        "fort",
+                        "citadel",
+                        "castle"
+                    ],
+                    [
+                        "tavern"
+                    ],
+                    [
+                        "blacksmith"
+                    ]
+                ],
+                [
+                    [
+                        "marketplace",
+                        "resourceSilo"
+                    ],
+                    [
+                        "mageGuild1",
+                        "mageGuild2",
+                        "mageGuild3",
+                        "mageGuild4",
+                        "mageGuild5"
+                    ],
+                    [
+                        "dock"
+                    ]
+                ],
+                [
+                    [
+                        "special1"
+                    ],
+                    [
+                        "special2"
+                    ],
+                    [
+                        "horde1",
+                        "horde1Upgr"
+                    ]
+                ],
+                [
+                    [
+                        "dwellingLvl1",
+                        "dwellingUpLvl1"
+                    ],
+                    [
+                        "dwellingLvl2",
+                        "dwellingUpLvl2"
+                    ],
+                    [
+                        "dwellingLvl3",
+                        "dwellingUpLvl3"
+                    ],
+                    [
+                        "dwellingLvl4",
+                        "dwellingUpLvl4"
+                    ]
+                ],
+                [
+                    [
+                        "dwellingLvl5",
+                        "dwellingUpLvl5"
+                    ],
+                    [
+                        "dwellingLvl6",
+                        "dwellingUpLvl6"
+                    ],
+                    [
+                        "dwellingLvl7",
+                        "dwellingUpLvl7"
+                    ]
+                ]
+            ]
+        }
+    }
+}

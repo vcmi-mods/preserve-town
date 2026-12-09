@@ -1,0 +1,111 @@
+{
+  "preserve-town.classic:c_hanna": {
+    "images": {
+      "large": "earlyAssets/preserve/heroes/hanna/HPL002GN.png",
+      "small": "earlyAssets/preserve/heroes/hanna/HPS002GN.png"
+    }
+  },
+  "preserve-town.classic:i_anastasia": {
+    "images": {
+      "large": "earlyAssets/preserve/heroes/anastasia/HPL000BR.png",
+      "small": "earlyAssets/preserve/heroes/anastasia/HPS000BR.png"
+    }
+  },
+  "preserve-town.classic:d_terence": {
+    "images": {
+      "large": "earlyAssets/preserve/heroes/terence/HPL003GN.png",
+      "small": "earlyAssets/preserve/heroes/terence/HPS003GN.png"
+    }
+  },
+  "preserve-town.classic:j_pamela": {
+    "images": {
+      "large": "earlyAssets/preserve/heroes/pamela/HPL001BR.png",
+      "small": "earlyAssets/preserve/heroes/pamela/HPS001BR.png"
+    }
+  },
+  "preserve-town.classic:o_karen": {
+    "images": {
+      "large": "earlyAssets/preserve/heroes/karen/HPL006BR.png",
+      "small": "earlyAssets/preserve/heroes/karen/HPS006BR.png"
+    }
+  },
+  "preserve-town.classic:m_wildhayen": {
+    "images": {
+      "large": "earlyAssets/preserve/heroes/wildhayen/HPL004BR.png",
+      "small": "earlyAssets/preserve/heroes/wildhayen/HPS004BR.png"
+    }
+  },
+  "preserve-town.classic:g_agnes": {
+    "images": {
+      "large": "earlyAssets/preserve/heroes/agnes/HPL006GN.png",
+      "small": "earlyAssets/preserve/heroes/agnes/HPS006GN.png"
+    }
+  },
+  "preserve-town.classic:l_ken": {
+    "images": {
+      "large": "earlyAssets/preserve/heroes/ken/HPL003BR.png",
+      "small": "earlyAssets/preserve/heroes/ken/HPS003BR.png"
+    }
+  },
+  "preserve-town.classic:f_ceretus": {
+    "images": {
+      "large": "earlyAssets/preserve/heroes/ceretus/HPL005GN.png",
+      "small": "earlyAssets/preserve/heroes/ceretus/HPS005GN.png"
+    }
+  },
+  "preserve-town.classic:e_niclas": {
+    "images": {
+      "large": "earlyAssets/preserve/heroes/niclas/HPL004GN.png",
+      "small": "earlyAssets/preserve/heroes/niclas/HPS004GN.png"
+    }
+  },
+  "preserve-town.classic:s_Agrenal": {
+    "images": {
+      "large": "earlyAssets/preserve/heroes/s_agrenal/HPL009BR.png",
+      "small": "earlyAssets/preserve/heroes/s_agrenal/HPS009BR.png"
+    }
+  },
+  "preserve-town.classic:a_kulkin": {
+    "images": {
+      "large": "earlyAssets/preserve/heroes/kulkin/HPL000GN.png",
+      "small": "earlyAssets/preserve/heroes/kulkin/HPS000GN.png"
+    },
+    "texts": {
+      "specialty": {
+        "name": "Halflings",
+        "description": "Halflings and Hobbits: +1 Speed, and +5% to base Attack and Defense for each complete group of 1 hero level.",
+        "tooltip": "Bonus: Halflings"
+      }
+    }
+  },
+  "preserve-town.classic:p_renata": {
+    "images": {
+      "large": "earlyAssets/preserve/heroes/renata/HPL007BR.png",
+      "small": "earlyAssets/preserve/heroes/renata/HPS007BR.png"
+    }
+  },
+  "preserve-town.classic:n_belinda": {
+    "images": {
+      "large": "earlyAssets/preserve/heroes/belinda/HPL005BR.png",
+      "small": "earlyAssets/preserve/heroes/belinda/HPS005BR.png"
+    }
+  },
+  "preserve-town.classic:k_polly": {
+    "images": {
+      "large": "earlyAssets/preserve/heroes/polly/HPL002BR.png",
+      "small": "earlyAssets/preserve/heroes/polly/HPS002BR.png"
+    }
+  },
+  "preserve-town.classic:h_lorenzo": {
+    "images": {
+      "large": "earlyAssets/preserve/heroes/lorenzo/HPL007GN.png",
+      "small": "earlyAssets/preserve/heroes/lorenzo/HPS007GN.png"
+    }
+  },
+  "preserve-town.classic:b_julian": {
+    "images": {
+      "large": "earlyAssets/preserve/heroes/julian/HPL001GN.png",
+      "small": "earlyAssets/preserve/heroes/julian/HPS001GN.png"
+    }
+  }
+}

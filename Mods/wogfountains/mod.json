@@ -1,0 +1,22 @@
+{
+  "name": "WoG Potion Fountains Compatibility - Modern",
+  "description": "Combines Modern Preserve druid rewards at Fountain of Fortune with WoG Hydromel Potion rewards. Enable when both required submods are active.",
+  "author": "Preserve Legacies QA",
+  "version": "1.0.0",
+  "modType": "Compatibility",
+  "compatibility": {
+    "min": "1.8.0"
+  },
+  "keepDisabled": true,
+  "depends": [
+    "preserve-town.modern",
+    "wake-of-gods.mapobjects.potionfountains"
+  ],
+  "objects": [
+    "config/fountain.json"
+  ],
+  "polish": {
+    "name": "Kompatybilność Modern – Fontanny mikstur WoG",
+    "description": "Łączy nagrody leśnych druidów z miksturą Hydromel przy Fontannie Szczęścia. Włącz, gdy oba wymagane submody są aktywne."
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "preserve-town.classic:preserve": {
+    "town": {
+      "townBackground": "earlyAssets/preserve/town-screen/background.png",
+      "musicTheme": [
+        "music/earlyAssets/factions/PreserveTown"
+      ],
+      "structures": {
+        "dwellingUpLvl2": {
+          "animation": "earlyAssets/preserve/town-screen/buildings/TBPRup_1",
+          "area": "earlyAssets/preserve/town-screen/buildings-area/TZPRup_1",
+          "border": "earlyAssets/preserve/town-screen/buildings-border/TOPRup_1",
+          "x": 0,
+          "y": 0
+        }
+      },
+      "buildings": {
+        "dwellingLvl1": {
+          "description": "The Thatched Hut allows you to recruit Halflings."
+        },
+        "dwellingUpLvl1": {
+          "description": "The Upg. Thatched Hut allows you to recruit Hobbits."
+        },
+        "horde1": {
+          "description": "The Fortune Circle will increase Halfling production by 8 per week."
+        },
+        "horde1Upgr": {
+          "description": "The Fortune Circle will increase Hobbit production by 8 per week."
+        }
+      }
+    }
+  }
+}

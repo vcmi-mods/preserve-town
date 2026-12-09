@@ -1,0 +1,55 @@
+{
+    "j_pamela": {
+        "class": "bard",
+        "female": true,
+        "texts": {
+            "name": "Pamela",
+            "biography": "Pamela used to be the sorceress apprentice with her partner in Enroth. After the war of Ironfist, she left her hometown and become an adventurer in this land.",
+            "specialty": {
+                "description": "Casts Ice Bolt with increased effect, based on hero level compared to the level of the target unit (the bonus is greater when used on weaker units.)",
+                "tooltip": "Bonus: spell",
+                "name": "Ice Bolt"
+            }
+        },
+        "images": {
+            "specialtySmall": "preserve/heroes/pamela/UN32T189.png",
+            "specialtyLarge": "preserve/heroes/pamela/UN44T189.png",
+            "large": "preserve/heroes/pamela/HPL001BR.png",
+            "small": "preserve/heroes/pamela/HPS001BR.png"
+        },
+        "spellbook": [
+            "iceBolt"
+        ],
+        "army": [
+            {
+                "creature": "halflings",
+                "max": 30,
+                "min": 20
+            },
+            {
+                "creature": "treelurker",
+                "max": 8,
+                "min": 5
+            },
+            {
+                "creature": "magiceye",
+                "max": 5,
+                "min": 3
+            }
+        ],
+        "skills": [
+            {
+                "level": "basic",
+                "skill": "wisdom"
+            },
+            {
+                "level": "basic",
+                "skill": "waterMagic"
+            }
+        ],
+        "specialty": {
+            "spellScalingPercentage": "iceBolt",
+            "spellScalingVal": 5
+        }
+    }
+}

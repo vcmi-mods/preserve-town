@@ -1,0 +1,189 @@
+{
+  "mysticalbear": {
+    "description": "Greater Druids link the creatures of the forest through Symbiosis: Dire Wolves gain an extra attack and White Tigers gain 20% Scout. The non-stacking benefits last through the battle even if the druids fall. Swan Pond can also grant Forest Power.",
+    "name": {
+      "plural": "Greater Druids",
+      "singular": "Greater Druid"
+    },
+    "advMapAmount": {
+      "max": 10,
+      "min": 5
+    },
+    "faction": "preserve",
+    "aiValue": 2270,
+    "attack": 16,
+    "cost": {
+      "gold": 1100
+    },
+    "damage": {
+      "max": 20,
+      "min": 16
+    },
+    "defense": 16,
+    "fightValue": 2013,
+    "graphics": {
+      "animation": "preserve/battle/creatures/C6MBea.def",
+      "map": "preserve/map/creatures/AVWC174.def",
+      "iconSmall": "preserve/iconsSmall/creatures/CPRS174P.png",
+      "iconLarge": "preserve/iconsBig/creatures/CPrL174P.png",
+      "timeBetweenFidgets": 1,
+      "animationTime": {
+        "walk": 1.5,
+        "attack": 1,
+        "idle": 10
+      },
+      "missile": {
+        "projectile": "CPRZEAX.DEF",
+        "attackClimaxFrame": 7,
+        "offset": {
+          "upperX": 38,
+          "upperY": -65,
+          "middleX": 36,
+          "middleY": -59,
+          "lowerX": 21,
+          "lowerY": -50
+        },
+        "frameAngles": [
+          90,
+          72,
+          45,
+          27,
+          0,
+          -27,
+          -45,
+          -72,
+          -90,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "growth": 2,
+    "shots": 12,
+    "hitPoints": 60,
+    "level": 6,
+    "sound": {
+      "attack": "CHYDDFND",
+      "defend": "TELEIN",
+      "killed": "GENIDFND",
+      "move": "preserve/S173MOVE.wav",
+      "shoot": "CHYDDFND",
+      "wince": "preserve/S173WNCE.wav"
+    },
+    "speed": 8,
+    "abilities": {
+      "canShoot": {
+        "type": "SHOOTER"
+      },
+      "noMeleePenalty": {
+        "type": "NO_MELEE_PENALTY"
+      },
+      "throwingStorm": {
+        "type": "SPELL_LIKE_ATTACK",
+        "subtype": "leshyBolt"
+      },
+      "wolfbonus": {
+        "propagator": "HERO",
+        "type": "ADDITIONAL_ATTACK",
+        "val": 1,
+        "limiters": [
+          {
+            "type": "CREATURE_TYPE_LIMITER",
+            "creature": "caveleaper",
+            "includeUpgrades": false
+          }
+        ],
+        "description": "Symbiosis: Dire Wolves gain 1 additional attack for the battle, even if the Greater Druids perish. Does not stack."
+      },
+      "tigerBonus": {
+        "propagator": "HERO",
+        "type": "SPELL_AFTER_ATTACK",
+        "subtype": "scout",
+        "val": 20,
+        "limiters": [
+          {
+            "type": "CREATURE_TYPE_LIMITER",
+            "creature": "misfortuneeye",
+            "includeUpgrades": false
+          }
+        ],
+        "description": "Symbiosis: White Tigers have a 20% chance to cast Scout after attacking, even if the Greater Druids perish. Does not stack."
+      }
+    },
+    "stackExperience": [
+      {
+        "bonus": {
+          "subtype": "attack",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "bonus": {
+          "subtype": "defence",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [
+          1,
+          2,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "bonus": {
+          "subtype": "creatureDamageMax",
+          "type": "CREATURE_DAMAGE"
+        },
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          8,
+          9
+        ]
+      },
+      {
+        "bonus": {
+          "subtype": "creatureDamageMin",
+          "type": "CREATURE_DAMAGE"
+        },
+        "values": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
+    ]
+  }
+}
