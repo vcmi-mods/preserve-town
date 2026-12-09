@@ -1,3 +1,17 @@
+# Preserve Legacies
+
+Choose one town generation:
+
+- **Modern Preserve** - enabled by default.
+- **Classic Preserve** - restored historical town.
+- **Early Assets** - optional historical graphics and creatures for Classic.
+
+Optional HotA and WoG compatibility submods are available.
+
+Requires VCMI 1.8 or newer. Compatibility with older saved games is not guaranteed.
+
+## Modern Preserve
+
 Enter the deep forests with **Preserve**, a woodland town inspired by the legend of *The Lord of the Rings*. Its people live alongside elves and forest creatures, defending their realm through patience, magic, and the strength of the wild.
 
 Preserve armies grow from humble **Gnomes** and **Wolves** into **Tigers**, plant-like **Waspworts**, and swift **Mantises**. **Forest Druids** and their greater kin lend the town its magic, while **Forest Dragons** and **Sprite Dragons** command the highest tier of the army. The town also fields special creatures such as **Ravens**, **Sun Birds**, and Preserve Fairies.
