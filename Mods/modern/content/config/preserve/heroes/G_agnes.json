@@ -1,48 +1,48 @@
 {
-  "g_agnes": {
-    "class": "guardian",
-    "female": false,
-    "texts": {
-      "name": "Callum",
-      "biography": "When he was a child, Callum found he had the talent in scouting. However, while he joined the army, he was despised by his commander in Avlee. Now he joined the new army in Turraria and started a new life.",
-      "specialty": {
-        "description": "Receives a 10% per level bonus to Scouting skill percentage.",
-        "tooltip": "Bonus: secondary skill",
-        "name": "Scouting"
-      }
-    },
-    "images": {
-      "specialtySmall": "preserve/heroes/agnes/UN32T186.png",
-      "specialtyLarge": "preserve/heroes/agnes/UN44T186.png",
-      "large": "preserve/heroes/agnes/HPL006GN.png",
-      "small": "preserve/heroes/agnes/HPS006GN.png"
-    },
-    "army": [
-      {
-        "creature": "halflings",
-        "max": 30,
-        "min": 20
-      },
-      {
-        "creature": "treelurker",
-        "max": 8,
-        "min": 5
-      },
-      {
-        "creature": "magiceye",
-        "max": 5,
-        "min": 3
-      }
-    ],
-    "skills": [
-      {
-        "level": "advanced",
-        "skill": "scouting"
-      }
-    ],
-    "specialty": {
-      "secondary": "scouting",
-      "stepSize": 10
-    }
-  }
+	"g_agnes" : {
+		"class" : "guardian",
+		"female" : false,
+		"texts" : {
+			"name" : "Callum",
+			"biography" : "When he was a child, Callum found he had the talent in scouting. However, while he joined the army, he was despised by his commander in Avlee. Now he joined the new army in Turraria and started a new life.",
+			"specialty" : {
+				"description" : "Receives a 10% per level bonus to Scouting skill percentage.",
+				"tooltip" : "Bonus: secondary skill",
+				"name" : "Scouting"
+			}
+		},
+		"images" : {
+			"specialtySmall" : "preserve/heroes/agnes/UN32T186.png",
+			"specialtyLarge" : "preserve/heroes/agnes/UN44T186.png",
+			"large" : "preserve/heroes/agnes/HPL006GN.png",
+			"small" : "preserve/heroes/agnes/HPS006GN.png"
+		},
+		"army" : [
+			{
+				"creature" : "halflings",
+				"max" : 30,
+				"min" : 20
+			},
+			{
+				"creature" : "treelurker",
+				"max" : 8,
+				"min" : 5
+			},
+			{
+				"creature" : "magiceye",
+				"max" : 5,
+				"min" : 3
+			}
+		],
+		"skills" : [
+			{
+				"level" : "advanced",
+				"skill" : "scouting"
+			}
+		],
+		"specialty" : {
+			"secondary" : "scouting",
+			"stepSize" : 10
+		}
+	}
 }

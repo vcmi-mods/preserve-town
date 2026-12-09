@@ -1,103 +1,144 @@
 {
-    "treelurker":
-    {
-        "description": "Tree Lurkers know every shadow beneath the canopy. Use them to screen the fragile ranged troops and obstruct enemy advances.",
-        "name" :
-        {
-            "plural" : "Tree Lurkers",
-            "singular" : "Tree Lurker"
-        },
-        "advMapAmount" :
-        {
-             "max" : 30,
-             "min" : 16
-        },
-        "faction" : "preserve",
-        "aiValue" : 170,
-        "attack" : 8,
-        "cost" :
-        {
-            "gold" : 110
-        },
-        "damage" :
-        {
-             "max" : 4,
-             "min" : 2
-        },
-        "defense" : 3,
-        "fightValue" : 198,
-    "graphics": {
-      "animation": "preserve/battle/creatures/C2Cree.def",
-      "map": "preserve/map/creatures/AVWC165.def",
-      "iconSmall": "preserve/iconsSmall/creatures/CPRS165P.png",
-      "iconLarge": "preserve/iconsBig/creatures/CPrL165P.png",
-      "timeBetweenFidgets": 1,
-      "animationTime": {
-        "walk": 1.25,
-        "attack": 1,
-        "idle": 10
-      }
-    },
-    "doubleWide" : true,
-        "growth" : 8,
-        "hitPoints" : 15,
-        "level" : 2,
-        "upgrades":
-        [
-            "caveleaper"
-        ],
-        "sound" :
-        {
-            "attack": "preserve/S165ATTK.wav",
-            "defend": "preserve/S165DFND.wav",
-            "killed": "preserve/S165KILL.wav",
-            "move": "preserve/S165MOVE.wav",
-            "wince": "preserve/S165WNCE.wav"
-        },
-        "speed" : 6,
-        "stackExperience" :
-
-        [
-            {
-                "bonus" :
-                {
-                    "type" : "PRIMARY_SKILL",
-                    "subtype" : "primarySkill.attack"
-                },
-                "values" : [ 0, 1, 1, 2, 2, 2, 3, 3, 3, 4 ]
-            },
-            {
-                "bonus" :
-                {
-                    "type" : "PRIMARY_SKILL",
-                    "subtype" : "primarySkill.defence"
-                },
-                "values" : [ 1, 1, 1, 2, 2, 3, 3, 3, 4, 4 ]
-            },
-            {
-                "bonus" :
-                {
-                    "type" : "CREATURE_DAMAGE",
-                    "subtype" : "creatureDamageMax"
-                },
-                "values" : [ 0, 1, 1, 1, 2, 2, 2, 3, 3, 4 ]
-            },
-            {
-                "bonus" :
-                {
-                    "type" : "CREATURE_DAMAGE",
-                    "subtype" : "creatureDamageMin"
-                },
-                "values" : [ 0, 0, 1, 1, 1, 2, 2, 3, 3, 3 ]
-            },
-            {
-                "bonus" :
-                {
-                    "valueType" : "PERCENT_TO_BASE",
-                    "type" : "STACK_HEALTH"
-                },
-                "values" : [ 5, 10, 15, 20, 25, 30, 35, 40, 45, 50 ]
-            }
-        ]
-    }
+	"treelurker" : {
+		"description" : "Tree Lurkers know every shadow beneath the canopy. Use them to screen the fragile ranged troops and obstruct enemy advances.",
+		"name" : {
+			"plural" : "Tree Lurkers",
+			"singular" : "Tree Lurker"
+		},
+		"advMapAmount" : {
+			"max" : 30,
+			"min" : 16
+		},
+		"faction" : "preserve",
+		"aiValue" : 170,
+		"attack" : 8,
+		"cost" : {
+			"gold" : 110
+		},
+		"damage" : {
+			"max" : 4,
+			"min" : 2
+		},
+		"defense" : 3,
+		"fightValue" : 198,
+		"graphics" : {
+			"animation" : "preserve/battle/creatures/C2Cree.def",
+			"map" : "preserve/map/creatures/AVWC165.def",
+			"iconSmall" : "preserve/iconsSmall/creatures/CPRS165P.png",
+			"iconLarge" : "preserve/iconsBig/creatures/CPrL165P.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1.25,
+				"attack" : 1,
+				"idle" : 10
+			}
+		},
+		"doubleWide" : true,
+		"growth" : 8,
+		"hitPoints" : 15,
+		"level" : 2,
+		"upgrades" : [
+			"caveleaper"
+		],
+		"sound" : {
+			"attack" : "preserve/S165ATTK.wav",
+			"defend" : "preserve/S165DFND.wav",
+			"killed" : "preserve/S165KILL.wav",
+			"move" : "preserve/S165MOVE.wav",
+			"wince" : "preserve/S165WNCE.wav"
+		},
+		"speed" : 6,
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "primarySkill.attack"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "primarySkill.defence"
+				},
+				"values" : [
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4,
+					4
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMax"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMin"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
+				},
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			}
+		]
+	}
 }

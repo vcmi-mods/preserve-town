@@ -91,6 +91,34 @@
   ],
   "polish": {
     "name": "Rezerwat – Dziedzictwo",
-    "description": "Domyślnie współczesny Rezerwat; opcjonalny wariant klasyczny i dodatek Early Assets dla Classic. Wybierz jedną generację."
+    "description": "Domyślnie współczesny Rezerwat; opcjonalny wariant klasyczny i dodatek Early Assets dla Classic. Wybierz jedną generację.",
+    "translations": [
+      "translation/polish.json"
+    ]
+  },
+  "chinese": {
+    "translations": [
+      "translation/chinese.json"
+    ]
+  },
+  "czech": {
+    "translations": [
+      "translation/czech.json"
+    ]
+  },
+  "french": {
+    "translations": [
+      "translation/french.json"
+    ]
+  },
+  "german": {
+    "translations": [
+      "translation/german.json"
+    ]
+  },
+  "russian": {
+    "translations": [
+      "translation/russian.json"
+    ]
   }
 }

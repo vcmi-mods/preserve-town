@@ -1,61 +1,55 @@
 {
-    "a_kulkin" :
-    {
-    "class": "guardian",
-    "female" : false,
+	"a_kulkin" : {
+		"class" : "guardian",
+		"female" : false,
 
-        "texts" :
-        {
-            "name" : "Kulkin",
-            "biography" : "Although as a halfling, Kulkin is the foster son of Sharnah, the chief of Mountain Drawvers. The old chief hoped Kulkin to be the successor, but Mountain Drawves were perished by strange enemies before his succession. Kulkin had to leave the old territory and started a new life.",
-            "specialty" :
-            {
-                "description" : "{Centamonth Hunters}\r\n\r\nCentamonth Hunters and Centamonth Throwers: +1 Speed, and +5% to base Attack and Defense for each complete group of 1 hero level.",
-                "tooltip" : "Bonus: creature",
-                "name" : "Centamonth Hunters"
-            }
-        },
+		"texts" : {
+			"name" : "Kulkin",
+			"biography" : "Although as a halfling, Kulkin is the foster son of Sharnah, the chief of Mountain Drawvers. The old chief hoped Kulkin to be the successor, but Mountain Drawves were perished by strange enemies before his succession. Kulkin had to leave the old territory and started a new life.",
+			"specialty" : {
+				"description" : "{Centamonth Hunters}\r\n\r\nCentamonth Hunters and Centamonth Throwers: +1 Speed, and +5% to base Attack and Defense for each complete group of 1 hero level.",
+				"tooltip" : "Bonus: creature",
+				"name" : "Centamonth Hunters"
+			}
+		},
 
-        "images" :
-        {
-            "specialtySmall" : "preserve/heroes/kulkin/UN32HALF.png",
-            "specialtyLarge" : "preserve/heroes/kulkin/UN44HALF.png",
-            "large" : "preserve/heroes/kulkin/HPL000GN.png",
-            "small" : "preserve/heroes/kulkin/HPS000GN.png"
-        },
+		"images" : {
+			"specialtySmall" : "preserve/heroes/kulkin/UN32HALF.png",
+			"specialtyLarge" : "preserve/heroes/kulkin/UN44HALF.png",
+			"large" : "preserve/heroes/kulkin/HPL000GN.png",
+			"small" : "preserve/heroes/kulkin/HPS000GN.png"
+		},
 
-        "army" :
-        [
-            {
-                "creature" : "halflings",
-                "max" : 20,
-                "min" : 15
-            },
-            {
-                "creature" : "halflings",
-                "max" : 20,
-                "min" : 10
-            },
-            {
-                "creature" : "halflings",
-                "max" : 20,
-                "min" : 10
-            }
-        ],
-        "skills" :
-        [
-            {
-                "level" : "basic",
-                "skill" : "archery"
-            },
-            {
-                "level" : "basic",
-                "skill" : "luck"
-            }
-        ],
+		"army" : [
+			{
+				"creature" : "halflings",
+				"max" : 20,
+				"min" : 15
+			},
+			{
+				"creature" : "halflings",
+				"max" : 20,
+				"min" : 10
+			},
+			{
+				"creature" : "halflings",
+				"max" : 20,
+				"min" : 10
+			}
+		],
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "archery"
+			},
+			{
+				"level" : "basic",
+				"skill" : "luck"
+			}
+		],
 
-        "specialty" : {
-            "creature" : "halflings"
-        }
-    }
+		"specialty" : {
+			"creature" : "halflings"
+		}
+	}
 }

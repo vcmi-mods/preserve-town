@@ -1,62 +1,62 @@
 {
-  "preserve-town.classic:a_kulkin": {
-    "specialty": {
-      "stepSize": 10
-    },
-    "texts": {
-      "specialty": {
-        "description": "Increases the Speed of the specialized creatures and their upgrades by 1, and their Attack and Defense by 10% for every 1 hero level(s) (full steps only)."
-      }
-    }
-  },
-  "preserve-town.classic:b_julian": {
-    "specialty": {
-      "stepSize": 20
-    },
-    "texts": {
-      "specialty": {
-        "description": "Increases the Speed of the specialized creatures and their upgrades by 1, and their Attack and Defense by 20% for every 5 hero level(s) (full steps only)."
-      }
-    }
-  },
-  "preserve-town.classic:d_terence": {
-    "specialty": {
-      "stepSize": 20
-    },
-    "texts": {
-      "specialty": {
-        "description": "Increases the Speed of the specialized creatures and their upgrades by 1, and their Attack and Defense by 20% for every 2 hero level(s) (full steps only)."
-      }
-    }
-  },
-  "preserve-town.classic:f_ceretus": {
-    "specialty": {
-      "stepSize": 20
-    },
-    "texts": {
-      "specialty": {
-        "description": "Increases the Speed of the specialized creatures and their upgrades by 1, and their Attack and Defense by 20% for every 6 hero level(s) (full steps only)."
-      }
-    }
-  },
-  "preserve-town.classic:h_lorenzo": {
-    "specialty": {
-      "stepSize": 20
-    },
-    "texts": {
-      "specialty": {
-        "description": "Increases the Speed of the specialized creatures and their upgrades by 1, and their Attack and Defense by 20% for every 3 hero level(s) (full steps only)."
-      }
-    }
-  },
-  "preserve-town.classic:i_anastasia": {
-    "specialty": {
-      "stepSize": 20
-    },
-    "texts": {
-      "specialty": {
-        "description": "Increases the Speed of the specialized creatures and their upgrades by 1, and their Attack and Defense by 20% for every 4 hero level(s) (full steps only)."
-      }
-    }
-  }
+	"preserve-town.classic:a_kulkin" : {
+		"specialty" : {
+			"stepSize" : 10
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of the specialized creatures and their upgrades by 1, and their Attack and Defense by 10% for every 1 hero level(s) (full steps only)."
+			}
+		}
+	},
+	"preserve-town.classic:b_julian" : {
+		"specialty" : {
+			"stepSize" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of the specialized creatures and their upgrades by 1, and their Attack and Defense by 20% for every 5 hero level(s) (full steps only)."
+			}
+		}
+	},
+	"preserve-town.classic:d_terence" : {
+		"specialty" : {
+			"stepSize" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of the specialized creatures and their upgrades by 1, and their Attack and Defense by 20% for every 2 hero level(s) (full steps only)."
+			}
+		}
+	},
+	"preserve-town.classic:f_ceretus" : {
+		"specialty" : {
+			"stepSize" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of the specialized creatures and their upgrades by 1, and their Attack and Defense by 20% for every 6 hero level(s) (full steps only)."
+			}
+		}
+	},
+	"preserve-town.classic:h_lorenzo" : {
+		"specialty" : {
+			"stepSize" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of the specialized creatures and their upgrades by 1, and their Attack and Defense by 20% for every 3 hero level(s) (full steps only)."
+			}
+		}
+	},
+	"preserve-town.classic:i_anastasia" : {
+		"specialty" : {
+			"stepSize" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of the specialized creatures and their upgrades by 1, and their Attack and Defense by 20% for every 4 hero level(s) (full steps only)."
+			}
+		}
+	}
 }

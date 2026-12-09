@@ -1,55 +1,55 @@
 {
-    "d_terence" : {
-        "class" : "guardian",
-        "female" : false,
+	"d_terence" : {
+		"class" : "guardian",
+		"female" : false,
 
-        "texts" : {
-            "name" : "Terence",
-            "biography" : "Terence used be a ranger in Avlee. One day, he and his partners were attacked by a kind of strange creatures. Fortunately, he had not been killed by these creatures, and then he became the friend of them. Now he found this creature can be used in the battle.",
-            "specialty" : {
-                "description" : "Wolves and Dire Wolves: +1 Speed, and +5% to base Attack and Defense for each complete group of 2 hero levels.",
-                "tooltip" : "Bonus: creature",
-                "name" : "Wolves"
-            }
-        },
+		"texts" : {
+			"name" : "Terence",
+			"biography" : "Terence used be a ranger in Avlee. One day, he and his partners were attacked by a kind of strange creatures. Fortunately, he had not been killed by these creatures, and then he became the friend of them. Now he found this creature can be used in the battle.",
+			"specialty" : {
+				"description" : "Wolves and Dire Wolves: +1 Speed, and +5% to base Attack and Defense for each complete group of 2 hero levels.",
+				"tooltip" : "Bonus: creature",
+				"name" : "Wolves"
+			}
+		},
 
-        "images" : {
-            "specialtySmall" : "preserve/heroes/terence/Un32Leap.png",
-            "specialtyLarge" : "preserve/heroes/terence/Un44Leap.png",
-            "large" : "preserve/heroes/terence/HPL003GN.png",
-            "small" : "preserve/heroes/terence/HPS003GN.png"
-        },
+		"images" : {
+			"specialtySmall" : "preserve/heroes/terence/Un32Leap.png",
+			"specialtyLarge" : "preserve/heroes/terence/Un44Leap.png",
+			"large" : "preserve/heroes/terence/HPL003GN.png",
+			"small" : "preserve/heroes/terence/HPS003GN.png"
+		},
 
-        "army" : [
-            {
-                "creature" : "treelurker",
-                "max" : 8,
-                "min" : 5
-            },
-            {
-                "creature" : "treelurker",
-                "max" : 8,
-                "min" : 5
-            },
-            {
-                "creature" : "treelurker",
-                "max" : 8,
-                "min" : 5
-            }
-        ],
-        "skills" : [
-            {
-                "level" : "basic",
-                "skill" : "tactics"
-            },
-            {
-                "level" : "basic",
-                "skill" : "artillery"
-            }
-        ],
+		"army" : [
+			{
+				"creature" : "treelurker",
+				"max" : 8,
+				"min" : 5
+			},
+			{
+				"creature" : "treelurker",
+				"max" : 8,
+				"min" : 5
+			},
+			{
+				"creature" : "treelurker",
+				"max" : 8,
+				"min" : 5
+			}
+		],
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "tactics"
+			},
+			{
+				"level" : "basic",
+				"skill" : "artillery"
+			}
+		],
 
-        "specialty" : {
-            "creature" : "treelurker"
-        }
-    }
+		"specialty" : {
+			"creature" : "treelurker"
+		}
+	}
 }

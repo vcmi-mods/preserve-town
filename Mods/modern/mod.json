@@ -1,189 +1,189 @@
 {
-  "name": "Preserve Modern",
-  "author": "FF Team, mod : Turbanellos",
-  "contact": "http://forum.vcmi.eu/index.php",
-  "version": "1.6.6",
-  "modType": "Town",
-  "compatibility": {
-    "min": "1.8.0"
-  },
-  "changelog": {
-    "1.6.6": [
-      "Added Czech translation by George King"
-    ],
-    "1.6.5": [
-      "Another update to vcmi-1.7 format"
-    ],
-    "1.6.4": [
-      "Update to vcmi-1.7 format"
-    ],
-    "1.6.3": [
-      "Bugfix"
-    ],
-    "1.6.2": [
-      "Fixed console warnings and errors"
-    ],
-    "1.6.1": [
-      "Polish translation reworked and updated for new mod version by FallainBlack"
-    ],
-    "1.6.0": [
-      "Remade by original author"
-    ],
-    "1.2.4": [
-      "Polish translation by FallainBlack"
-    ],
-    "1.2.3": [
-      "New town theme by Fabrice-TIERCELIN and AI Udio"
-    ],
-    "1.2.2": [
-      "Added the creatures' stackExp and fixed the commander"
-    ],
-    "1.2.1": [
-      "Improved background"
-    ],
-    "1.2.0": [
-      "Update to vcmi-1.4"
-    ],
-    "1.1.9": [
-      "Update to vcmi-1.3"
-    ],
-    "1.1.8": [
-      "Chinese translation from https://www.h3wog.com/thread-77661-1-1.html"
-    ],
-    "1.1.7": [
-      "Update to vcmi-1.2"
-    ],
-    "1.1.6": [
-      "Partial special building support"
-    ],
-    "1.1.5": [
-      "New abilities and animations"
-    ],
-    "1.1.2": [
-      "Small bug fixes",
-      "New puzzle by acidchalk"
-    ],
-    "1.1.1": [
-      "Upgaded graphic",
-      "Hero males and female sprites on the battlefields",
-      "Bug fixes"
-    ],
-    "1.1.0": [
-      "Bug fixes"
-    ],
-    "1.0.0": [
-      "Initial release"
-    ]
-  },
-  "chinese": {
-    "name": "禁林",
-    "translations": [
-      "translation/chinese.json"
-    ]
-  },
-  "french": {
-    "name": "Réserve",
-    "translations": [
-      "translation/french.json"
-    ]
-  },
-  "russian": {
-    "name": "Заповедник",
-    "translations": [
-      "translation/russian.json"
-    ]
-  },
-  "german": {
-    "name": "Reservat",
-    "translations": [
-      "translation/german.json"
-    ]
-  },
-  "polish": {
-    "name": "Rezerwat – współczesny",
-    "translations": [
-      "translation/polish.json"
-    ]
-  },
-  "czech": {
-    "name": "Obora",
-    "translations": [
-      "translation/czech.json"
-    ],
-    "description": "Vstup do hlubokých lesů s **Oborou**, lesním městem inspirovaným legendou *Pán\nprstenů*. Její obyvatelé žijí po boku elfů a lesních tvorů a svou říši brání\ntrpělivostí, magií a silou divočiny.\n\nArmáda Obory vyrůstá od skromných **gnómů** a **vlků** přes **tygry**, rostlinné\n**květovce** a rychlé **kudlanky**. Magickou oporu města tvoří **lesní druidky**\na jejich zkušenější příbuzné, zatímco nejvyšší stupeň armády představují **lesní\ndraci** a **prastaří lesní draci**. Město doplňují zvláštní bytosti, jako jsou\n**havrani**, **sluneční ptáci** a **víly Obory**.\n\nMěsto využívá známou stavební posloupnost Heroes III — od **Vesnice gnómů** a\n**Vlčího doupěte** až po **Dračí líheň**. Mezi jedinečné stavby patří **Druidská\nakademie**, v níž se hrdinové mohou učit druhotné schopnosti, **Duha**, která\nnávštěvníkům propůjčuje štěstí, a **Duch života**, jenž posiluje celou říši.\n\nMagie Obory je pevně spjatá s lesem. Jednotky a hrdinové používají účinky jako\n**Síla lesa**, **Průzkum**, **Symbióza** a **Bariéra síly**, aby narušili\nnepřítele, posílili spojence a ovládli průběh bitvy.\n\n---\n\nDomovským terénem Obory je **tráva**.\n\n---\n"
-  },
-  "factions": [
-    "config/preserve/town"
-  ],
-  "creatures": [
-    "config/preserve/creatures/halflings.json",
-    "config/preserve/creatures/hobbit.json",
-    "config/preserve/creatures/treelurker.json",
-    "config/preserve/creatures/caveleaper.json",
-    "config/preserve/creatures/magiceye.json",
-    "config/preserve/creatures/misfortuneeye.json",
-    "config/preserve/creatures/foxdruid.json",
-    "config/preserve/creatures/highdruid.json",
-    "config/preserve/creatures/hippogryph.json",
-    "config/preserve/creatures/grimhippo.json",
-    "config/preserve/creatures/fairybear.json",
-    "config/preserve/creatures/mysticalbear.json",
-    "config/preserve/creatures/treant.json",
-    "config/preserve/creatures/ancienttreant.json",
-    "config/preserve/creatures/zext1Raven.json",
-    "config/preserve/creatures/zext2Benu.json",
-    "config/preserve/creatures/fcommander.json"
-  ],
-  "heroClasses": [
-    "config/preserve/classes/guardian.json",
-    "config/preserve/classes/bard.json"
-  ],
-  "heroes": [
-    "config/preserve/heroes/A_kulkin.json",
-    "config/preserve/heroes/B_julian.json",
-    "config/preserve/heroes/C_hanna.json",
-    "config/preserve/heroes/D_terence.json",
-    "config/preserve/heroes/E_niclas.json",
-    "config/preserve/heroes/F_ceretus.json",
-    "config/preserve/heroes/G_agnes.json",
-    "config/preserve/heroes/H_lorenzo.json",
-    "config/preserve/heroes/I_anastasia.json",
-    "config/preserve/heroes/J_pamela.json",
-    "config/preserve/heroes/K_polly.json",
-    "config/preserve/heroes/L_ken.json",
-    "config/preserve/heroes/M_wildhayen.json",
-    "config/preserve/heroes/N_belinda.json",
-    "config/preserve/heroes/O_karen.json",
-    "config/preserve/heroes/P_renata.json",
-    "config/preserve/heroes/S_Aegrenal.json"
-  ],
-  "spells": [
-    "config/preserve/NewOldSpells/wolverineHeart.json",
-    "config/preserve/NewOldSpells/scout.json",
-    "config/preserve/NewOldSpells/symbiosis.json",
-    "config/preserve/NewOldSpells/leshyBolt.json",
-    "config/preserve/NewOldSpells/mantisReduce.json",
-    "config/preserve/NewOldSpells/symbActive.json",
-    "config/preserve/NewOldSpells/choir.json",
-    "config/preserve/NewOldSpells/forestPower.json",
-    "config/preserve/NewOldSpells/summonRaven.json",
-    "config/preserve/NewOldSpells/summonBenu.json",
-    "config/preserve/NewOldSpells/moat.json"
-  ],
-  "skills": [
-    "config/preserve/skills/luck.json"
-  ],
-  "objects": [
-    "config/preserve/dwellings.json",
-    "config/preserve/objects/mysticalBearBonus.json"
-  ],
-  "english": {
-    "description": "Enter the deep forests with **Preserve**, a woodland town inspired by the legend of *The Lord of the Rings*. Its people live alongside elves and forest creatures, defending their realm through patience, magic, and the strength of the wild.\n\nPreserve armies grow from humble **Gnomes** and **Wolves** into **Tigers**, plant-like **Waspworts**, and swift **Mantises**. **Forest Druids** and their greater kin lend the town its magic, while **Forest Dragons** and **Sprite Dragons** command the highest tier of the army. The town also fields special creatures such as **Ravens**, **Sun Birds**, and Preserve Fairies.\n\nThe town follows the familiar Heroes III building progression, from the **Gnome Village** and **Wolf Den** to the **Golden Loft**. Its distinctive structures include the **Druid's Academy**, where heroes can study secondary skills, the **Rainbow**, which grants visiting heroes luck, and the **Spirit of Life**, which strengthens the whole realm.\n\nMagic is closely tied to the forest. Preserve units and heroes use effects such as **Forest Power**, **Scout**, **Symbiosis**, and **Power Barrier** to disrupt enemies, empower allies, and control the course of battle.\n\n---\n\nPreserve uses **Grass** as its native terrain.\n\n---\n"
-  },
-  "keepDisabled": false,
-  "conflicts": [
-    "preserve-town.classic",
-    "preserve-town.earlyassets"
-  ],
-  "description": "Current generation"
+	"name" : "Preserve Modern",
+	"author" : "FF Team, mod : Turbanellos",
+	"contact" : "http://forum.vcmi.eu/index.php",
+	"version" : "1.6.6",
+	"modType" : "Town",
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"changelog" : {
+		"1.6.6" : [
+			"Added Czech translation by George King"
+		],
+		"1.6.5" : [
+			"Another update to vcmi-1.7 format"
+		],
+		"1.6.4" : [
+			"Update to vcmi-1.7 format"
+		],
+		"1.6.3" : [
+			"Bugfix"
+		],
+		"1.6.2" : [
+			"Fixed console warnings and errors"
+		],
+		"1.6.1" : [
+			"Polish translation reworked and updated for new mod version by FallainBlack"
+		],
+		"1.6.0" : [
+			"Remade by original author"
+		],
+		"1.2.4" : [
+			"Polish translation by FallainBlack"
+		],
+		"1.2.3" : [
+			"New town theme by Fabrice-TIERCELIN and AI Udio"
+		],
+		"1.2.2" : [
+			"Added the creatures' stackExp and fixed the commander"
+		],
+		"1.2.1" : [
+			"Improved background"
+		],
+		"1.2.0" : [
+			"Update to vcmi-1.4"
+		],
+		"1.1.9" : [
+			"Update to vcmi-1.3"
+		],
+		"1.1.8" : [
+			"Chinese translation from https://www.h3wog.com/thread-77661-1-1.html"
+		],
+		"1.1.7" : [
+			"Update to vcmi-1.2"
+		],
+		"1.1.6" : [
+			"Partial special building support"
+		],
+		"1.1.5" : [
+			"New abilities and animations"
+		],
+		"1.1.2" : [
+			"Small bug fixes",
+			"New puzzle by acidchalk"
+		],
+		"1.1.1" : [
+			"Upgaded graphic",
+			"Hero males and female sprites on the battlefields",
+			"Bug fixes"
+		],
+		"1.1.0" : [
+			"Bug fixes"
+		],
+		"1.0.0" : [
+			"Initial release"
+		]
+	},
+	"chinese" : {
+		"name" : "禁林",
+		"translations" : [
+			"translation/chinese.json"
+		]
+	},
+	"french" : {
+		"name" : "Réserve",
+		"translations" : [
+			"translation/french.json"
+		]
+	},
+	"russian" : {
+		"name" : "Заповедник",
+		"translations" : [
+			"translation/russian.json"
+		]
+	},
+	"german" : {
+		"name" : "Reservat",
+		"translations" : [
+			"translation/german.json"
+		]
+	},
+	"polish" : {
+		"name" : "Rezerwat – współczesny",
+		"translations" : [
+			"translation/polish.json"
+		]
+	},
+	"czech" : {
+		"name" : "Obora",
+		"translations" : [
+			"translation/czech.json"
+		],
+		"description" : "Vstup do hlubokých lesů s **Oborou**, lesním městem inspirovaným legendou *Pán\nprstenů*. Její obyvatelé žijí po boku elfů a lesních tvorů a svou říši brání\ntrpělivostí, magií a silou divočiny.\n\nArmáda Obory vyrůstá od skromných **gnómů** a **vlků** přes **tygry**, rostlinné\n**květovce** a rychlé **kudlanky**. Magickou oporu města tvoří **lesní druidky**\na jejich zkušenější příbuzné, zatímco nejvyšší stupeň armády představují **lesní\ndraci** a **prastaří lesní draci**. Město doplňují zvláštní bytosti, jako jsou\n**havrani**, **sluneční ptáci** a **víly Obory**.\n\nMěsto využívá známou stavební posloupnost Heroes III — od **Vesnice gnómů** a\n**Vlčího doupěte** až po **Dračí líheň**. Mezi jedinečné stavby patří **Druidská\nakademie**, v níž se hrdinové mohou učit druhotné schopnosti, **Duha**, která\nnávštěvníkům propůjčuje štěstí, a **Duch života**, jenž posiluje celou říši.\n\nMagie Obory je pevně spjatá s lesem. Jednotky a hrdinové používají účinky jako\n**Síla lesa**, **Průzkum**, **Symbióza** a **Bariéra síly**, aby narušili\nnepřítele, posílili spojence a ovládli průběh bitvy.\n\n---\n\nDomovským terénem Obory je **tráva**.\n\n---\n"
+	},
+	"factions" : [
+		"config/preserve/town"
+	],
+	"creatures" : [
+		"config/preserve/creatures/halflings.json",
+		"config/preserve/creatures/hobbit.json",
+		"config/preserve/creatures/treelurker.json",
+		"config/preserve/creatures/caveleaper.json",
+		"config/preserve/creatures/magiceye.json",
+		"config/preserve/creatures/misfortuneeye.json",
+		"config/preserve/creatures/foxdruid.json",
+		"config/preserve/creatures/highdruid.json",
+		"config/preserve/creatures/hippogryph.json",
+		"config/preserve/creatures/grimhippo.json",
+		"config/preserve/creatures/fairybear.json",
+		"config/preserve/creatures/mysticalbear.json",
+		"config/preserve/creatures/treant.json",
+		"config/preserve/creatures/ancienttreant.json",
+		"config/preserve/creatures/zext1Raven.json",
+		"config/preserve/creatures/zext2Benu.json",
+		"config/preserve/creatures/fcommander.json"
+	],
+	"heroClasses" : [
+		"config/preserve/classes/guardian.json",
+		"config/preserve/classes/bard.json"
+	],
+	"heroes" : [
+		"config/preserve/heroes/A_kulkin.json",
+		"config/preserve/heroes/B_julian.json",
+		"config/preserve/heroes/C_hanna.json",
+		"config/preserve/heroes/D_terence.json",
+		"config/preserve/heroes/E_niclas.json",
+		"config/preserve/heroes/F_ceretus.json",
+		"config/preserve/heroes/G_agnes.json",
+		"config/preserve/heroes/H_lorenzo.json",
+		"config/preserve/heroes/I_anastasia.json",
+		"config/preserve/heroes/J_pamela.json",
+		"config/preserve/heroes/K_polly.json",
+		"config/preserve/heroes/L_ken.json",
+		"config/preserve/heroes/M_wildhayen.json",
+		"config/preserve/heroes/N_belinda.json",
+		"config/preserve/heroes/O_karen.json",
+		"config/preserve/heroes/P_renata.json",
+		"config/preserve/heroes/S_Aegrenal.json"
+	],
+	"spells" : [
+		"config/preserve/NewOldSpells/wolverineHeart.json",
+		"config/preserve/NewOldSpells/scout.json",
+		"config/preserve/NewOldSpells/symbiosis.json",
+		"config/preserve/NewOldSpells/leshyBolt.json",
+		"config/preserve/NewOldSpells/mantisReduce.json",
+		"config/preserve/NewOldSpells/symbActive.json",
+		"config/preserve/NewOldSpells/choir.json",
+		"config/preserve/NewOldSpells/forestPower.json",
+		"config/preserve/NewOldSpells/summonRaven.json",
+		"config/preserve/NewOldSpells/summonBenu.json",
+		"config/preserve/NewOldSpells/moat.json"
+	],
+	"skills" : [
+		"config/preserve/skills/luck.json"
+	],
+	"objects" : [
+		"config/preserve/dwellings.json",
+		"config/preserve/objects/mysticalBearBonus.json"
+	],
+	"english" : {
+		"description" : "Enter the deep forests with **Preserve**, a woodland town inspired by the legend of *The Lord of the Rings*. Its people live alongside elves and forest creatures, defending their realm through patience, magic, and the strength of the wild.\n\nPreserve armies grow from humble **Gnomes** and **Wolves** into **Tigers**, plant-like **Waspworts**, and swift **Mantises**. **Forest Druids** and their greater kin lend the town its magic, while **Forest Dragons** and **Sprite Dragons** command the highest tier of the army. The town also fields special creatures such as **Ravens**, **Sun Birds**, and Preserve Fairies.\n\nThe town follows the familiar Heroes III building progression, from the **Gnome Village** and **Wolf Den** to the **Golden Loft**. Its distinctive structures include the **Druid's Academy**, where heroes can study secondary skills, the **Rainbow**, which grants visiting heroes luck, and the **Spirit of Life**, which strengthens the whole realm.\n\nMagic is closely tied to the forest. Preserve units and heroes use effects such as **Forest Power**, **Scout**, **Symbiosis**, and **Power Barrier** to disrupt enemies, empower allies, and control the course of battle.\n\n---\n\nPreserve uses **Grass** as its native terrain.\n\n---\n"
+	},
+	"keepDisabled" : false,
+	"conflicts" : [
+		"preserve-town.classic",
+		"preserve-town.earlyassets"
+	],
+	"description" : "Current generation"
 }

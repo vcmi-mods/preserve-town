@@ -1,181 +1,181 @@
 {
-    "treant" : {
-        "description": "Forest Dragons are winged guardians of the old groves. Their breath strikes two hexes and they resist spells of levels 1 and 2. Mind the position of friendly troops behind the target.",
-        "name" : {
-            "plural" : "Forest Dragons",
-            "singular" : "Forest Dragon"
-        },
-        "advMapAmount" : {
-            "max" : 10,
-            "min" : 4
-        },
-        "faction" : "preserve",
-        "aiValue" : 4420,
-        "attack" : 19,
-        "cost" : {
-            "gold" : 2400,
-            "gems" : 1
-        },
-        "damage" : {
-            "max" : 40,
-            "min" : 30
-        },
-        "defense" : 19,
-        "fightValue" : 3034,
-        "graphics" : {
-            "animation" : "preserve/battle/creatures/C7Trea.def",
-            "map" : "preserve/map/creatures/AVWC175.def",
-            "iconSmall" : "preserve/iconsSmall/creatures/CPRS175P.png",
-            "iconLarge" : "preserve/iconsBig/creatures/CPrL175P.png",
-            "timeBetweenFidgets" : 1,
-            "animationTime" : {
-                "walk" : 1.5,
-                "attack" : 1,
-                "idle" : 10
-            }
-        },
-        "doubleWide" : true,
-        "growth" : 1,
-        "hitPoints" : 180,
-        "level" : 7,
-        "upgrades" : [
-            "ancienttreant"
-        ],
-        "sound" : {
-            "attack" : "FAERATTK.wav",
-            "defend" : "FAERDFND.wav",
-            "killed" : "FAERKILL.wav",
-            "move" : "FAERMOVE.wav",
-            "shoot" : "FAERSHOT.wav",
-            "wince" : "FAERWNCE.wav"
-        },
-        "speed" : 10,
-        "abilities" : {
-            "basicSlayer" : {
-                "type" : "KING",
-                "val" : 1
-            },
-            "canFly" : {
-                "type" : "FLYING"
-            },
-            "dragon" : {
-                "type" : "DRAGON_NATURE"
-            },
-            "spellImmunity" : {
-                "type" : "LEVEL_SPELL_IMMUNITY",
-                "val" : 2
-            },
-            "fireBreath" : {
-                "type" : "TWO_HEX_ATTACK_BREATH"
-            }
-        },
-        "stackExperience" : [
-            {
-                "bonus" : {
-                    "subtype" : "attack",
-                    "type" : "PRIMARY_SKILL"
-                },
-                "values" : [
-                    1,
-                    2,
-                    3,
-                    4,
-                    5,
-                    6,
-                    7,
-                    8,
-                    9,
-                    10
-                ]
-            },
-            {
-                "bonus" : {
-                    "subtype" : "defence",
-                    "type" : "PRIMARY_SKILL"
-                },
-                "values" : [
-                    1,
-                    2,
-                    3,
-                    4,
-                    5,
-                    6,
-                    7,
-                    8,
-                    9,
-                    10
-                ]
-            },
-            {
-                "bonus" : {
-                    "subtype" : "creatureDamageBoth",
-                    "type" : "CREATURE_DAMAGE"
-                },
-                "values" : [
-                    1,
-                    2,
-                    3,
-                    4,
-                    5,
-                    6,
-                    7,
-                    8,
-                    9,
-                    10
-                ]
-            },
-            {
-                "bonus" : {
-                    "type" : "HP_REGENERATION"
-                },
-                "values" : [
-                    5,
-                    10,
-                    15,
-                    20,
-                    25,
-                    30,
-                    35,
-                    40,
-                    45,
-                    50
-                ]
-            },
-            {
-                "bonus" : {
-                    "subtype" : "fire",
-                    "type" : "SPELL_SCHOOL_IMMUNITY"
-                },
-                "values" : [
-                    false,
-                    false,
-                    false,
-                    false,
-                    false,
-                    false,
-                    false,
-                    false,
-                    false,
-                    true
-                ]
-            },
-            {
-                "bonus" : {
-                    "type" : "STACKS_SPEED"
-                },
-                "values" : [
-                    0,
-                    0,
-                    0,
-                    0,
-                    1,
-                    1,
-                    1,
-                    1,
-                    1,
-                    2
-                ]
-            }
-        ]
-    }
+	"treant" : {
+		"description" : "Forest Dragons are winged guardians of the old groves. Their breath strikes two hexes and they resist spells of levels 1 and 2. Mind the position of friendly troops behind the target.",
+		"name" : {
+			"plural" : "Forest Dragons",
+			"singular" : "Forest Dragon"
+		},
+		"advMapAmount" : {
+			"max" : 10,
+			"min" : 4
+		},
+		"faction" : "preserve",
+		"aiValue" : 4420,
+		"attack" : 19,
+		"cost" : {
+			"gold" : 2400,
+			"gems" : 1
+		},
+		"damage" : {
+			"max" : 40,
+			"min" : 30
+		},
+		"defense" : 19,
+		"fightValue" : 3034,
+		"graphics" : {
+			"animation" : "preserve/battle/creatures/C7Trea.def",
+			"map" : "preserve/map/creatures/AVWC175.def",
+			"iconSmall" : "preserve/iconsSmall/creatures/CPRS175P.png",
+			"iconLarge" : "preserve/iconsBig/creatures/CPrL175P.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1.5,
+				"attack" : 1,
+				"idle" : 10
+			}
+		},
+		"doubleWide" : true,
+		"growth" : 1,
+		"hitPoints" : 180,
+		"level" : 7,
+		"upgrades" : [
+			"ancienttreant"
+		],
+		"sound" : {
+			"attack" : "FAERATTK.wav",
+			"defend" : "FAERDFND.wav",
+			"killed" : "FAERKILL.wav",
+			"move" : "FAERMOVE.wav",
+			"shoot" : "FAERSHOT.wav",
+			"wince" : "FAERWNCE.wav"
+		},
+		"speed" : 10,
+		"abilities" : {
+			"basicSlayer" : {
+				"type" : "KING",
+				"val" : 1
+			},
+			"canFly" : {
+				"type" : "FLYING"
+			},
+			"dragon" : {
+				"type" : "DRAGON_NATURE"
+			},
+			"spellImmunity" : {
+				"type" : "LEVEL_SPELL_IMMUNITY",
+				"val" : 2
+			},
+			"fireBreath" : {
+				"type" : "TWO_HEX_ATTACK_BREATH"
+			}
+		},
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageBoth",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "HP_REGENERATION"
+				},
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "fire",
+					"type" : "SPELL_SCHOOL_IMMUNITY"
+				},
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACKS_SPEED"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			}
+		]
+	}
 }

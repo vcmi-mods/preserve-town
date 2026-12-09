@@ -1,281 +1,281 @@
 {
-    "highdruid": {
-        "description": "Venom Waspworts cripple the enemy with Weakness, Slow and Poison. Their ranged attacks prepare vulnerable targets for the rest of the army.",
-        "name": {
-            "plural": "Venom Waspworts",
-            "singular": "Venom Waspwort"
-        },
-        "advMapAmount": {
-            "max": 16,
-            "min": 10
-        },
-        "faction": "preserve",
-        "aiValue": 630,
-        "attack": 9,
-        "cost": {
-            "gold": 420
-        },
-        "damage": {
-            "max": 12,
-            "min": 6
-        },
-        "defense": 10,
-        "fightValue": 672,
-        "graphics": {
-            "animation": "preserve/battle/creatures/C4HDru.def",
-            "map": "preserve/map/creatures/AVWC170.def",
-            "iconSmall": "preserve/iconsSmall/creatures/CPRS170P.png",
-            "iconLarge": "preserve/iconsBig/creatures/CPrL170P.png",
-            "timeBetweenFidgets": 1,
-            "animationTime": {
-                "walk": 1,
-                "attack": 1,
-                "idle": 10
-            },
-            "missile": {
-                "projectile": "preserve/battle/creatures/projectile/zap2.DEF",
-                "attackClimaxFrame": 7,
-                "offset": {
-                    "upperX": 38,
-                    "upperY": -65,
-                    "middleX": 36,
-                    "middleY": -59,
-                    "lowerX": 21,
-                    "lowerY": -50
-                },
-                "frameAngles": [
-                    90,
-                    72,
-                    45,
-                    27,
-                    0,
-                    -27,
-                    -45,
-                    -72,
-                    -90,
-                    0,
-                    0,
-                    0
-                ]
-            }
-        },
-        "growth": 4,
-        "hitPoints": 30,
-        "level": 4,
-        "shots": 16,
-        "sound": {
-            "attack": "preserve/S169ATTK.wav",
-            "defend": "preserve/S169DFND.wav",
-            "killed": "preserve/S169KILL.wav",
-            "move": "preserve/S169MOVE.wav",
-            "wince": "FIRESHIE",
-            "shoot": "FDFLSHOT"
-        },
-        "speed": 6,
-        "abilities": {
-            "canShoot": {
-                "type": "SHOOTER"
-            },
-            "castsWeakness": {
-                "type": "SPELL_AFTER_ATTACK",
-                "subtype": "weakness",
-                "val": 100,
-                "addInfo": [
-                    1,
-                    1,
-                    0
-                ]
-            },
-            "castsSlow": {
-                "type": "SPELL_AFTER_ATTACK",
-                "subtype": "slow",
-                "val": 100,
-                "addInfo": [
-                    1,
-                    1,
-                    1
-                ]
-            },
-            "castsDisruptingRay": {
-                "type": "SPELL_AFTER_ATTACK",
-                "subtype": "poison",
-                "val": 100,
-                "addInfo": [
-                    1,
-                    1,
-                    2
-                ]
-            }
-        },
-        "stackExperience": [
-            {
-                "bonus": {
-                    "subtype": "attack",
-                    "type": "PRIMARY_SKILL"
-                },
-                "values": [
-                    1,
-                    2,
-                    2,
-                    3,
-                    4,
-                    5,
-                    6,
-                    6,
-                    7,
-                    8
-                ]
-            },
-            {
-                "bonus": {
-                    "subtype": "defence",
-                    "type": "PRIMARY_SKILL"
-                },
-                "values": [
-                    1,
-                    2,
-                    2,
-                    3,
-                    4,
-                    4,
-                    5,
-                    6,
-                    7,
-                    8
-                ]
-            },
-            {
-                "bonus": {
-                    "subtype": "creatureDamageMax",
-                    "type": "CREATURE_DAMAGE"
-                },
-                "values": [
-                    0,
-                    1,
-                    1,
-                    2,
-                    2,
-                    3,
-                    3,
-                    4,
-                    4,
-                    5
-                ]
-            },
-            {
-                "bonus": {
-                    "subtype": "creatureDamageMin",
-                    "type": "CREATURE_DAMAGE"
-                },
-                "values": [
-                    0,
-                    1,
-                    1,
-                    2,
-                    2,
-                    3,
-                    3,
-                    4,
-                    4,
-                    4
-                ]
-            },
-            {
-                "bonus": {
-                    "type": "ADDITIONAL_ATTACK"
-                },
-                "values": [
-                    0,
-                    0,
-                    0,
-                    0,
-                    1,
-                    1,
-                    1,
-                    1,
-                    1,
-                    1
-                ]
-            },
-            {
-                "bonus": {
-                    "type": "SPELL_IMMUNITY",
-                    "subtype": "dispelHelpful",
-                    "addInfo": 1
-                },
-                "values": [
-                    false,
-                    false,
-                    false,
-                    false,
-                    true,
-                    true,
-                    true,
-                    true,
-                    true,
-                    true
-                ]
-            },
-            {
-                "bonus": {
-                    "type": "SPELL_AFTER_ATTACK",
-                    "subtype": "stoneGaze",
-                    "addInfo": [
-                        1,
-                        2
-                    ]
-                },
-                "values": [
-                    1,
-                    1,
-                    2,
-                    2,
-                    3,
-                    3,
-                    4,
-                    4,
-                    5,
-                    5
-                ]
-            },
-            {
-                "bonus": {
-                    "type": "BATTLE_EVENT_TRIGGER",
-                    "subtype": "enchanted",
-                    "addInfo": {
-                        "spell": "bloodlust"
-                    }
-                },
-                "values": [
-                    0,
-                    0,
-                    0,
-                    1,
-                    1,
-                    1,
-                    2,
-                    2,
-                    2,
-                    3
-                ]
-            },
-            {
-                "bonus": {
-                    "type": "STACKS_SPEED"
-                },
-                "values": [
-                    0,
-                    0,
-                    0,
-                    1,
-                    1,
-                    1,
-                    2,
-                    2,
-                    2,
-                    2
-                ]
-            }
-        ]
-    }
+	"highdruid" : {
+		"description" : "Venom Waspworts cripple the enemy with Weakness, Slow and Poison. Their ranged attacks prepare vulnerable targets for the rest of the army.",
+		"name" : {
+			"plural" : "Venom Waspworts",
+			"singular" : "Venom Waspwort"
+		},
+		"advMapAmount" : {
+			"max" : 16,
+			"min" : 10
+		},
+		"faction" : "preserve",
+		"aiValue" : 630,
+		"attack" : 9,
+		"cost" : {
+			"gold" : 420
+		},
+		"damage" : {
+			"max" : 12,
+			"min" : 6
+		},
+		"defense" : 10,
+		"fightValue" : 672,
+		"graphics" : {
+			"animation" : "preserve/battle/creatures/C4HDru.def",
+			"map" : "preserve/map/creatures/AVWC170.def",
+			"iconSmall" : "preserve/iconsSmall/creatures/CPRS170P.png",
+			"iconLarge" : "preserve/iconsBig/creatures/CPrL170P.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1,
+				"attack" : 1,
+				"idle" : 10
+			},
+			"missile" : {
+				"projectile" : "preserve/battle/creatures/projectile/zap2.DEF",
+				"attackClimaxFrame" : 7,
+				"offset" : {
+					"upperX" : 38,
+					"upperY" : -65,
+					"middleX" : 36,
+					"middleY" : -59,
+					"lowerX" : 21,
+					"lowerY" : -50
+				},
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
+			}
+		},
+		"growth" : 4,
+		"hitPoints" : 30,
+		"level" : 4,
+		"shots" : 16,
+		"sound" : {
+			"attack" : "preserve/S169ATTK.wav",
+			"defend" : "preserve/S169DFND.wav",
+			"killed" : "preserve/S169KILL.wav",
+			"move" : "preserve/S169MOVE.wav",
+			"wince" : "FIRESHIE",
+			"shoot" : "FDFLSHOT"
+		},
+		"speed" : 6,
+		"abilities" : {
+			"canShoot" : {
+				"type" : "SHOOTER"
+			},
+			"castsWeakness" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "weakness",
+				"val" : 100,
+				"addInfo" : [
+					1,
+					1,
+					0
+				]
+			},
+			"castsSlow" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "slow",
+				"val" : 100,
+				"addInfo" : [
+					1,
+					1,
+					1
+				]
+			},
+			"castsDisruptingRay" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "poison",
+				"val" : 100,
+				"addInfo" : [
+					1,
+					1,
+					2
+				]
+			}
+		},
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMax",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMin",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					4
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "ADDITIONAL_ATTACK"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "SPELL_IMMUNITY",
+					"subtype" : "dispelHelpful",
+					"addInfo" : 1
+				},
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "SPELL_AFTER_ATTACK",
+					"subtype" : "stoneGaze",
+					"addInfo" : [
+						1,
+						2
+					]
+				},
+				"values" : [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "enchanted",
+					"addInfo" : {
+						"spell" : "bloodlust"
+					}
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACKS_SPEED"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2
+				]
+			}
+		]
+	}
 }
