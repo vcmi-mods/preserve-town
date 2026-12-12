@@ -1,6 +1,6 @@
 {
-	"name" : "Early Preserve Assets (1.1.6)",
-	"description" : "Historical portraits, town background, music and Halfling/Hobbit visuals for Classic. Classic balance and Stack Experience are retained; Halflings occupy one hex.",
+	"name" : "Preserve: Forgotten Roots",
+	"description" : "Historical add-on for Classic Woodlands: Halflings and Hobbits, original portraits, town background and music. Classic balance and Stack Experience are retained; tier 1 occupies one hex. Requires Classic Woodlands.",
 	"author" : "FF Team, mod : Turbanellos",
 	"version" : "1.0.0",
 	"modType" : "Town",
@@ -27,8 +27,8 @@
 		"translations" : [
 			"translation/polish.json"
 		],
-		"name" : "Rezerwat – zasoby Early (1.1.6)",
-		"description" : "Historyczne portrety, tło miasta, muzyka oraz grafiki Niziołków i Hobbitów dla Classic. Zachowuje balans i doświadczenie oddziałów Classic; jednostki T1 zajmują jeden heks."
+		"name" : "Rezerwat: Zapomniane Korzenie",
+		"description" : "Historyczna nakładka na Classic Woodlands: niziołki i hobbici, dawne portrety, tło miasta i muzyka. Zachowuje balans i doświadczenie oddziałów Classic; jednostki T1 zajmują jeden heks. Wymaga Classic Woodlands."
 	},
 	"german" : {
 		"translations" : [

@@ -1,16 +1,16 @@
-# Odkaz Obory
+# Odkaz Obory – Preserve Legacy Collection
 
-Vyberte jednu generaci mesta:
+Vyberte jednu generaci města, případně historický doplněk:
 
-- **Modern Preserve** - vychozi varianta.
-- **Classic Preserve** - obnovena historicka varianta.
-- **Early Assets** - volitelne historicke graficke prvky a jednotky pro Classic.
+- **Forgotten Roots** – volitelný historický vzhled a jednohexoví půlčíci a hobiti; vyžaduje Classic Woodlands.
+- **Classic Woodlands** – obnovená historická varianta.
+- **Forest Reborn** – výchozí varianta.
 
 K dispozici jsou volitelne doplnky kompatibility s HotA a WoG.
 
 Vyzaduje VCMI 1.8 nebo novejsi.
 
-## Modern Preserve
+## Forest Reborn
 
 Vstup do hlubokých lesů s **Oborou**, lesním městem inspirovaným legendou *Pán
 prstenů*. Její obyvatelé žijí po boku elfů a lesních tvorů a svou říši brání

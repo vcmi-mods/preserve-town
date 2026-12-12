@@ -1,6 +1,6 @@
 {
-	"name" : "WoG Potion Fountains Compatibility - Modern",
-	"description" : "Combines Modern Preserve druid rewards at Fountain of Fortune with WoG Hydromel Potion rewards. Enable when both required submods are active.",
+	"name" : "WoG Potion Fountains – Forest Reborn",
+	"description" : "Combines Forest Reborn druid rewards at Fountain of Fortune with WoG Hydromel Potion rewards. Requires both Forest Reborn and WoG Potion Fountains.",
 	"author" : "Preserve Legacies QA",
 	"version" : "1.0.0",
 	"modType" : "Compatibility",
@@ -16,7 +16,7 @@
 		"config/fountain.json"
 	],
 	"polish" : {
-		"name" : "Kompatybilność Modern – Fontanny mikstur WoG",
-		"description" : "Łączy nagrody leśnych druidów z miksturą Hydromel przy Fontannie Szczęścia. Włącz, gdy oba wymagane submody są aktywne."
+		"name" : "Fontanny mikstur WoG – Odrodzony Las",
+		"description" : "Łączy nagrody leśnych druidów Forest Reborn z miksturą Hydromel przy Fontannie Szczęścia. Wymaga Forest Reborn i fontann mikstur WoG."
 	}
 }

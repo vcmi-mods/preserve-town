@@ -1,16 +1,16 @@
-# Preserve Legacies
+# Preserve Legacy Collection
 
-Choose one town generation:
+Choose one town generation, with an optional historical add-on:
 
-- **Modern Preserve** - enabled by default.
-- **Classic Preserve** - restored historical town.
-- **Early Assets** - optional historical graphics and creatures for Classic.
+- **Forgotten Roots** - optional early artwork and one-hex Halflings/Hobbits; requires Classic Woodlands.
+- **Classic Woodlands** - restored historical town.
+- **Forest Reborn** - enabled by default.
 
 Optional HotA and WoG compatibility submods are available.
 
 Requires VCMI 1.8 or newer. Compatibility with older saved games is not guaranteed.
 
-## Modern Preserve
+## Forest Reborn
 
 Enter the deep forests with **Preserve**, a woodland town inspired by the legend of *The Lord of the Rings*. Its people live alongside elves and forest creatures, defending their realm through patience, magic, and the strength of the wild.
 
