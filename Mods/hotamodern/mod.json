@@ -1,5 +1,5 @@
 {
-	"name" : "HotA Game Balance - Modern",
+	"name" : "HotA Game Balance – Forest Reborn",
 	"description" : "Optional HotA creature specialty scaling (T1: 10%; T2-T6: 20% per creature-level step).",
 	"author" : "Preserve Legacies QA",
 	"version" : "1.0.0",
@@ -18,7 +18,8 @@
 	"polish" : {
 		"translations" : [
 			"translation/polish.json"
-		]
+		],
+		"name" : "Balans HotA – Odrodzony Las"
 	},
 	"german" : {
 		"translations" : [

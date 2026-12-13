@@ -1,5 +1,5 @@
 {
-	"name" : "Preserve Modern",
+	"name" : "Preserve: Forest Reborn",
 	"author" : "FF Team, mod : Turbanellos",
 	"contact" : "http://forum.vcmi.eu/index.php",
 	"version" : "1.6.6",
@@ -76,37 +76,38 @@
 		]
 	},
 	"chinese" : {
-		"name" : "禁林",
+		"name" : "Preserve: Forest Reborn",
 		"translations" : [
 			"translation/chinese.json"
 		]
 	},
 	"french" : {
-		"name" : "Réserve",
+		"name" : "Preserve: Forest Reborn",
 		"translations" : [
 			"translation/french.json"
 		]
 	},
 	"russian" : {
-		"name" : "Заповедник",
+		"name" : "Preserve: Forest Reborn",
 		"translations" : [
 			"translation/russian.json"
 		]
 	},
 	"german" : {
-		"name" : "Reservat",
+		"name" : "Preserve: Forest Reborn",
 		"translations" : [
 			"translation/german.json"
 		]
 	},
 	"polish" : {
-		"name" : "Rezerwat – współczesny",
+		"name" : "Rezerwat: Odrodzony Las",
 		"translations" : [
 			"translation/polish.json"
-		]
+		],
+		"description" : "Domyślna generacja: gnomy, wilki, tygrysy, roślinne Waspworty, modliszki, druidzi i smoki. Synergie jednostek i interakcje na mapie przygody. Wyklucza się z Classic Woodlands."
 	},
 	"czech" : {
-		"name" : "Obora",
+		"name" : "Preserve: Forest Reborn",
 		"translations" : [
 			"translation/czech.json"
 		],
@@ -185,5 +186,5 @@
 		"preserve-town.classic",
 		"preserve-town.earlyassets"
 	],
-	"description" : "Current generation"
+	"description" : "Default generation: Gnomes, Wolves, Tigers, Waspworts, Mantises, Druids and Dragons, with creature synergies and adventure-map interactions. Mutually exclusive with Classic Woodlands."
 }

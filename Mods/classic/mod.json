@@ -1,6 +1,6 @@
 {
-	"name" : "Preserve Classic",
-	"description" : "Historical 1.2.4 generation",
+	"name" : "Preserve: Classic Woodlands",
+	"description" : "Historical generation with Centamonths, High Druids, Hippogryphs, Furbolgs and Treants. Optional Forgotten Roots add-on restores the earliest presentation. Mutually exclusive with Forest Reborn.",
 	"author" : "FF Team, mod : Turbanellos",
 	"contact" : "http://forum.vcmi.eu/index.php",
 	"version" : "1.2.4",
@@ -9,22 +9,22 @@
 		"min" : "1.8.0"
 	},
 	"chinese" : {
-		"name" : "禁林",
+		"name" : "Preserve: Classic Woodlands",
 		"description" : "禁林生物的设计源自魔戒的世界观，是一片被遗忘的领域。作者：FF Team、Turbanellos、By003。",
 		"translations" : [
 			"translation/preserve/chinese.json"
 		]
 	},
 	"german" : {
-		"name" : "Reservat",
+		"name" : "Preserve: Classic Woodlands",
 		"description" : "Neue Stadt erstellt von Turbanellos, The Forgotten Fields, avatar, acidchalk",
 		"translations" : [
 			"translation/preserve/german.json"
 		]
 	},
 	"polish" : {
-		"name" : "Rezerwat – klasyczny",
-		"description" : "Nowe miasto inspirowane leśnym środowiskiem autorstwa Ben Yana",
+		"name" : "Rezerwat: Klasyczne Ostępy",
+		"description" : "Historyczna generacja z Centamonthami, Wielkimi Druidami, hipogryfami, furbolgami i entami. Opcjonalne Forgotten Roots przywraca najstarszy wygląd. Wyklucza się z Forest Reborn.",
 		"translations" : [
 			"translation/preserve/polish.json"
 		]

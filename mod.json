@@ -80,8 +80,8 @@
 			"Initial release"
 		]
 	},
-	"name" : "Preserve Legacies",
-	"description" : "Preserve Modern by default; optional historical Classic variant and Early Assets add-on for Classic. Enable only one generation.",
+	"name" : "Preserve Legacy Collection",
+	"description" : "Two playable generations: Forest Reborn (default) and Classic Woodlands. Forgotten Roots restores historical assets for Classic Woodlands. Enable only one town generation.",
 	"modType" : "Town",
 	"compatibility" : {
 		"min" : "1.8.0"
@@ -90,8 +90,8 @@
 		"preserve"
 	],
 	"polish" : {
-		"name" : "Rezerwat – Dziedzictwo",
-		"description" : "Domyślnie współczesny Rezerwat; opcjonalny wariant klasyczny i dodatek Early Assets dla Classic. Wybierz jedną generację.",
+		"name" : "Rezerwat – Kolekcja Dziedzictwa",
+		"description" : "Dwie generacje miasta: Forest Reborn (domyślna) i Classic Woodlands. Forgotten Roots przywraca historyczne zasoby Classic Woodlands. Wybierz tylko jedną generację.",
 		"translations" : [
 			"translation/polish.json"
 		]
