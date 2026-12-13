@@ -6,5 +6,8 @@
 	"mod.earlyassets.description": "Historyczne portrety, tło miasta, muzyka oraz grafiki Niziołków i Hobbitów dla Classic. Zachowuje balans i doświadczenie oddziałów Classic; jednostki T1 zajmują jeden heks.",
 	"mod.modern.name": "Rezerwat – współczesny",
 	"mod.wogfountains.name": "Kompatybilność Modern – Fontanny mikstur WoG",
-	"mod.wogfountains.description": "Łączy nagrody leśnych druidów z miksturą Hydromel przy Fontannie Szczęścia. Włącz, gdy oba wymagane submody są aktywne."
+	"mod.wogfountains.description": "Łączy nagrody leśnych druidów z miksturą Hydromel przy Fontannie Szczęścia. Włącz, gdy oba wymagane submody są aktywne.",
+	"mod.hotaclassic.name": "Balans HotA – Klasyczne Ostępy",
+	"mod.hotamodern.name": "Balans HotA – Odrodzony Las",
+	"mod.modern.description": "Domyślna generacja: gnomy, wilki, tygrysy, roślinne Waspworty, modliszki, druidzi i smoki. Synergie jednostek i interakcje na mapie przygody. Wyklucza się z Classic Woodlands."
 }
