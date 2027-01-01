@@ -1,26 +1,24 @@
-Enter the deep forests with **Preserve**, a woodland town inspired by the legend
-of *The Lord of the Rings*. Its people live alongside elves and forest
-creatures, defending their realm through patience, magic, and the strength of
-the wild.
+Увайдзіце ў глыбокія лясы разам з **Запаведнікам** — лясным горадам, натхнёным
+легендай *«Уладара пярсцёнкаў»*. Яго жыхары жывуць поплеч з эльфамі і ляснымі
+істотамі, баронячы свой край дзякуючы цярпенню, магіі і моцы дзікай прыроды.
 
-Preserve armies grow from humble **Gnomes** and **Wolves** into **Tigers**,
-plant-like **Waspworts**, and swift **Mantises**. **Forest Druids** and their
-greater kin lend the town its magic, while **Forest Dragons** and **Sprite
-Dragons** command the highest tier of the army. The town also fields special
-creatures such as **Ravens**, **Sun Birds**, and Preserve Fairies.
+Войскі Запаведніка вырастаюць са сціплых **Гномаў** і **Ваўкоў** да **Тыграў**,
+раслінападобных **Асінакветаў** і імклівых **Багамолаў**. **Лясныя друіды** і іх
+старэйшыя суродзічы надзяляюць горад магіяй, а **Лясныя цмокі** і **Чароўныя
+цмокі** ўзначальваюць найвышэйшы ўзровень войска. Горад таксама выстаўляе
+адмысловых істот, такіх як **Крумкачы**, **Сонечныя птушкі** і Феі Запаведніка.
 
-The town follows the familiar Heroes III building progression, from the **Gnome
-Village** and **Wolf Den** to the **Golden Loft**. Its distinctive structures
-include the **Druid's Academy**, where heroes can study secondary skills, the
-**Rainbow**, which grants visiting heroes luck, and the **Spirit of Life**,
-which strengthens the whole realm.
+Горад прытрымліваецца знаёмай сістэмы разбудовы Heroes III — ад **Вёскі гномаў**
+і **Ваўчынага логава** да **Залатой вежы**. Сярод яго адметных пабудоў —
+**Акадэмія друідаў**, дзе героі могуць вывучаць другасныя навыкі, **Вясёлка**,
+якая даруе гасцям-героям удачу, і **Дух Жыцця**, які ўзмацняе ўсё каралеўства.
 
-Magic is closely tied to the forest. Preserve units and heroes use effects such
-as **Forest Power**, **Scout**, **Symbiosis**, and **Power Barrier** to disrupt
-enemies, empower allies, and control the course of battle.
+Магія цесна звязана з лесам. Істоты і героі Запаведніка карыстаюцца такімі
+эфектамі, як **Сіла лесу**, **Выведнік**, **Сімбіёз** і **Бар’ер сілы**, каб
+перашкаджаць ворагам, узмацняць саюзнікаў і кантраляваць ход бітвы.
 
 ---
 
-Preserve uses **Grass** as its native terrain.
+Роднай мясцовасцю Запаведніка з’яўляецца **Трава**.
 
 ---
